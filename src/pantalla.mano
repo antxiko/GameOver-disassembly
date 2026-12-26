@@ -1,0 +1,53 @@
+# La pantalla de carga: un BIN de otra mano, sin la biblioteca del compilador.
+B 0x9e98 ===== LA PANTALLA DE CARGA =====
+B 0x9e98 El dibujo viene tal cual en el formato de la pantalla de un Spectrum: 6144 bytes de puntos, con las lineas en su orden (0xA000), y 768 de
+B 0x9e98 atributos (0xB800). Esto lo pasa a la pantalla del MSX tercio a tercio, fila a fila, y traduce los atributos con una tabla
+L 0x9e98 inicio
+= 9e98 INIGRP: SCREEN 2|el primer tercio||sus atributos||||el segundo||||||el tercero||||||y vuelve al BASIC, que carga el siguiente
+D 0x9ec9 0x9ecb pPuntos Por donde va en los puntos
+F 0x9ec9 w1
+D 0x9ecb 0x9ecd pAtributosCarga Por donde va en los atributos
+F 0x9ecb w1
+L 0x9ecd tercio
+= 9ecd |||lo que va desde el principio del dibujo|0x20||ocho filas de caracteres
+L 0x9edb fila
+= 9edb |||||||bit 6: escribir||bit 5: 0x2000 mas arriba, los colores||la direccion de los colores de esta fila|||treinta y dos caracteres||
+L 0x9ef6 fila_puntos
+= 9ef6 |||
+L 0x9efa caracter_puntos
+= 9efa |la linea siguiente del mismo caracter esta 256 bytes mas alla|a la VRAM|||||||
+L 0x9f06 fila_sigue
+= 9f06 los colores|||||la fila siguiente|||la VRAM, 256 mas alla|||
+L 0x9f1a fila_colores
+= 9f1a la direccion la escribe 0x9EE9||||||||los atributos|||la tabla de 0x9F80
+L 0x9f2d caracter_color
+= 9f2d el atributo|como desplazamiento en la tabla|su color del MSX||
+L 0x9f37 caracter_color_linea
+= 9f37 las ocho lineas iguales|||||||
+D 0x9f44 0x9f80 resto_9f44 El final de otra version de esta rutina (los ocho out seguidos) y relleno
+D 0x9f80 0xa000 coloresCarga El color del MSX de cada atributo: tinta en los bits 0-2, papel en los 3-5 y brillo en el 6
+F 0x9f80 8
+D 0xa000 0xb800 puntosCarga El dibujo, 256 x 192, con las lineas en el orden del Spectrum
+F 0xa000 32
+D 0xb800 0xbb00 atributosCarga Sus atributos: 24 filas de 32
+F 0xb800 32
+- 0x9ead 0x9ebf 0x9ed1 0x9edb 0x9ee4 0x9ee8 0x9eec 0x9ef4 0x9f13 0x9f16
+C 0x9eaa el segundo
+C 0x9eb9 el tercero
+C 0x9ec8 y vuelve al BASIC, que carga el siguiente
+C 0x9ed4 lo que va desde el principio del dibujo: es tambien la direccion en la VRAM
+C 0x9ed6 32
+C 0x9ed9 ocho filas de caracteres
+C 0x9ee2 bit 6: escribir
+C 0x9ee6 bit 5: 0x2000 mas arriba, los colores
+C 0x9ee9 la direccion de los colores de esta fila
+C 0x9eef treinta y dos caracteres
+C 0x9ef8 ocho lineas
+C 0x9f0f 32 mas alla, la fila siguiente
+C 0x9f14 en la VRAM, 256 mas alla
+C 0x9f17 las ocho filas
+C 0x9f24 los atributos
+C 0x9f27 treinta y dos
+C 0x9f29 la tabla de 0x9F80
+C 0x9f2e el desplazamiento del ld a,(ix+0) de debajo
+C 0x9f3e la fila entera

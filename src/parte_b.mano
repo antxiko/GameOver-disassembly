@@ -1,0 +1,533 @@
+# La segunda parte: planeta Sckunn. Las sentencias las escribe tools/basic.py; aqui van los nombres, las cabeceras y lo que no se ve en ellas.
+B 0x41a0 ===== EL PROGRAMA DE LA SEGUNDA PARTE =====
+B 0x41a0 Escrito en BASIC y pasado por un compilador, como el de la primera, del que sale: muchas rutinas son las mismas con otras direcciones. Los
+B 0x41a0 comentarios con una sentencia (`vidas = vidas - 1`, `IF ... GOTO ...`) son la traduccion de vuelta, hecha por tools/basic.py; los nombres son de
+B 0x41a0 este desensamblado. Las variables de A a Z estan en orden desde 0xD098: la X es 0xD0C6 y la Y, 0xD0C8, y son las del protagonista.
+L 0x41a0 inicio
+B 0x41a0 .
+B 0x41a0 Arranca dos veces, las dos en 0x8FC0: con el primer BIN se copia a la RAM de la pagina 1 y vuelve al BASIC; con el segundo, salta a la copia.
+B 0x41a0 Aqui, ademas, si 0xD098 pasa de 2 ni siquiera prepara la biblioteca
+L 0x41c3 instala
+C 0x41c0 y el BASIC carga el segundo BIN
+C 0x41cd los rotulos del menu, a 0xDFEC
+L 0x41dc tabla_de_lineas
+C 0x41dc 0xB17C: la direccion de cada una de las 112 lineas del bufer
+C 0x420b hace falta la clave
+C 0x4210 0xFFFF: 65535
+C 0x421d el sonido, en la interrupcion
+L 0x4220 al_menu
+L 0x4238 partida_nueva
+B 0x4238 ===== EMPIEZA UNA PARTIDA ===== Variables a cero (tambien `faltaClave`), el marco, el marcador y los objetos como venian
+L 0x4270 marco_arriba
+L 0x42a7 marco_lados
+C 0x431d los objetos se gastan durante la partida: se copian de los originales
+L 0x431f nueva_vida
+L 0x4329 coloca
+C 0x4370 su Y y su X en esa pantalla: 0xD034, dos bytes por pantalla
+L 0x438b entra_en_pantalla
+B 0x438b ===== ENTRA EN UNA PANTALLA =====
+C 0x43c8 en la ultima se entra siempre por el borde izquierdo
+L 0x43cd bucle
+B 0x43cd ===== EL BUCLE DE LA PARTIDA =====
+B 0x43cd Una vuelta: repone el fondo en el bufer, mueve y pinta todo encima y lo vuelca. No espera a la pantalla
+L 0x43da bucle_suelo
+L 0x43e4 bucle_vivo
+L 0x43ee mira_derecha
+L 0x4415 mira_izquierda
+L 0x4437 mira_disparo
+C 0x445f un resto: aqui se escribia que efecto sonaba. La direccion 0 es de la ROM, asi que no hace nada
+L 0x4466 mira_salida_derecha
+B 0x4466 Como en la primera parte, por la derecha se pasa a la pantalla siguiente y por la izquierda a la anterior. Ademas hay ascensores y un salto
+B 0x4466 al agua
+L 0x4491 mira_salida_izquierda
+L 0x44b6 mira_arriba
+L 0x44d9 mira_granada
+C 0x44fe la granada sale ocho lineas mas arriba que un disparo y ocupa su sitio en la lista
+C 0x4518 otro resto: escribe en la ROM
+L 0x451f mira_abajo
+L 0x4556 mira_si_suelta
+L 0x456f mira_si_suelta_granada
+L 0x4588 mira_foso
+C 0x45a3 por debajo de la linea 84, y sin ascensor, se cae
+L 0x45a6 mira_golpes
+L 0x45b0 mira_salto
+L 0x45ba mira_abortar
+L 0x45cc mira_canon
+L 0x45d7 mira_premio
+L 0x45e2 mira_jefe
+L 0x45ed mira_pausa
+L 0x4601 pinta_lo_suyo
+C 0x461a su caja: 21 lineas de alto (13 agachado) y 4 medios caracteres de ancho
+C 0x46c1 cien giros por marcha, y a la cuarta se acaba
+L 0x46e8 pinta_protagonista
+C 0x46ff 0xB5A1 + el paso + el lado
+C 0x471b el marcador y el dado de los enemigos, una vuelta de cada cinco
+L 0x4736 cierra_vuelta
+L 0x473c anda
+B 0x473c Tres dibujos de 146 bytes por lado; los otros dos lados van a 584 (izquierda) y 1168 (trepando)
+L 0x4770 anda_si_puede
+L 0x4797 salta
+B 0x4797 El salto dura diez vueltas y sube lo que diga la tabla de 0x7C4E: hasta 20 lineas
+L 0x47c6 salta_y_avanza
+L 0x47ef cae
+B 0x47ef Mira si pisa algo, en las tres lineas de debajo de los pies. Primero, el ascensor (clase 2); luego, lo solido
+C 0x481b que busque la clase 2
+L 0x4836 cae_sin_ascensor
+L 0x484d cae_mira
+C 0x485e clases 0 a 3: suelo
+L 0x4877 cae_sobre
+L 0x4884 mira_delante
+L 0x48cf choca_de_lado
+L 0x48ed choca_con_roca
+C 0x48fe la clase 10 solo deja pasar si se lleva algo alrededor
+L 0x490b choca_con_pinchos
+C 0x491f la clase 11 lo lanza hacia atras
+L 0x4930 pisa_mina
+B 0x4930 Clase 9: la mina. Explota, lo lanza de un salto y le cuesta una vida
+C 0x498c el efecto lleva ruido, pero en esta voz se abre el del canal C y no se oye (0xCF53 en la primera parte, aqui 0x706D)
+L 0x49a0 coge
+B 0x49a0 Clase 4, energia; 6, cinco granadas; 7, el traje
+L 0x49c7 coge_granadas
+C 0x49f1 otro resto: escribe en la ROM
+L 0x49f8 coge_traje
+B 0x49f8 El traje le da vueltas alrededor y, mientras se tiene, caer al agua no mata: lleva a la pantalla 21
+L 0x4a4d coge_fin
+L 0x4a4e llena_energia
+B 0x4a4e La barra de energia: cuatro caracteres pintados de arriba abajo en la columna 22, con color 0x81
+L 0x4aae mira_techo
+L 0x4adf sube_o_baja
+L 0x4ae9 sube_o_baja_1
+L 0x4af1 sube_o_baja_2
+C 0x4af1 las escaleras son aqui la clase 8
+L 0x4b1b sube_o_baja_3
+C 0x4b4a se pone a la X de la escalera
+L 0x4b56 se_agacha
+L 0x4b71 salta_empieza
+L 0x4b83 busca_escalera
+L 0x4ba5 trepa
+L 0x4bf5 dispara
+B 0x4bf5 Tres sitios, para disparos y granadas: con las granadas en el aire se dispara menos
+L 0x4c06 dispara_busca
+L 0x4c54 prepara_disparo
+L 0x4c7a prepara_sonido
+L 0x4c9c mueve_disparos
+L 0x4cb9 mueve_un_disparo
+C 0x4d05 la granada atraviesa el decorado: solo mira los enemigos
+L 0x4d28 mueve_disparo_enemigo
+L 0x4d3d mueve_disparo_avanza
+L 0x4d85 enemigo_tocado
+C 0x4d85 los que estan naciendo no se tocan
+L 0x4d95 enemigo_tocado_1
+L 0x4dbb enemigo_tocado_granada
+C 0x4dc3 una granada lo mata de una vez, aguante lo que aguante; y sigue adelante
+L 0x4dc7 estatua_tocada
+B 0x4dc7 ===== EL SECRETO DE LA PANTALLA 12 ===== La estatua con cuernos del piso de arriba (clase 3) cuenta los disparos que recibe. Al llegar a cuarenta, el
+B 0x4dc7 protagonista se queda con unos rayos alrededor (0x9AEB)
+C 0x4dd2 un trozo salta de un color al azar
+L 0x4e5e suena_coger
+L 0x4e63 suena_coger_1
+L 0x4e73 suena_coger_lento
+L 0x4e7b enemigo_golpeado
+B 0x4e7b Cada enemigo aguanta tantos disparos como su clase mas uno
+L 0x4e8c enemigo_golpeado_1
+L 0x4eb6 enemigo_aguanta
+L 0x4ec3 canon_tocado
+C 0x4edd al decimo disparo
+C 0x4eff 500, que se ven como 5000 puntos
+L 0x4f41 decorado_tocado
+L 0x4f58 decorado_tocado_otro
+L 0x4f63 disparo_acaba
+L 0x4f6e un_byte_al_azar
+L 0x4f75 enemigo_muere
+C 0x4f7c si esta el jefe, el golpe es suyo
+L 0x4f7f enemigo_muere_1
+C 0x4f7f los puntos: la clase, mas uno. Se ven con un cero detras
+L 0x4fcf nueva_explosion
+L 0x4fe0 nueva_explosion_busca
+L 0x5033 mueve_explosiones
+L 0x5044 mueve_una_explosion
+C 0x5073 la tabla de 0x7C7A: que dibujo toca en cada paso
+L 0x50d4 saca_enemigos
+B 0x50d4 ===== ENEMIGOS ===== Escribe los puntos y tira un dado por cada enemigo de la lista de la pantalla (0x7E14). Nunca hay mas de cuatro
+D 0x50f5 0x50f7 textoCeroPuntos El cero de detras de los puntos: no lo lleva la variable
+L 0x5114 saca_uno
+L 0x516b saca_otro
+L 0x5178 enemigos_fijos
+B 0x5178 El ultimo enemigo, en la pantalla 22
+C 0x51ab y su ficha, ya en marcha
+L 0x51ba jefe_empieza
+B 0x51ba Si se vuelve a entrar despues de morir, el jefe sigue por donde iba: con alas, o ya sin ellas
+L 0x51f2 enemigo_nuevo
+L 0x5248 lee_objetos
+B 0x5248 ===== EL OBJETO DE LA PANTALLA ===== Uno como mucho: 2, ascensor; 5, canon; 6, granadas; 7, traje; 0xFF, ninguno
+L 0x526c objeto_ascensor
+C 0x5293 si ha venido en el, sigue desde el extremo por el que llega
+L 0x52d1 objeto_premio
+L 0x52f8 objeto_canon
+L 0x5328 busca_sitio_enemigo
+L 0x5339 busca_sitio_enemigo_1
+L 0x5362 sitio_enemigo
+B 0x5362 Siempre del mismo sitio, desde un borde. Los que salen por el derecho van hacia la izquierda; si salen por el medio, nacen entre explosiones
+L 0x53ee mueve_enemigos
+C 0x53f6 con el jefe en pantalla no hay otros
+L 0x53f7 mueve_enemigos_1
+L 0x540d mueve_un_enemigo
+L 0x541b mueve_enemigo_nace
+L 0x5470 mueve_enemigo_lee
+L 0x54b6 mueve_enemigo_clase
+L 0x54dd mueve_enemigo_fuera
+L 0x5501 pinta_enemigo
+L 0x557f choca_con_el
+C 0x55a7 tocar a un enemigo cuesta dos rombos, y el enemigo muere
+C 0x55ad otro resto: escribe en la ROM
+L 0x558d choca_con_el_1
+L 0x55c2 te_toca
+L 0x55ea mueve_zancudo
+B 0x55ea Clase 0, el zancudo: anda con dos patas. Si no pisa nada cae, y sus pasos suenan
+L 0x562b zancudo_pisa
+L 0x567e zancudo_sigue
+L 0x5681 zancudo_cae
+L 0x56b6 zancudo_cae_1
+L 0x56dd zancudo_dibujo
+C 0x56dd tres dibujos de 242 bytes
+L 0x56ee elige_dibujo
+B 0x56ee Clases 1 (vuela, dos dibujos por lado) y 2 (anda, tres por lado): 194 bytes cada uno
+C 0x570f por donde empiezan, en 0x7C68
+L 0x5768 elige_dibujo_1
+L 0x5773 mira_delante_enemigo
+C 0x5783 el que anda se para al borde del suelo
+L 0x57cd media_vuelta_al_azar
+L 0x57e2 un_paso_atras
+L 0x57ee persigue
+C 0x57ee dos lineas por vuelta, hacia la altura del protagonista
+L 0x580f enemigo_dispara
+L 0x5820 enemigo_dispara_busca
+L 0x589c enemigo_dispara_lado
+L 0x58b3 mueve_balas
+L 0x58d0 mueve_una_bala
+L 0x595d bala_te_da
+C 0x5980 un rombo
+C 0x599f y otro si es del jefe
+L 0x59a3 repone_fondo
+C 0x59a3 3360 bytes: los puntos de la ventana sin nada encima
+L 0x59b0 vuelca
+L 0x59ec suena_a_ritmo
+L 0x59f8 menu
+B 0x59f8 ===== EL MENU ===== Hasta que no se da la clave, "3 JUGAR" no hace nada y sale una cuarta linea
+C 0x5a9c un salto de linea, que con el cursor abajo vuelve arriba
+L 0x5a6c menu_rotulos
+L 0x5b4b menu_tecla
+L 0x5b7f menu_joystick
+C 0x5b88 los numeros de la palanca y el boton del mando 1
+L 0x5bb2 menu_jugar
+L 0x5bc5 menu_clave
+L 0x5bd8 menu_otra
+L 0x5bdb borra_flecha
+L 0x5bed pide_clave
+B 0x5bed ===== LA CLAVE ===== Lee un numero con el INPUT de la biblioteca y lo compara, entero, con 65535. El INPUT guarda dieciseis bits: -1 y,
+B 0x5bed con el & delante, FFFF, dan lo mismo y tambien valen
+C 0x5c1b son iguales?
+C 0x5c28 ya se puede jugar
+L 0x5c81 clave_mala
+L 0x5caa borra_clave
+L 0x5cde elige_teclas
+B 0x5cde Pide las ocho teclas (desde la N) con sus nombres, de siete letras
+L 0x5cf2 elige_una_tecla
+L 0x5cff elige_letra
+C 0x5d28 IZQUIERDA tiene nueve letras: las dos ultimas van aparte
+L 0x5da6 pinta_granadas
+L 0x5de5 pinta_vidas
+L 0x5e0d pinta_marcador
+B 0x5e0d 224 caracteres del marcador (0x7A0E) y, detras, el atributo de cada uno, que se pasa a color del MSX con la tabla de 0xB09C
+L 0x5e27 pinta_marcador_uno
+L 0x5e5d game_over
+B 0x5e5d ===== EL FINAL ===== Al caer el ultimo enemigo sale GAME  OVER y, con una tecla, el menu. No hay mas
+L 0x5e87 cambia_enemigos
+B 0x5e87 Los enemigos de la pantalla que se deja se guardan. Si se vuelve a ella nada mas salir, siguen donde estaban
+C 0x5ea3 escribe una palabra, no un byte: pisa tambien la X, que se vuelve a poner despues
+L 0x5ea3 cambia_enemigos_uno
+L 0x5edb cambia_enemigos_limpia
+L 0x5efe baja_energia
+B 0x5efe Borra una linea de la barra por cada golpe: 32 lineas en total. En la ultima, muere
+L 0x5f39 muere
+L 0x5f5c cae_al_foso
+C 0x5f63 sin el traje, muere
+L 0x5f66 cae_al_agua
+C 0x5f6f mientras se hunde, dos rombos por vuelta
+C 0x5f79 y de la linea 110 para abajo, a la pantalla 21, arriba a la izquierda; se queda sin lo que lleva alrededor
+L 0x5f90 golpe_doble
+L 0x5f99 golpe
+L 0x5fa3 muriendose
+L 0x5fbe muriendose_1
+L 0x5fe6 borra_pantalla
+L 0x5ff1 mueve_jefe
+B 0x5ff1 ===== EL ULTIMO ENEMIGO ===== Va de derecha a izquierda, baja a buscarte y dispara apuntando. A los treinta golpes se queda sin alas, a los
+B 0x5ff1 sesenta sin cuerpo (queda la cabeza con un fuego debajo) y a los cien se acaba el juego
+L 0x6023 jefe_pinta
+L 0x602d jefe_pinta_bajo
+L 0x6037 jefe_pinta_cuerpo
+C 0x6037 sus tiros
+C 0x6041 con la boca abierta mientras dispara
+L 0x604f jefe_pinta_cabeza
+L 0x6059 jefe_fases
+L 0x6066 jefe_fase_alas
+L 0x6073 jefe_fase_0
+L 0x6092 jefe_fase_1
+L 0x60b4 jefe_fase_2
+L 0x60c1 jefe_fase_3
+L 0x60e3 jefe_fase_4
+C 0x60f6 arriba del todo: otra vez
+C 0x6105 tras los treinta golpes, se le van las alas entre explosiones
+L 0x612a jefe_fase_5
+L 0x6137 jefe_fase_6
+L 0x6144 jefe_fase_18
+L 0x6157 jefe_fase_19
+L 0x6167 jefe_fase_20
+L 0x6174 jefe_revienta
+C 0x61bc seis vueltas por tanda
+C 0x61d6 y siete tandas al morir
+L 0x61f7 jefe_dispara
+L 0x6227 jefe_fin
+L 0x6228 jefe_se_acerca
+L 0x6252 jefe_se_acerca_1
+L 0x6266 jefe_baja
+L 0x627f jefe_en_el_suelo
+L 0x628f jefe_salta
+C 0x628f la curva de 0x7C5A
+L 0x62d5 jefe_a_tu_altura
+L 0x62ea jefe_a_tu_altura_1
+L 0x62f4 jefe_a_tu_lado
+L 0x630c jefe_a_tu_lado_1
+L 0x6316 jefe_se_va
+L 0x6321 jefe_se_va_1
+L 0x6334 jefe_cambia
+L 0x6353 jefe_da_un_salto
+L 0x638c jefe_tocado
+C 0x639f treinta: pierde las alas
+C 0x63ae sesenta: pierde el cuerpo
+C 0x63d6 cien: se acabo
+C 0x63ef cien puntos por golpe, pero en una variable que no se escribe en ningun sitio: el marcador no los suma
+L 0x63a4 jefe_tocado_60
+L 0x63cc jefe_tocado_100
+L 0x63ef jefe_tocado_puntos
+L 0x63fa pinta_cabeza
+C 0x640a 1, la boca cerrada (0xA17D); 67, abierta (0xA1BF)
+C 0x6423 y la caja con la que se choca
+L 0x6442 pinta_fuego
+L 0x648f pinta_cuerpo
+C 0x64ab tres dibujos de 386 bytes
+L 0x650d pinta_alas
+C 0x6520 el ala de detras, 194 bytes
+C 0x654d y la de delante: 450 en el primer dibujo
+L 0x6581 choca_decorado
+L 0x6596 choca_protagonista
+L 0x65ab choca_enemigo
+L 0x65cb explosiones_muerte
+L 0x65f0 explosiones_juntas
+L 0x65fa explosiones_repartidas
+L 0x661d explosiones_una
+L 0x666f mueve_ascensor
+B 0x666f ===== LOS ASCENSORES ===== Dieciseis bytes: clase, Y, X, alto, ancho, cuadros parado, hacia donde va, su proximo tope (8 a 11), cuatro topes,
+B 0x666f la pantalla a la que lleva y por donde sigue al llegar. Van y vienen entre los topes y se paran cuarenta vueltas en cada uno
+C 0x6685 su ficha de choque
+C 0x6691 la plataforma, 0x9C71
+C 0x66b0 y su techo, 32 lineas mas arriba (0xC871)
+L 0x66f2 ascensor_anda
+L 0x6740 ascensor_guarda
+L 0x6788 ascensor_abajo
+C 0x6764 con la plataforma en la linea 8 pasa a la pantalla de arriba
+C 0x6788 y en la 124, a la de abajo
+L 0x67ac ascensor_espera
+L 0x67b9 ascensor_tope
+L 0x67c6 ascensor_tope_1
+L 0x67d5 ascensor_tope_2
+L 0x67e5 ascensor_media_vuelta
+L 0x67f0 monta_en_ascensor
+C 0x67f0 mientras anda lo lleva en medio; parado es un suelo como otro cualquiera
+L 0x6823 no_monta
+L 0x6826 pinta_con_su_color
+L 0x6831 mueve_canon
+L 0x686b pinta_premio
+C 0x6884 98 bytes: el de granadas (0xA6EB) y el del traje (0xA74D)
+L 0x68a1 dispara_apuntando
+L 0x68ba dispara_desde
+B 0x68ba Un tiro que va hacia el protagonista, como en la primera parte
+L 0x68cb dispara_apuntando_busca
+L 0x6a0c suena_tiro
+L 0x6a28 suena_tiro_canon
+L 0x6a3d mueve_tiros
+L 0x6a4e mueve_un_tiro
+L 0x6b14 monta_pantalla
+B 0x6b14 ===== MONTA UNA PANTALLA ===== Una lista de piezas: Y, X, dibujo y clase. Si la clase pasa de 251 la pieza se repite y lleva dos bytes mas,
+B 0x6b14 cuantas veces y la clase de verdad. Los colores van en otra lista, uno por pieza
+L 0x6b91 monta_pieza
+C 0x6bbe las columnas de los lados del marco, en magenta
+L 0x6bcf monta_lados
+C 0x6bfc copia los puntos y los atributos al fondo
+C 0x6c1f y una pared de 8 lineas en la 104, por fuera del borde izquierdo
+L 0x6c48 monta_pieza_pinta
+C 0x6c6e a la tabla de choques: clase, Y, X, alto y ancho
+C 0x6cae la mina: una caja mas pequena que su dibujo
+L 0x6cd5 monta_pieza_color
+C 0x6d01 un color de mas de 120 es el numero de una tabla: un atributo por caracter
+L 0x6d07 monta_pieza_repite
+L 0x6d3a monta_pieza_sigue
+L 0x6d6a tabla_de_color
+L 0x6d82 colorea_pieza
+L 0x6dcb repite_pieza
+B 0x6dcb 0xFC, hacia la derecha; 0xFD, hacia la derecha y cambiando al dibujo siguiente; 0xFE, hacia abajo; 0xFF, hacia abajo y cambiando
+L 0x6dde repite_una
+D 0x6eee 0x6f5c resto_6eee El final de otra version del programa (el jp 0xD178 de volver al BASIC) y un trozo de dibujo
+D 0x6f60 0x6f63 sonidoVars Con un 1, el efecto que suena no se corta; cuadros por paso; y la copia del registro 7
+D 0x7069 0x7081 voces Las tres voces, de ocho bytes: en marcha, espera, por donde va, mascaras del ruido, registro del periodo y del volumen
+F 0x7069 8
+D 0x7081 0x70b3 efectoCoger Efecto: coger el traje, la estatua de la pantalla 12 y el final
+D 0x70b3 0x70c7 efectoPasos Efecto: los pasos del zancudo
+D 0x70c7 0x70f9 efectoGranada Efecto: lanzar una granada y elegir tecla
+D 0x70f9 0x7117 efectoSinUso Un efecto que esta igual en las dos partes; ninguna de las dos pide su direccion
+D 0x7117 0x7135 efectoMina Efecto: la mina
+D 0x7135 0x715d efectoDisparo Efecto: el disparo
+D 0x715d 0x7171 efectoTiroJefe Efecto: dispara el ultimo enemigo
+D 0x7171 0x718f efectoTiro Efecto: dispara un enemigo, y coger energia
+D 0x718f 0x71c6 efectoExplosion Efecto: un enemigo que muere, una bala que da y morir
+D 0x71c6 0x7a08 piezasPantallas Las piezas de las veintitres pantallas, seguidas. Cuatro bytes (Y, X, dos veces el numero del dibujo, clase) o seis si se repite
+D 0x7a08 0x7a0e relleno_7a08 Relleno
+D 0x7a0e 0x7aee marcador El marcador: siete filas de 32 caracteres. Lo que no son letras son trozos del dibujo
+F 0x7a0e 32
+D 0x7aee 0x7bd0 marcadorColores El atributo de cada uno
+F 0x7aee 32
+D 0x7bd0 0x7c08 nombresTeclas Los nombres de las ocho teclas, de siete letras: SUBIR, BAJAR, IZQUIER(DA), DERECHA, DISPARO, GRANADA, PARAR y ABORTAR
+F 0x7bd0 7
+D 0x7c08 0x7c4e dondePiezasPantalla Por pantalla: donde empiezan sus piezas, desde 0x71C6, y cuantos bytes ocupan
+F 0x7c08 3
+D 0x7c4e 0x7c5a curvaSalto Lo que sube el salto en cada vuelta: 1, 7, 13, 18, 20, 20, 18, 13, 7 y 0
+D 0x7c5a 0x7c68 curvaJefe Lo que sube o baja en cada vuelta el salto del ultimo enemigo
+D 0x7c68 0x7c70 dondeDibujosEnemigo Donde empiezan los dibujos de las clases 1 y 2, por lado, desde 0x90BF
+F 0x7c68 w2
+D 0x7c70 0x7c7a medidasEnemigo Alto y ancho de la caja de cada clase; el segundo byte tambien dice por donde sale su bala
+F 0x7c70 2
+D 0x7c7a 0x7c8e pasosExplosion Que dibujo toca en cada paso de una explosion, por color
+F 0x7c7a w2
+D 0x7c8e 0x7cac dondeObjetos Donde empieza el objeto de cada pantalla, desde 0x7D4D, y relleno
+D 0x7cac 0x7d4d objetosOriginales Los objetos de las pantallas: 2, ascensor, dieciseis bytes; 5, canon; 6, granadas; 7, traje; 0xFF, nada
+D 0x7d4d 0x7dfb objetos Los que se gastan en la partida. Al empezar se les copia encima 0x7CAC
+D 0x7dfb 0x7e14 dondeEnemigos Donde empiezan los enemigos de cada pantalla, desde 0x7E14, y relleno
+D 0x7e14 0x7ecb enemigosPantallas Los enemigos de cada pantalla: lo facil que es que salgan (de 256, sin contar 26 que se le suman), su clase, Y y X
+D 0x7ecb 0x7f04 resto_7ecb Relleno y restos
+D 0x7f04 0x7f9c tablasColor Las tablas de color: alto, ancho y un atributo por caracter
+D 0x7f9c 0x7fea dondePiezas Donde esta el dibujo de cada una de las 39 piezas, desde 0xBDBD
+F 0x7f9c w8
+D 0x7fea 0x8000 resto_7fea Un trozo de letra
+D 0x906a 0x90be resto_906a Un trozo del programa compilado (dibujar el marco) de otra version
+D 0x90be 0x90bf filaMenu La fila de la flecha del menu
+D 0x90bf 0x9395 dibujosZancudo El que anda con dos patas (clase 0): tres de 40 x 6
+F 0x90bf 2,6
+D 0x9395 0x969d dibujosVolador El que vuela (clase 1): dos por lado, 24 x 8
+F 0x9395 2,8
+D 0x969d 0x9b29 dibujosSoldado El que anda (clase 2): tres por lado, 32 x 6
+F 0x969d 2,6
+D 0x9b29 0x9b6d dibujosNegros Dos cuadros negros de 16 x 2: estan detras del soldado y ninguna rutina carga su direccion
+F 0x9b29 2,2
+D 0x9b6d 0x9c71 dibujosRayos Los rayos del secreto de la pantalla 12: dos de 16 x 8
+F 0x9b6d 2,8
+D 0x9c71 0x9cc3 dibujoAscensor La plataforma del ascensor: 8 x 10
+F 0x9c71 2,10
+D 0x9cc3 0x9cf5 dibujoCanon El canon: 8 x 6
+F 0x9cc3 2,6
+D 0x9cf5 0x9e79 dibujosAlaDetras El ultimo enemigo: el ala de detras, dos de 32 x 6
+F 0x9cf5 2,6
+D 0x9e79 0xa03b dibujoAlaAbierta El ala de delante, abierta: 32 x 14
+F 0x9e79 2,14
+D 0xa03b 0xa17d dibujoAlaCerrada Y cerrada: 32 x 10
+F 0xa03b 2,10
+D 0xa17d 0xa1bf dibujoCabeza Su cabeza: 16 x 4
+F 0xa17d 2,4
+D 0xa1bf 0xa221 dibujoCabezaAbierta Con la boca abierta: 24 x 4
+F 0xa1bf 2,4
+D 0xa221 0xa265 dibujosFuego El fuego que le queda debajo cuando pierde el cuerpo: dos de 16 x 2
+F 0xa221 2,2
+D 0xa265 0xa6eb dibujosCuerpo Su cuerpo: tres de 48 x 8
+F 0xa265 2,8
+D 0xa6eb 0xa74d dibujoGranadas El premio de cinco granadas: 16 x 6
+F 0xa6eb 2,6
+D 0xa74d 0xa78f dibujoTraje El traje: 16 x 4
+F 0xa74d 2,4
+D 0xa78f 0xa893 dibujosEscudo Lo que da vueltas alrededor con el traje puesto: dos de 16 x 8
+F 0xa78f 2,8
+D 0xa893 0xa8a2 dondeTablasColor Donde empieza cada tabla de color, desde 0x7F04
+D 0xa8a2 0xa8d4 dondeColores Donde empiezan los colores de cada pantalla, desde 0xA8D4
+F 0xa8a2 w8
+D 0xa8d4 0xaa77 coloresPiezas Un color por pieza. Hasta 0x78, un atributo para toda; desde 0x80, el numero de una tabla
+D 0xaa77 0xac4f letra La letra: 59 caracteres, del espacio a la Z. Del ! al . y del : al @ son trozos del marcador
+F 0xaa77 8
+L 0xac4f altavoz
+B 0xac4f ===== EL SONIDO DE UN SPECTRUM ===== Una rutina de efectos que mueve el altavoz del Spectrum: escribe en el puerto 0xFE y cambia el bit 4.
+B 0xac4f El efecto que suena va en 0xAC50, y los POKE 0 que el programa hace todavia al disparar, al coger y al morir un enemigo son lo que queda
+B 0xac4f de pedirlos. Aqui no la llama nadie
+C 0xac4f el efecto pedido
+C 0xac52 ninguno: una espera
+L 0xac54 altavoz_espera
+L 0xac5d altavoz_efecto
+C 0xac5e bit 7: ya esta en marcha
+C 0xac62 si no, lo marca y busca donde empieza en la tabla
+L 0xac6b altavoz_busca
+C 0xac6b los efectos acaban en 0
+L 0xac74 altavoz_paso
+C 0xac74 por donde va
+C 0xac7c un 0: se acabo
+L 0xac83 altavoz_orden_1
+C 0xac86 25 vueltas, cada vez mas cortas
+C 0xac89 el altavoz del Spectrum
+C 0xac8b cambia el bit 4
+L 0xac95 altavoz_orden_2
+C 0xac98 siempre igual de largas: un tono
+L 0xaca7 altavoz_orden_3
+C 0xacaf el registro R: ruido
+L 0xacbb altavoz_orden_4
+C 0xacc0 ruido, y ratos tambien al azar
+L 0xacd4 altavoz_orden_5
+L 0xaced altavoz_orden_6
+C 0xacfb y acaba con la orden 1
+D 0xacfe 0xad01 pAltavoz Por donde va el efecto
+D 0xad01 0xad7b efectosAltavoz Sus efectos: una ristra de ordenes (1 a 6) por efecto, acabada en 0; relleno
+D 0xad7b 0xaecf fichas Las fichas de la partida: enemigos, disparos, tiros, balas, explosiones, choques y protagonista. En la cinta, ceros
+D 0xaecf 0xaed7 teclas Los numeros de las ocho teclas (fila x 8 + bit)
+D 0xaed7 0xaf2d relleno_aed7 Relleno
+D 0xaf6c 0xaf70 relleno_af6c Relleno
+D 0xb083 0xb09c relleno_b083 Relleno
+D 0xb09c 0xb11c coloresMSX El color del MSX de cada atributo: tinta en los bits 0-2, papel en los 3-5 y brillo en el 6
+F 0xb09c 8
+D 0xb11c 0xb15c barra Las 32 direcciones de la VRAM de la barra de energia, de arriba abajo
+F 0xb11c w8
+D 0xb15c 0xb17c resto_b15c La barra en las direcciones de una pantalla de Spectrum (0x48A1-0x4FC1). No las lee nadie
+F 0xb15c w8
+D 0xb17c 0xb25c lineasBufer La direccion de cada una de las 112 lineas del bufer. En la cinta van las de otra version; 0x41DC pone las buenas
+F 0xb17c w8
+D 0xb2c6 0xb2ca relleno_b2c6 Relleno entre las dos busquedas
+D 0xb335 0xb338 relleno_b335 Relleno
+D 0xb33c 0xb387 dibujoVars Las cuentas del dibujo que se pinta: medidas, tabla de lineas, que parte se ve y el bufer de una linea (0xB348)
+D 0xb5a1 0xba31 dibujosProtagonista Ocho dibujos de 24 lineas x 6 medios caracteres: tres pasos y agachado, a la derecha y a la izquierda
+F 0xb5a1 2,6
+D 0xba31 0xbb55 dibujosTrepando Dos de espaldas, trepando
+F 0xba31 2,6
+D 0xbb55 0xbb67 dibujoDisparo El disparo (8 x 2)
+F 0xbb55 2,2
+D 0xbb67 0xbbcb dibujosGranada La granada, en arco, hacia cada lado: 24 x 2
+F 0xbb67 2,2
+D 0xbbcb 0xbbdd dibujoBala La bala de los que vuelan
+F 0xbbcb 2,2
+D 0xbbdd 0xbbef dibujoTiro El tiro apuntado y la bala del soldado
+F 0xbbdd 2,2
+D 0xbbef 0xbc31 dibujoTiroJefe El tiro del ultimo enemigo
+F 0xbbef 2,4
+D 0xbc31 0xbdbd dibujosExplosion Seis dibujos de 16 x 4: el circulo pequeno, el grande y las estrellas
+F 0xbc31 2,4
+D 0xbdbd 0xcefb dibujosPiezas Los dibujos de las 39 piezas del decorado
+D 0xcefb 0xcf19 relleno_cefb Relleno
+D 0xd007 0xd034 resto_d007 Un trozo de programa que llama al MSX-DOS (call 5): no es del juego
+D 0xd034 0xd062 entradas La Y y la X con la que se vuelve a empezar en cada pantalla
+F 0xd034 2
+D 0xd062 0xd09a resto_d062 Mas restos del MSX-DOS. El byte que cae en 0xD098 es el que hace que el arranque salte a la copia
+D 0x5325 0x5328 salto_5325 Un GOTO detras de un RETURN: el objeto que no era de ninguna clase volvia a leerse. No se llega nunca
+C 0x4a34 al perder una vida se pone a 0 (0x4332), y el objeto ya no esta: sin otro traje no hay manera de llegar a la 21
+C 0x4e32 igual a cuarenta, no mas de cuarenta: el contador sigue subiendo y hasta que da la vuelta (256 disparos mas) no hay otros rayos

@@ -1,0 +1,9 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+D 0xdfea 0xe05c rotuloSnatcho SNATCHO'S, a mano: 16 lineas x 7 caracteres
+D 0xe05c 0xe3de rotuloGameOver GAME OVER: 32 lineas x 28 caracteres. El menu lo pinta en dos mitades, cada una de un color
+D 0xe3de 0xe4a0 rotuloSudon MSX by P.Sudon: 16 lineas x 12 caracteres
+F 0xdfea 2,7
+F 0xe05c 2,28
+F 0xe3de 2,12
+B 0xdfea ===== LOS ROTULOS DEL MENU ===== Los mismos en las dos caras. Vienen al principio del primer BIN y el arranque los pone aqui (en la segunda
+B 0xdfea parte, dos bytes mas arriba). Cada uno lleva delante su alto en lineas y su ancho en caracteres; los puntos van linea a linea, sin mascara

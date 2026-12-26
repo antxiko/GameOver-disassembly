@@ -1,0 +1,556 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+L 0xac4f altavoz
+L 0xac54 altavoz_espera
+L 0xac57 altavoz_espera_1
+L 0xac5d altavoz_efecto
+L 0xac6b altavoz_busca
+L 0xac74 altavoz_paso
+L 0xac83 altavoz_orden_1
+L 0xac89 altavoz_orden_1_1
+L 0xac8e altavoz_orden_1_2
+L 0xac95 altavoz_orden_2
+L 0xac9b altavoz_orden_2_1
+L 0xaca0 altavoz_orden_2_2
+L 0xaca7 altavoz_orden_3
+L 0xacad altavoz_orden_3_1
+L 0xacb4 altavoz_orden_3_2
+L 0xacbb altavoz_orden_4
+L 0xacc0 altavoz_orden_4_1
+L 0xaccd altavoz_orden_4_2
+L 0xacd4 altavoz_orden_5
+L 0xacdc altavoz_orden_5_1
+L 0xace5 altavoz_orden_5_2
+L 0xace8 altavoz_orden_5_3
+L 0xaced altavoz_orden_6
+L 0xacf0 altavoz_orden_6_1
+L 0xacf5 altavoz_orden_6_2
+L 0xaf2d colorea
+L 0xaf31 colorea_sigue
+L 0xaf5b colorea_fila
+L 0xaf5e colorea_caracter
+L 0xaf70 volcado_viejo
+L 0xaf73 volcado_viejo_2
+L 0xaf75 volcado_viejo_2_1
+L 0xafa5 volcado_viejo_colores
+L 0xafde volcado_viejo_corta
+L 0xafe5 volcado_viejo_linea
+L 0xaff3 volcado_viejo_linea_1
+L 0xb000 volcado_viejo_ldi
+L 0xb25c busca_choque
+L 0xb26c busca_choque_mira
+L 0xb279 busca_choque_otra
+L 0xb27e busca_choque_ficha
+L 0xb28d busca_choque_nada
+L 0xb294 se_tocan
+L 0xb2a8 se_tocan_alto
+L 0xb2ac se_tocan_x
+L 0xb2bc se_tocan_ancho
+L 0xb2c0 se_tocan_si
+L 0xb2ca busca_clase
+L 0xb2da busca_clase_mira
+L 0xb2e7 busca_clase_otra
+L 0xb2ec busca_clase_ficha
+L 0xb2fc busca_clase_nada
+L 0xb303 se_tocan_b
+L 0xb317 se_tocan_b_alto
+L 0xb31b se_tocan_b_x
+L 0xb32b se_tocan_b_ancho
+L 0xb32f se_tocan_b_si
+L 0xb338 pinta
+L 0xb33a pinta_medido
+L 0xb387 pinta_dibujo
+L 0xb395 pinta_medido_1
+L 0xb3ad recorta
+L 0xb3ba recorta_x
+L 0xb3c3 recorta_x_1
+L 0xb3d4 recorta_y
+L 0xb3ed recorta_arriba
+L 0xb401 recorta_abajo
+L 0xb40d recorta_lados
+L 0xb42b recorta_izquierda
+L 0xb437 recorta_x_negativa
+L 0xb447 recorta_derecha
+L 0xb450 no_se_ve
+L 0xb455 salta_lineas
+L 0xb466 salta_lineas_n
+L 0xb46d salta_lineas_una
+L 0xb470 salta_lineas_fin
+L 0xb479 elige_lector
+L 0xb48d elige_corrido
+L 0xb49e elige_pon
+L 0xb4a6 pon_colores
+L 0xb4c1 pon_colores_filas
+L 0xb4e8 pon_colores_tinta
+L 0xb4e9 pon_colores_tinta_1
+L 0xb4f1 pon_colores_fila
+L 0xb4f5 pon_colores_caracter
+L 0xb4ff pon_colores_sigue
+L 0xb50b linea_del_bufer
+L 0xb518 pinta_lineas
+L 0xb53b pinta_linea
+L 0xb55a pinta_byte
+L 0xb56c lee_linea_corrida
+L 0xb58c lee_linea_corrida_1
+L 0xb592 lee_linea
+L 0xcf19 vuelca_ventana
+L 0xcf40 vuelca_fila
+L 0xcf6c vuelca_espera
+L 0xcf6e vuelca_espera_1
+L 0xcf77 vuelca_caracteres
+L 0xcf79 vuelca_caracter
+L 0xcf8e vuelca_repuesto
+L 0xcf92 vuelca_del_fondo
+L 0xcf95 vuelca_color
+L 0xcfd1 vuelca_color_linea
+L 0xcfdd vuelca_salta
+L 0xcff3 vuelca_prepara
+C 0xac4f el efecto pedido
+C 0xac52 ninguno: una espera
+C 0xac5e bit 7: ya esta en marcha
+C 0xac62 si no, lo marca y busca donde empieza en la tabla
+C 0xac64 escribe dentro de la instruccion de 0xAC4F
+C 0xac6b los efectos acaban en 0
+C 0xac74 por donde va
+C 0xac7c un 0: se acabo
+C 0xac7f escribe dentro de la instruccion de 0xAC4F
+C 0xac86 25 vueltas, cada vez mas cortas
+C 0xac89 el altavoz del Spectrum
+C 0xac8b cambia el bit 4
+C 0xac98 siempre igual de largas: un tono
+C 0xacaf el registro R: ruido
+C 0xacc0 ruido, y ratos tambien al azar
+C 0xacfb y acaba con la orden 1
+C 0xaf2d salta los dos bytes que dicen donde estan los atributos
+C 0xaf31 la fila
+C 0xaf37 fila x 32
+C 0xaf40 0xF1C0
+C 0xaf41 la columna
+C 0xaf48 la tabla de colores
+C 0xaf4c alto
+C 0xaf4f ancho
+C 0xaf51 en el contador de cada fila
+C 0xaf57 lo que falta hasta la fila siguiente
+C 0xaf58 escribe dentro de la instruccion de 0xAF64
+C 0xaf5c el ancho lo escribe 0xAF51
+C 0xaf5e un atributo
+C 0xaf5f a los atributos
+C 0xaf62 todas las columnas
+C 0xaf64 y la fila de abajo
+C 0xaf69 todas las filas
+C 0xaf71 salta la otra entrada
+C 0xaf73 0xEB es ex de,hl: cambia el sentido de la copia
+C 0xaf75 en los dos sitios
+C 0xaf78 escribe dentro de la instruccion de 0xAFF7
+C 0xaf7b los colores
+C 0xaf7e el bucle de los patrones
+C 0xaf81 escribe dentro de la instruccion de 0xAFF9
+C 0xaf84 0 en la cinta: la linea
+C 0xaf8a por la tabla de lineas
+C 0xaf8e su sitio en la tabla
+C 0xaf94 dos medios caracteres por byte
+C 0xaf96 escribe dentro de la instruccion de 0xAFEF
+C 0xaf99 el paso
+C 0xafa0 0x70: 112 lineas
+C 0xafa5 el bucle de los colores
+C 0xafa8 escribe dentro de la instruccion de 0xAFF9
+C 0xafab 0 en la cinta: la linea
+C 0xafb1 linea / 8
+C 0xafb5 x 32
+C 0xafcd donde cortar la ristra de LDI
+C 0xafcf un ret en su sitio
+C 0xafd6 112 lineas / 8: las catorce filas
+C 0xafe3 el ret, segun el ancho
+C 0xafe5 la direccion de la linea
+C 0xaff4 copia una linea, en un sentido o en el otro
+C 0xaff9 todas las lineas
+C 0xaffd y repone el LDI
+C 0xb000 sesenta y seis LDI seguidos: se entra siempre por el primero y el ret puesto a mano decide cuantos
+C 0xb25c la lista
+C 0xb260 la caja
+C 0xb264 el numero de orden
+C 0xb267 a cual ha tocado
+C 0xb26a empieza por la 0
+C 0xb26f lo escribe 0xB294: 1 si se tocan
+C 0xb272 no se tocan: otra
+C 0xb274 aqui esta
+C 0xb278 vuelve con la ficha en 0xD09E
+C 0xb279 7 en la cinta; el programa pone 5 (decorado) o 12 (enemigos)
+C 0xb27e su clase
+C 0xb281 fin de la lista
+C 0xb286 un hueco: otra
+C 0xb288 una mas
+C 0xb290 a cual ha tocado
+C 0xb293 vuelve con 0xFFFF
+C 0xb294 de momento, no
+C 0xb295 escribe dentro de la instruccion de 0xB26F
+C 0xb298 su Y
+C 0xb29b menos la de la caja
+C 0xb29e la ficha empieza mas abajo
+C 0xb2a0 en positivo
+C 0xb2a2 cabe en el alto de la ficha?
+C 0xb2a5 no
+C 0xb2a8 empieza mas arriba: cabe en el alto de la caja?
+C 0xb2ab no llega
+C 0xb2ac y lo mismo con la X
+C 0xb2af su X
+C 0xb2b2 la ficha empieza mas a la derecha
+C 0xb2b6 cabe en el ancho de la ficha?
+C 0xb2b9 si: se tocan
+C 0xb2bc o en el de la caja
+C 0xb2bf no llega
+C 0xb2c0 se tocan
+C 0xb2c2 escribe dentro de la instruccion de 0xB26F
+C 0xb2ca la lista
+C 0xb2ce la caja
+C 0xb2d2 el numero de orden, desde -1
+C 0xb2d5 a cual ha tocado
+C 0xb2e0 no se tocan: otra
+C 0xb2e2 aqui esta
+C 0xb2e7 cinco bytes por ficha
+C 0xb2ec su clase
+C 0xb2ef fin
+C 0xb2f3 la que se busca
+C 0xb2f5 no es de esa clase: otra
+C 0xb2f7 cual es
+C 0xb2ff a cual ha tocado
+C 0xb304 escribe dentro de la instruccion de 0xB2DD
+C 0xb307 su Y
+C 0xb30a la Y de la caja
+C 0xb30d la ficha empieza mas abajo
+C 0xb311 cabe en su alto?
+C 0xb317 su alto
+C 0xb31a no llega
+C 0xb31b su X
+C 0xb31e su X
+C 0xb321 la ficha empieza mas a la derecha
+C 0xb325 cabe en su ancho?
+C 0xb328 si: se tocan
+C 0xb32b su ancho
+C 0xb32f se tocan
+C 0xb331 escribe dentro de la instruccion de 0xB2DD
+C 0xb338 a 0xB387: pinta el dibujo de 0xD09A en 0xD098
+C 0xb33a con el alto y el ancho ya puestos. No la usa nadie
+C 0xb387 el dibujo
+C 0xb38a alto
+C 0xb38c ancho
+C 0xb38e detras van las lineas
+C 0xb391 a 0xB33C
+C 0xb395 los parametros
+C 0xb399 las cuentas de aqui
+C 0xb39d que parte se ve
+C 0xb3a0 recto o corrido
+C 0xb3a3 los colores
+C 0xb3a6 se salta lo que no se ve
+C 0xb3a9 y pinta
+C 0xb3ad ancho en medios caracteres
+C 0xb3b0 a caracteres
+C 0xb3b2 la X
+C 0xb3b5 a caracteres; el bit que sale dice si va corrido
+C 0xb3b9 corrido ocupa uno mas
+C 0xb3ba a los caracteres que se ven
+C 0xb3bd X negativa?
+C 0xb3bf no es negativa
+C 0xb3c1 el bit 6 pasa a ser el signo
+C 0xb3c3 la columna
+C 0xb3c6 la Y
+C 0xb3c9 la linea
+C 0xb3cc el alto
+C 0xb3cf a las lineas que se ven
+C 0xb3d2 mas el alto
+C 0xb3d3 por donde acaba
+C 0xb3d4 la linea
+C 0xb3d7 arriba, la linea 0
+C 0xb3d9 abajo, la 112
+C 0xb3dc empieza por encima, con la Y negativa, o por debajo
+C 0xb3df empieza dentro
+C 0xb3e2 acaba antes de la linea 0: nada
+C 0xb3e5 solo lo que asoma
+C 0xb3e8 desde la linea 0
+C 0xb3ed Y negativa: lo que queda
+C 0xb3f0 nada
+C 0xb3f3 las lineas que se ven
+C 0xb3f6 tampoco
+C 0xb3f8 a las lineas que se ven
+C 0xb3fb desde la linea 0
+C 0xb3fc a la linea
+C 0xb402 se pasa de la 112?
+C 0xb403 acaba dentro: no se corta
+C 0xb405 la linea
+C 0xb408 hasta el borde
+C 0xb409 112 menos la linea
+C 0xb40a a las lineas que se ven
+C 0xb40d los caracteres
+C 0xb410 ninguno se salta por la izquierda
+C 0xb411 a los que se saltan
+C 0xb414 la columna
+C 0xb418 mas el ancho
+C 0xb419 por donde acaba
+C 0xb41b la columna 0
+C 0xb41d la 30
+C 0xb420 X negativa: empieza fuera por la izquierda
+C 0xb423 empieza dentro
+C 0xb427 no llega a asomar
+C 0xb429 tampoco
+C 0xb42b a los caracteres que se ven
+C 0xb42e desde la columna 0
+C 0xb42f a la columna
+C 0xb432 la columna, en positivo
+C 0xb433 los que se saltan
+C 0xb43c nada
+C 0xb449 cabe entero
+C 0xb44a hasta la columna 30
+C 0xb44b 30 menos la columna
+C 0xb44c a los caracteres que se ven
+C 0xb450 cero lineas: no se pinta
+C 0xb451 a las lineas que se ven
+C 0xb455 la Y
+C 0xb458 menos la primera linea que se ve
+C 0xb45e ninguna
+C 0xb467 el ancho: lo que ocupa cada linea
+C 0xb46e por cada linea que se salta
+C 0xb470 el puntero
+C 0xb474 el dibujo, desde la primera que se ve
+C 0xb475 al puntero
+C 0xb479 el ancho
+C 0xb47c bit 0 de la X
+C 0xb482 los bytes por linea
+C 0xb488 los de dibujo
+C 0xb48d los de dibujo
+C 0xb48f escribe dentro de la instruccion de 0xB56F
+C 0xb492 y los de mascara
+C 0xb495 uno mas, por lo que asoma al correrla
+C 0xb498 dibujo y mascara, para rrd
+C 0xb49e el call de 0xB53C
+C 0xb4a1 los bytes que hay del dibujo a su mascara
+C 0xb4a2 escribe dentro de la instruccion de 0xB55B
+C 0xb4a6 las lineas que se ven
+C 0xb4aa no se ve
+C 0xb4ab la linea
+C 0xb4b2 / 8
+C 0xb4b4 la fila
+C 0xb4b7 la Y
+C 0xb4ba no empieza en un caracter justo?
+C 0xb4bc 0x04: inc b
+C 0xb4be no: ocupa una fila mas
+C 0xb4c0 si: un nop en vez del inc b
+C 0xb4c1 el inc b de 0xB4E8
+C 0xb4c4 0xF1C1: la fila 0, columna 0 de la ventana
+C 0xb4ca x 32
+C 0xb4cf la columna
+C 0xb4d3 los caracteres que se ven
+C 0xb4d6 el ancho, a la cuenta de 0xB4F2
+C 0xb4d9 las lineas que se ven
+C 0xb4dc / 8
+C 0xb4e5 menos de ocho lineas: una fila
+C 0xb4e8 inc b o nada; lo escribe 0xB4C1
+C 0xb4e9 el color que se pide
+C 0xb4ec tinta y los dos bits de arriba
+C 0xb4ee escribe dentro de la instruccion de 0xB4FC
+C 0xb4f2 el ancho lo escribe 0xB4D6
+C 0xb4f6 0x40: intocable
+C 0xb4fa su papel
+C 0xb4fc la tinta nueva; la escribe 0xB4EE
+C 0xb500 todas las columnas
+C 0xb502 a la fila de abajo
+C 0xb508 todas las filas
+C 0xb50e la tabla de lineas
+C 0xb512 dos bytes por linea
+C 0xb518 los caracteres que se ven
+C 0xb51b escribe dentro de la instruccion de 0xB558
+C 0xb51e los que se saltan
+C 0xb521 escribe dentro de la instruccion de 0xB549
+C 0xb524 el bufer de una linea
+C 0xb527 lo que hay hasta su mascara
+C 0xb52c escribe dentro de la instruccion de 0xB554
+C 0xb52f la linea
+C 0xb532 IX, su sitio en la tabla de lineas
+C 0xb535 las lineas que se ven
+C 0xb539 nada que pintar
+C 0xb53a cuantas lineas
+C 0xb53c lee la linea: 0xB592 o 0xB56C
+C 0xb53f la direccion en el bufer
+C 0xb544 la direccion de la linea
+C 0xb549 0 en la cinta: la columna
+C 0xb54e del bufer en el que se escribe al que se lee: 0, es el mismo
+C 0xb554 el bufer de una linea
+C 0xb558 cuantos caracteres; lo escribe 0xB51B
+C 0xb55a lo que habia
+C 0xb55b lo que deja la mascara
+C 0xb55e y encima el dibujo
+C 0xb564 el byte siguiente
+C 0xb566 todos los caracteres
+C 0xb569 a la linea de abajo
+C 0xb56c el bufer de una linea
+C 0xb56f los bytes de dibujo; los escribe 0xB48F
+C 0xb572 el puntero
+C 0xb575 el dibujo
+C 0xb577 un 0 detras del dibujo y un 0xF delante de la mascara
+C 0xb57e la mascara
+C 0xb580 al puntero
+C 0xb583 y otro 0xF detras
+C 0xb586 el bufer de una linea
+C 0xb589 entra un 0 por la izquierda del dibujo
+C 0xb58c rrd: medio caracter a la derecha
+C 0xb58f todos los bytes
+C 0xb592 el bufer de una linea
+C 0xb595 dibujo y mascara; lo escribe 0xB482
+C 0xb598 el puntero
+C 0xb59b y deja el puntero en la linea siguiente
+C 0xb59d al puntero
+C 0xcf19 los atributos de esta vuelta
+C 0xcf1d la tabla de colores
+C 0xcf21 ningun caracter volcado todavia
+C 0xcf24 escribe dentro de la instruccion de 0xCF64
+C 0xcf27 los atributos del fondo
+C 0xcf2a escribe dentro de la instruccion de 0xCF92
+C 0xcf2d BC, la direccion en la VRAM; DE, 30
+C 0xcf30 240: ocho lineas del bufer
+C 0xcf33 las treinta columnas
+C 0xcf34 escribe dentro de la instruccion de 0xCF77
+C 0xcf37 las filas
+C 0xcf3a los puntos
+C 0xcf3d escribe dentro de la instruccion de 0xCF51
+C 0xcf42 una fila de la ventana
+C 0xcf47 las dos columnas del marco
+C 0xcf4e escribe dentro de la instruccion de 0xCF92
+C 0xcf57 ocho lineas mas abajo
+C 0xcf58 escribe dentro de la instruccion de 0xCF51
+C 0xcf5c 256 mas en la VRAM: la fila de abajo
+C 0xcf5f las catorce filas
+C 0xcf61 si se han volcado menos de 100 caracteres
+C 0xcf68 los que faltan
+C 0xcf6b han sido cien o mas
+C 0xcf6c un rato por cada uno, para que todas las vueltas duren parecido
+C 0xcf74 las veces que haga falta
+C 0xcf77 las columnas; lo escribe 0xCF34
+C 0xcf7b su atributo
+C 0xcf7e 0x81: de la vuelta anterior
+C 0xcf82 0x82: nada que hacer
+C 0xcf84 desde ahora, de la vuelta anterior
+C 0xcf88 0x80: con el color del fondo
+C 0xcf8e 0x82; en la pantalla 10 el programa lo cambia por 0x81 y se vuelca siempre
+C 0xcf92 su atributo en el fondo; la direccion la lleva 0xCF4E
+C 0xcf95 el atributo, como desplazamiento en la tabla de colores
+C 0xcf9d bit 6: escribir
+C 0xcfa2 ocho lineas, una cada 30 bytes
+C 0xcfa5 a la linea de abajo del bufer
+C 0xcfc1 0x2000 mas arriba, los colores
+C 0xcfcc el byte de color del MSX
+C 0xcfd3 las ocho lineas, del mismo color
+C 0xcfd6 cuenta uno
+C 0xcfda escribe dentro de la instruccion de 0xCF64
+C 0xcfdd el caracter siguiente de la VRAM
+C 0xcfe0 ocho bytes mas alla
+C 0xcfe7 escribe dentro de la instruccion de 0xCF92
+C 0xcfeb el caracter siguiente del bufer
+C 0xcff0 todas las columnas
+C 0xcff3 la fila
+C 0xcff7 la columna
+C 0xcffa x 8
+C 0xcffe 30
+C 0xd005 por ocho: 240
+D 0x906a 0x90be resto_906a Un trozo del programa compilado (dibujar el marco) de otra version
+D 0x90be 0x90bf filaMenu La fila de la flecha del menu
+D 0x90bf 0x9395 dibujosZancudo El que anda con dos patas (clase 0): tres de 40 x 6
+D 0x9395 0x969d dibujosVolador El que vuela (clase 1): dos por lado, 24 x 8
+D 0x969d 0x9b29 dibujosSoldado El que anda (clase 2): tres por lado, 32 x 6
+D 0x9b29 0x9b6d dibujosNegros Dos cuadros negros de 16 x 2: estan detras del soldado y ninguna rutina carga su direccion
+D 0x9b6d 0x9c71 dibujosRayos Los rayos del secreto de la pantalla 12: dos de 16 x 8
+D 0x9c71 0x9cc3 dibujoAscensor La plataforma del ascensor: 8 x 10
+D 0x9cc3 0x9cf5 dibujoCanon El canon: 8 x 6
+D 0x9cf5 0x9e79 dibujosAlaDetras El ultimo enemigo: el ala de detras, dos de 32 x 6
+D 0x9e79 0xa03b dibujoAlaAbierta El ala de delante, abierta: 32 x 14
+D 0xa03b 0xa17d dibujoAlaCerrada Y cerrada: 32 x 10
+D 0xa17d 0xa1bf dibujoCabeza Su cabeza: 16 x 4
+D 0xa1bf 0xa221 dibujoCabezaAbierta Con la boca abierta: 24 x 4
+D 0xa221 0xa265 dibujosFuego El fuego que le queda debajo cuando pierde el cuerpo: dos de 16 x 2
+D 0xa265 0xa6eb dibujosCuerpo Su cuerpo: tres de 48 x 8
+D 0xa6eb 0xa74d dibujoGranadas El premio de cinco granadas: 16 x 6
+D 0xa74d 0xa78f dibujoTraje El traje: 16 x 4
+D 0xa78f 0xa893 dibujosEscudo Lo que da vueltas alrededor con el traje puesto: dos de 16 x 8
+D 0xa893 0xa8a2 dondeTablasColor Donde empieza cada tabla de color, desde 0x7F04
+D 0xa8a2 0xa8d4 dondeColores Donde empiezan los colores de cada pantalla, desde 0xA8D4
+D 0xa8d4 0xaa77 coloresPiezas Un color por pieza. Hasta 0x78, un atributo para toda; desde 0x80, el numero de una tabla
+D 0xaa77 0xac4f letra La letra: 59 caracteres, del espacio a la Z. Del ! al . y del : al @ son trozos del marcador
+D 0xacfe 0xad01 pAltavoz Por donde va el efecto
+D 0xad01 0xad7b efectosAltavoz Sus efectos: una ristra de ordenes (1 a 6) por efecto, acabada en 0; relleno
+D 0xad7b 0xaecf fichas Las fichas de la partida: enemigos, disparos, tiros, balas, explosiones, choques y protagonista. En la cinta, ceros
+D 0xaecf 0xaed7 teclas Los numeros de las ocho teclas (fila x 8 + bit)
+D 0xaed7 0xaf2d relleno_aed7 Relleno
+D 0xaf2f 0xaf31 pAtributosMotor 0xF1C0, donde estan los atributos de la ventana
+D 0xaf6c 0xaf70 relleno_af6c Relleno
+D 0xb083 0xb09c relleno_b083 Relleno
+D 0xb09c 0xb11c coloresMSX El color del MSX de cada atributo: tinta en los bits 0-2, papel en los 3-5 y brillo en el 6
+D 0xb11c 0xb15c barra Las 32 direcciones de la VRAM de la barra de energia, de arriba abajo
+D 0xb15c 0xb17c resto_b15c La barra en las direcciones de una pantalla de Spectrum (0x48A1-0x4FC1). No las lee nadie
+D 0xb17c 0xb25c lineasBufer La direccion de cada una de las 112 lineas del bufer. En la cinta van las de otra version; 0x41DC pone las buenas
+D 0xb2c6 0xb2ca relleno_b29e Relleno entre las dos busquedas
+D 0xb2c6 0xb2ca relleno_b2c6 Relleno entre las dos busquedas
+D 0xb335 0xb338 relleno_b335 Relleno
+D 0xb33c 0xb387 dibujoVars Las cuentas del dibujo que se pinta: medidas, tabla de lineas, que parte se ve y el bufer de una linea (0xB348)
+D 0xb5a1 0xba31 dibujosProtagonista Ocho dibujos de 24 lineas x 6 medios caracteres: tres pasos y agachado, a la derecha y a la izquierda
+D 0xba31 0xbb55 dibujosTrepando Dos de espaldas, trepando
+D 0xbb55 0xbb67 dibujoDisparo El disparo (8 x 2)
+D 0xbb67 0xbbcb dibujosGranada La granada, en arco, hacia cada lado: 24 x 2
+D 0xbbcb 0xbbdd dibujoBala La bala de los que vuelan
+D 0xbbdd 0xbbef dibujoTiro El tiro apuntado y la bala del soldado
+D 0xbbef 0xbc31 dibujoTiroJefe El tiro del ultimo enemigo
+D 0xbc31 0xbdbd dibujosExplosion Seis dibujos de 16 x 4: el circulo pequeno, el grande y las estrellas
+D 0xbdbd 0xcefb dibujosPiezas Los dibujos de las 39 piezas del decorado
+D 0xcefb 0xcf19 relleno_cefb Relleno
+D 0xd007 0xd034 resto_d007 Un trozo de programa que llama al MSX-DOS (call 5): no es del juego
+D 0xd034 0xd062 entradas La Y y la X con la que se vuelve a empezar en cada pantalla
+D 0xd062 0xd09a resto_d062 Mas restos del MSX-DOS. El byte que cae en 0xD098 es el que hace que el arranque salte a la copia
+F 0x90bf 2,6
+F 0x9395 2,8
+F 0x969d 2,6
+F 0x9b29 2,2
+F 0x9b6d 2,8
+F 0x9c71 2,10
+F 0x9cc3 2,6
+F 0x9cf5 2,6
+F 0x9e79 2,14
+F 0xa03b 2,10
+F 0xa17d 2,4
+F 0xa1bf 2,4
+F 0xa221 2,2
+F 0xa265 2,8
+F 0xa6eb 2,6
+F 0xa74d 2,4
+F 0xa78f 2,8
+F 0xa8a2 w8
+F 0xaa77 8
+F 0xaf2f w1
+F 0xb09c 8
+F 0xb11c w8
+F 0xb15c w8
+F 0xb17c w8
+F 0xb5a1 2,6
+F 0xba31 2,6
+F 0xbb55 2,2
+F 0xbb67 2,2
+F 0xbbcb 2,2
+F 0xbbdd 2,2
+F 0xbbef 2,4
+F 0xbc31 2,4
+F 0xd034 2
+B 0xac4f ===== EL SONIDO DE UN SPECTRUM ===== Una rutina de efectos que mueve el altavoz del Spectrum: escribe en el puerto 0xFE y cambia el bit 4.
+B 0xac4f El efecto que suena va en 0xAC50, y los POKE 0 que el programa hace todavia al disparar, al coger y al morir un enemigo son lo que queda
+B 0xac4f de pedirlos. Aqui no la llama nadie
+B 0xaf2d ===== COLOREAR UNA PIEZA ===== Entrada: 0xD098 fila y columna en caracteres, 0xD09A la tabla (alto, ancho y un atributo por caracter)
+B 0xaf70 ===== UN VOLCADO QUE NADIE LLAMA ===== Copia de un bufer a otro con LDI seguidos, y sus direcciones (0xB736-0xB742) caen ahora
+B 0xaf70 en medio de los dibujos. No hay ningun salto, llamada ni puntero a estas entradas en ninguna de las dos partes
+B 0xb25c ===== LOS CHOQUES ===== La caja que se prueba va en 0xD098 (Y, X) y 0xD0A0/0xD0A2 (alto y ancho); la lista, en 0xD09A: clase, Y, X, alto
+B 0xb25c y ancho por ficha, con un 0 en las vacias y 0xFF al final. Deja en 0xD09C cual es (0xFFFF, ninguna) y en 0xD09E su ficha
+B 0xb2ca La misma busqueda con las fichas de cinco bytes y una sola clase: en la primera parte, la 4 (escaleras); en la segunda la clase la escribe
+B 0xb2ca el programa: 2, el ascensor; 8, las escaleras
+B 0xb387 ===== PINTAR UN DIBUJO ===== No pinta en la pantalla, sino en un bufer de 30 columnas x 112 lineas. Un dibujo es su alto en lineas, su
+B 0xb387 ancho en medios caracteres y, por linea, ancho/2 bytes de dibujo y ancho/2 de mascara, con un 1 donde se ve el fondo. La X va tambien en
+B 0xb387 medios caracteres: si es impar el dibujo se corre cuatro puntos
+B 0xb479 Pone en 0xB53C la rutina que lee cada linea: 0xB592 si la X es par, 0xB56C si es impar
+B 0xb4a6 Los atributos son como los de un Spectrum: tinta en los bits 0-2 y papel en los 3-5. El dibujo cambia la tinta (y los bits 6 y 7) y respeta
+B 0xb4a6 el papel; donde hay un 0x40 no toca nada
+B 0xb50b IX = el sitio de la linea A en la tabla que el programa hizo al empezar: 112 direcciones
+B 0xcf19 ===== EL VOLCADO ===== Pasa la ventana (30 x 14 caracteres) del bufer a la pantalla. Solo lo que ha cambiado: cada caracter lleva un
+B 0xcf19 atributo que dice que hacer. Menos de 0x80, recien pintado: se vuelca con ese color y queda en 0x81. 0x80, igual pero con el color del fondo.
+B 0xcf19 0x81, estaba pintado en la vuelta anterior: se vuelca otra vez (ya sin el dibujo) y queda en 0x82. 0x82, nada

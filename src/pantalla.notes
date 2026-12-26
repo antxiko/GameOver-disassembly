@@ -1,0 +1,53 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+L 0x9e98 inicio
+L 0x9ecd tercio
+L 0x9edb fila
+L 0x9ef6 fila_puntos
+L 0x9efa caracter_puntos
+L 0x9f06 fila_sigue
+L 0x9f1a fila_colores
+L 0x9f2d caracter_color
+L 0x9f37 caracter_color_linea
+C 0x9e98 INIGRP: SCREEN 2
+C 0x9e9b el primer tercio
+C 0x9ea1 sus atributos
+C 0x9eaa el segundo
+C 0x9eb9 el tercero
+C 0x9ec8 y vuelve al BASIC, que carga el siguiente
+C 0x9ed4 lo que va desde el principio del dibujo: es tambien la direccion en la VRAM
+C 0x9ed6 32
+C 0x9ed9 ocho filas de caracteres
+C 0x9ee2 bit 6: escribir
+C 0x9ee6 bit 5: 0x2000 mas arriba, los colores
+C 0x9ee9 la direccion de los colores de esta fila
+C 0x9eef treinta y dos caracteres
+C 0x9ef8 ocho lineas
+C 0x9efb la linea siguiente del mismo caracter esta 256 bytes mas alla
+C 0x9efc a la VRAM
+C 0x9f06 los colores
+C 0x9f0f 32 mas alla, la fila siguiente
+C 0x9f14 en la VRAM, 256 mas alla
+C 0x9f17 las ocho filas
+C 0x9f1a la direccion la escribe 0x9EE9
+C 0x9f24 los atributos
+C 0x9f27 treinta y dos
+C 0x9f29 la tabla de 0x9F80
+C 0x9f2d el atributo
+C 0x9f2e el desplazamiento del ld a,(ix+0) de debajo
+C 0x9f31 su color del MSX
+C 0x9f37 las ocho lineas iguales
+C 0x9f3e la fila entera
+D 0x9ec9 0x9ecb pPuntos Por donde va en los puntos
+D 0x9ecb 0x9ecd pAtributosCarga Por donde va en los atributos
+D 0x9f44 0x9f80 resto_9f44 El final de otra version de esta rutina (los ocho out seguidos) y relleno
+D 0x9f80 0xa000 coloresCarga El color del MSX de cada atributo: tinta en los bits 0-2, papel en los 3-5 y brillo en el 6
+D 0xa000 0xb800 puntosCarga El dibujo, 256 x 192, con las lineas en el orden del Spectrum
+D 0xb800 0xbb00 atributosCarga Sus atributos: 24 filas de 32
+F 0x9ec9 w1
+F 0x9ecb w1
+F 0x9f80 8
+F 0xa000 32
+F 0xb800 32
+B 0x9e98 ===== LA PANTALLA DE CARGA =====
+B 0x9e98 El dibujo viene tal cual en el formato de la pantalla de un Spectrum: 6144 bytes de puntos, con las lineas en su orden (0xA000), y 768 de
+B 0x9e98 atributos (0xB800). Esto lo pasa a la pantalla del MSX tercio a tercio, fila a fila, y traduce los atributos con una tabla

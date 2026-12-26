@@ -1,0 +1,8 @@
+0xB541  # 0xB470 la escribe en el call de 0xB511: lee una linea del dibujo y la corre medio caracter
+0xB567  # 0xB45A la escribe en el call de 0xB511: lee una linea tal cual
+0xB30F  # segunda entrada de la tabla de saltos del motor (jr 0xB36A); nadie la usa
+0xCEBF  # 0xCE5D la escribe en el call de la interrupcion (0xD49A)
+0xCE70  # detras de un jr y sin nadie que salte aqui: quitaria el sonido de la interrupcion
+0xCEB1  # detras de un ret y sin nadie que salte aqui
+0xAF48  # el volcado viejo: nadie salta aqui en ninguna de las dos partes; su tercera entrada, 0xAF4B, tampoco
+0xAF4B  # la otra entrada del volcado viejo; 0x41C5 le escribe un ret encima

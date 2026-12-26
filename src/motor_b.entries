@@ -1,0 +1,6 @@
+0xB56C  # 0xB49B la escribe en el call de 0xB53C: lee una linea del dibujo y la corre medio caracter
+0xB592  # 0xB485 la escribe en el call de 0xB53C: lee una linea tal cual
+0xB33A  # segunda entrada de la tabla de saltos del motor; nadie la usa
+0xAF70  # el volcado viejo: nadie salta aqui en ninguna de las dos partes
+0xAF73  # la otra entrada del volcado viejo
+0xAC4F  # la rutina del altavoz del Spectrum: nadie salta aqui ni guarda su direccion

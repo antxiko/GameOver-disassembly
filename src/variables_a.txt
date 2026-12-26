@@ -1,0 +1,168 @@
+0xAF47 filaMarca la fila de la flecha del menu
+0xD2FE saltoColores el jp de pintar los colores de una pieza; con 0x18 pasa a ser un jr
+0xABE5 teclaArriba las teclas elegidas, por numero: arriba
+0xABE6 teclaAbajo abajo
+0xABE7 teclaIzquierda izquierda
+0xABE8 teclaDerecha derecha
+0xABE9 teclaDisparo disparo
+0xABEA teclaGranada granada
+0xABEB teclaPausa pausa
+0xABEC teclaAbortar abortar
+0xADC7 choquesDecorado cinco bytes por pieza del decorado: clase, Y, X, alto y ancho
+0xAE17 choquesProta la ficha del protagonista
+0xAE21 enemigosDeAntes los enemigos de la pantalla que se deja
+0xAE53 enemigos cuatro fichas de doce bytes
+0xAE83 finEnemigos el 0xFF que cierra la lista
+0xAE85 disparos hasta cuatro, de cuatro bytes
+0xAE95 tiros los de los canones: tres, de cinco bytes
+0xAEA5 balas las de los enemigos: tres, de cuatro bytes
+0xAEB1 explosiones diez, de cuatro bytes
+0xAEDE trozos los doce pares de trozos que suelta la granada grande
+0xCE47 ritmoSonido cuadros que dura cada paso de un efecto
+0xD9B7 guardada una palabra que se salva al borrar las variables; nada mas la usa
+0xD9B9 pantalla el numero de pantalla
+0xD9BB vidas las que quedan
+0xD9BD bestiaMuerta la bestia de la pantalla 10 ya ha caido
+0xD9BF granadas las que quedan
+0xD9C1 robots los del final que siguen vivos
+0xD9C3 puntos la puntuacion, sin el cero de detras
+0xD9C5 terminada ha llegado a la pantalla 19
+0xD9C7 muriendo cuadros desde que ha muerto; 0, vivo
+0xD9C9 pasoBestia por donde va la bestia; 0, no hay
+0xD9CB escudo el dibujo del escudo; 0, sin el
+0xD9CD arma 2, disparo sencillo; 4, doble
+0xD9CF altoArma a que altura del cuerpo sale el disparo
+0xD9D1 delante donde se mira el choque de lado
+0xD9D3 salto por donde va el salto; 0, no salta
+0xD9D5 paso el dibujo del paso
+0xD9D7 lado los dibujos de cada lado: 0, derecha; 584, izquierda; 1168, trepando
+0xD9D9 pCanon el canon de la pantalla; 0, no hay
+0xD9DB pBidon el bidon de la pantalla; 0, no hay
+0xD9DD hayPlataformas hay plataformas que se mueven
+0xD9DF cuantosEnemigos los que hay en la pantalla
+0xD9E1 premio el dibujo del premio que sube; 0, no hay
+0xD9E3 vuelaGranada por donde va la granada; 0, no hay
+0xD9E5 pantallaPenultima la de hace dos
+0xD9E7 pantallaAnterior de la que se viene
+0xD9E9 trepando esta en una escalera
+0xD9EB dx lo que anda en este cuadro
+0xD9ED ladoNuevo hacia donde mira si anda
+0xD9EF disparoPulsado la tecla de disparo sigue apretada
+0xD9F1 granadaDesdeY la Y de la que sale la granada
+0xD9F3 granadaX su X
+0xD9F5 granadaDX hacia donde va
+0xD9F7 dyEscalera hacia donde trepa
+0xD9F9 miraEscalera a que altura busca la escalera
+0xD9FB agachado esta agachado
+0xD9FD dibujoPaso el paso que se pinta
+0xD9FF golpes los rombos de energia por quitar
+0xDA01 agachadoAlto lo que baja al agacharse
+0xDA03 cuentaEscudo cuadros desde el ultimo cambio
+0xDA05 ritmoEscudo cada cuantos cambia
+0xDA07 vueltasEscudo las que lleva
+0xDA09 cayendo no pisa nada
+0xDA0B tropieza hay algo solido delante
+0xDA0D alturaSalto lo que sube en este paso
+0xDA0F saltoDesdeY la Y de la que salta
+0xDA11 saltoDX hacia donde salta
+0xDA13 claseTocada la clase de lo que toca
+0xDA15 cuantasExplosiones las que se sueltan
+0xDA17 ritmo el ritmo del efecto que se pide
+0xDA19 pPremio la ficha de choque del bidon
+0xDA1B pBarra por donde va la barra de energia
+0xDA1D ladoGuardado hacia donde miraba antes de trepar
+0xDA1F disparoDesdeX por que lado sale el disparo
+0xDA21 claseExplosion el color de la explosion
+0xDA23 pDisparo el dibujo del disparo
+0xDA25 disparoDX hacia donde va
+0xDA27 golpesCanon los que lleva el canon
+0xDA29 pChoques donde sigue la tabla de choques
+0xDA2B claseGolpeada la clase de lo que toca el disparo
+0xDA2D golpesBidon los que lleva el bidon
+0xDA2F filaBidon su Y, o su fila
+0xDA31 columnaBidon su X, o su columna
+0xDA33 azar un byte al azar
+0xDA35 premioY la Y del premio
+0xDA37 premioX su X
+0xDA39 colorExplosion el de la que se pinta
+0xDA3B pasoExplosion por donde va
+0xDA3D granadaY la Y de la granada
+0xDA3F ondaY lo que alcanza hacia arriba
+0xDA41 ondaX lo que alcanza hacia los lados
+0xDA43 cualTrozo el numero de trozo
+0xDA45 estallidoY la Y del estallido
+0xDA47 estallidoX su X
+0xDA49 dibujoTrozo su dibujo
+0xDA4B trozoY su Y
+0xDA4D trozoX su X
+0xDA4F pSalidas los enemigos que pueden salir en la pantalla
+0xDA51 claseEnemigo su clase
+0xDA53 prisaEnemigo lo facil que es que salga
+0xDA55 alEntrar se acaba de entrar en la pantalla
+0xDA57 enemigoY su Y
+0xDA59 enemigoX su X
+0xDA5B enemigoDX hacia donde va
+0xDA5D bocaY a que altura sale el tiro
+0xDA5F pTirador donde estan la Y y la X de quien tira
+0xDA61 bestiaX la X de la bestia
+0xDA63 bestiaY su Y
+0xDA65 saltoBestia por donde va su salto; desde 20, reventando
+0xDA67 golpesBestia los que lleva
+0xDA69 pObjeto el objeto que se lee
+0xDA6B claseObjeto su clase
+0xDA6D pPlataformas las plataformas de la pantalla
+0xDA6F tirosMovidos los tiros ya se han movido en este cuadro
+0xDA71 estado el estado del enemigo
+0xDA73 auxiliar lo que cada clase guarda para si
+0xDA75 pasoEnemigo su paso
+0xDA77 ladoEnemigo 0 a la derecha, 2 a la izquierda
+0xDA79 pEnemigo su dibujo
+0xDA7B dibujoBala el de su bala
+0xDA7D noDispara no le toca disparar
+0xDA7F delanteEnemigo donde mira si puede seguir
+0xDA81 balaDX hacia donde va la bala
+0xDA83 balaX su X
+0xDA85 tiembla la pantalla tiembla
+0xDA87 pMarcador por donde va el marcador
+0xDA89 repartoY entre cuanto se divide el azar de la Y
+0xDA8B repartoX el de la X
+0xDA8D restoY la Y de lo que queda del protagonista al morir
+0xDA8F restoX su X
+0xDA91 pResto su camino
+0xDA93 bestiaDX hacia donde salta la bestia
+0xDA95 baseY desde donde se reparten las explosiones
+0xDA97 baseX lo mismo, la X
+0xDA99 pPlataforma la que se mueve
+0xDA9B plataformaY su Y
+0xDA9D plataformaDY hacia donde va
+0xDA9F plataformaTope cual es su proximo tope
+0xDAA1 blancoX a donde apunta
+0xDAA3 blancoY a donde apunta
+0xDAA5 tiroX la X del tiro
+0xDAA7 tiroY su Y
+0xDAA9 distanciaX hasta el blanco
+0xDAAB distanciaY hasta el blanco
+0xDAAD signoX hacia que lado
+0xDAAF signoY hacia arriba o hacia abajo
+0xDAB1 tiroDY lo que avanza por cuadro
+0xDAB3 tiroDX lo que avanza por cuadro
+0xDAB5 nada una variable que solo se borra
+0xDAB7 pantallaPor3 tres bytes por pantalla
+0xDAB9 pPieza la pieza que se pone
+0xDABB pPiezas la primera de la pantalla
+0xDABD largoPiezas los bytes que ocupan
+0xDABF pantallaPor2 dos bytes por pantalla
+0xDAC1 pColores los colores de las piezas
+0xDAC3 largoPieza los bytes de esta pieza
+0xDAC5 clasePieza su clase, o como se repite
+0xDAC7 cualPieza dos veces el numero del dibujo
+0xDAC9 cualPiezaByte el mismo numero, en un byte
+0xDACB pDibujoPieza su dibujo
+0xDACD veces cuantas veces se repite
+0xDACF pColorPieza su tabla de colores
+0xDAD1 guardaPuntero mientras se pintan los colores
+0xDAD3 guardaSitio mientras se pintan los colores
+0xDAD5 guardaY mientras se pintan los colores
+0xDAD7 piezaAncho su ancho
+0xDAD9 piezaAlto su alto
+0xDADB piezaBytes lo que ocupa su dibujo

@@ -1,0 +1,3162 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+L 0x41a0 inicio
+L 0x41c3 instala
+L 0x41dc tabla_de_lineas
+L 0x4220 al_menu
+L 0x4238 partida_nueva
+L 0x4270 marco_arriba
+L 0x42a7 marco_lados
+L 0x431f nueva_vida
+L 0x4329 coloca
+L 0x438b entra_en_pantalla
+L 0x43cd bucle
+L 0x43da bucle_suelo
+L 0x43e4 bucle_vivo
+L 0x43ee mira_derecha
+L 0x4415 mira_izquierda
+L 0x4437 mira_disparo
+L 0x4466 mira_salida_derecha
+L 0x4491 mira_salida_izquierda
+L 0x44b6 mira_arriba
+L 0x44d9 mira_granada
+L 0x451f mira_abajo
+L 0x4556 mira_si_suelta
+L 0x456f mira_si_suelta_granada
+L 0x4588 mira_foso
+L 0x45a6 mira_golpes
+L 0x45b0 mira_salto
+L 0x45ba mira_abortar
+L 0x45cc mira_canon
+L 0x45d7 mira_premio
+L 0x45e2 mira_jefe
+L 0x45ed mira_pausa
+L 0x4601 pinta_lo_suyo
+L 0x46e8 pinta_protagonista
+L 0x4736 cierra_vuelta
+L 0x473c anda
+L 0x4770 anda_si_puede
+L 0x4796 anda_si_puede_1
+L 0x4797 salta
+L 0x47c6 salta_y_avanza
+L 0x47d3 salta_y_avanza_1
+L 0x47ee salta_y_avanza_2
+L 0x47ef cae
+L 0x4836 cae_sin_ascensor
+L 0x484d cae_mira
+L 0x4877 cae_sobre
+L 0x4884 mira_delante
+L 0x4898 mira_delante_1
+L 0x48ce mira_delante_2
+L 0x48cf choca_de_lado
+L 0x48ed choca_con_roca
+L 0x490b choca_con_pinchos
+L 0x4930 pisa_mina
+L 0x49a0 coge
+L 0x49c7 coge_granadas
+L 0x49f8 coge_traje
+L 0x4a4d coge_fin
+L 0x4a4e llena_energia
+L 0x4a79 llena_energia_1
+L 0x4aae mira_techo
+L 0x4ade mira_techo_1
+L 0x4adf sube_o_baja
+L 0x4ae9 sube_o_baja_1
+L 0x4af1 sube_o_baja_2
+L 0x4b1b sube_o_baja_3
+L 0x4b56 se_agacha
+L 0x4b71 salta_empieza
+L 0x4b83 busca_escalera
+L 0x4ba5 trepa
+L 0x4bcd trepa_1
+L 0x4bdc trepa_2
+L 0x4bf4 trepa_3
+L 0x4bf5 dispara
+L 0x4c06 dispara_busca
+L 0x4c38 dispara_busca_1
+L 0x4c54 prepara_disparo
+L 0x4c7a prepara_sonido
+L 0x4c98 prepara_sonido_1
+L 0x4c9c mueve_disparos
+L 0x4cb9 mueve_un_disparo
+L 0x4cca mueve_un_disparo_1
+L 0x4d15 mueve_un_disparo_2
+L 0x4d28 mueve_disparo_enemigo
+L 0x4d3d mueve_disparo_avanza
+L 0x4d69 mueve_disparo_avanza_1
+L 0x4d85 enemigo_tocado
+L 0x4d95 enemigo_tocado_1
+L 0x4dbb enemigo_tocado_granada
+L 0x4dc7 estatua_tocada
+L 0x4e5d estatua_tocada_1
+L 0x4e5e suena_coger
+L 0x4e63 suena_coger_1
+L 0x4e73 suena_coger_lento
+L 0x4e7b enemigo_golpeado
+L 0x4e8c enemigo_golpeado_1
+L 0x4eb6 enemigo_aguanta
+L 0x4ec3 canon_tocado
+L 0x4f40 canon_tocado_1
+L 0x4f41 decorado_tocado
+L 0x4f58 decorado_tocado_otro
+L 0x4f63 disparo_acaba
+L 0x4f6e un_byte_al_azar
+L 0x4f75 enemigo_muere
+L 0x4f7f enemigo_muere_1
+L 0x4fcf nueva_explosion
+L 0x4fe0 nueva_explosion_busca
+L 0x4feb nueva_explosion_busca_1
+L 0x5017 nueva_explosion_busca_2
+L 0x5033 mueve_explosiones
+L 0x5044 mueve_una_explosion
+L 0x504f mueve_una_explosion_1
+L 0x50b0 mueve_una_explosion_2
+L 0x50b8 mueve_una_explosion_3
+L 0x50d4 saca_enemigos
+L 0x5114 saca_uno
+L 0x5131 saca_uno_1
+L 0x514d saca_uno_2
+L 0x515a saca_uno_3
+L 0x516b saca_otro
+L 0x5178 enemigos_fijos
+L 0x51b9 enemigos_fijos_1
+L 0x51ba jefe_empieza
+L 0x51d3 jefe_empieza_1
+L 0x51f1 jefe_empieza_2
+L 0x51f2 enemigo_nuevo
+L 0x5248 lee_objetos
+L 0x526c objeto_ascensor
+L 0x52d1 objeto_premio
+L 0x52f8 objeto_canon
+L 0x5324 objeto_canon_1
+L 0x5328 busca_sitio_enemigo
+L 0x5339 busca_sitio_enemigo_1
+L 0x5344 busca_sitio_enemigo_1_1
+L 0x5362 sitio_enemigo
+L 0x537b sitio_enemigo_1
+L 0x53a0 sitio_enemigo_2
+L 0x53c1 sitio_enemigo_3
+L 0x53cd sitio_enemigo_4
+L 0x53d9 sitio_enemigo_5
+L 0x53ee mueve_enemigos
+L 0x53f7 mueve_enemigos_1
+L 0x540d mueve_un_enemigo
+L 0x541b mueve_enemigo_nace
+L 0x5470 mueve_enemigo_lee
+L 0x54b6 mueve_enemigo_clase
+L 0x54cd mueve_enemigo_clase_1
+L 0x54dd mueve_enemigo_fuera
+L 0x5501 pinta_enemigo
+L 0x5557 pinta_enemigo_1
+L 0x5563 pinta_enemigo_2
+L 0x557f choca_con_el
+L 0x558d choca_con_el_1
+L 0x55b4 choca_con_el_1_1
+L 0x55c1 choca_con_el_1_2
+L 0x55c2 te_toca
+L 0x55e9 te_toca_1
+L 0x55ea mueve_zancudo
+L 0x562b zancudo_pisa
+L 0x5646 zancudo_pisa_1
+L 0x567e zancudo_sigue
+L 0x5681 zancudo_cae
+L 0x56a2 zancudo_cae_2
+L 0x56b6 zancudo_cae_1
+L 0x56dd zancudo_dibujo
+L 0x56ee elige_dibujo
+L 0x570f elige_dibujo_2
+L 0x5750 elige_dibujo_3
+L 0x5768 elige_dibujo_1
+L 0x5773 mira_delante_enemigo
+L 0x5783 mira_delante_enemigo_1
+L 0x57cd media_vuelta_al_azar
+L 0x57e1 media_vuelta_al_azar_1
+L 0x57e2 un_paso_atras
+L 0x57ee persigue
+L 0x580e persigue_1
+L 0x580f enemigo_dispara
+L 0x5820 enemigo_dispara_busca
+L 0x5880 enemigo_dispara_busca_1
+L 0x589c enemigo_dispara_lado
+L 0x58b2 enemigo_dispara_lado_1
+L 0x58b3 mueve_balas
+L 0x58d0 mueve_una_bala
+L 0x58e1 mueve_una_bala_1
+L 0x5941 mueve_una_bala_2
+L 0x595d bala_te_da
+L 0x59a2 bala_te_da_1
+L 0x59a3 repone_fondo
+L 0x59b0 vuelca
+L 0x59ec suena_a_ritmo
+L 0x59f8 menu
+L 0x5a6c menu_rotulos
+L 0x5b4b menu_tecla
+L 0x5b7f menu_joystick
+L 0x5bb2 menu_jugar
+L 0x5bc5 menu_clave
+L 0x5bd8 menu_otra
+L 0x5bdb borra_flecha
+L 0x5bed pide_clave
+L 0x5c81 clave_mala
+L 0x5caa borra_clave
+L 0x5cde elige_teclas
+L 0x5cf2 elige_una_tecla
+L 0x5cff elige_letra
+L 0x5d3b elige_letra_1
+L 0x5da6 pinta_granadas
+L 0x5dd4 pinta_granadas_1
+L 0x5de5 pinta_vidas
+L 0x5e0d pinta_marcador
+L 0x5e27 pinta_marcador_uno
+L 0x5e5d game_over
+L 0x5e87 cambia_enemigos
+L 0x5ea3 cambia_enemigos_uno
+L 0x5edb cambia_enemigos_limpia
+L 0x5efe baja_energia
+L 0x5f38 baja_energia_1
+L 0x5f39 muere
+L 0x5f5c cae_al_foso
+L 0x5f66 cae_al_agua
+L 0x5f90 golpe_doble
+L 0x5f99 golpe
+L 0x5fa3 muriendose
+L 0x5fbe muriendose_1
+L 0x5fe6 borra_pantalla
+L 0x5ff1 mueve_jefe
+L 0x6023 jefe_pinta
+L 0x602d jefe_pinta_bajo
+L 0x6037 jefe_pinta_cuerpo
+L 0x604f jefe_pinta_cabeza
+L 0x6059 jefe_fases
+L 0x6066 jefe_fase_alas
+L 0x6073 jefe_fase_0
+L 0x6092 jefe_fase_1
+L 0x60b4 jefe_fase_2
+L 0x60c1 jefe_fase_3
+L 0x60e3 jefe_fase_4
+L 0x612a jefe_fase_5
+L 0x6137 jefe_fase_6
+L 0x6144 jefe_fase_18
+L 0x6157 jefe_fase_19
+L 0x6167 jefe_fase_20
+L 0x6174 jefe_revienta
+L 0x61f7 jefe_dispara
+L 0x6227 jefe_fin
+L 0x6228 jefe_se_acerca
+L 0x6252 jefe_se_acerca_1
+L 0x6265 jefe_se_acerca_1_1
+L 0x6266 jefe_baja
+L 0x627f jefe_en_el_suelo
+L 0x628e jefe_en_el_suelo_1
+L 0x628f jefe_salta
+L 0x62d4 jefe_salta_1
+L 0x62d5 jefe_a_tu_altura
+L 0x62ea jefe_a_tu_altura_1
+L 0x62f4 jefe_a_tu_lado
+L 0x630c jefe_a_tu_lado_1
+L 0x6316 jefe_se_va
+L 0x6321 jefe_se_va_1
+L 0x6334 jefe_cambia
+L 0x6352 jefe_cambia_1
+L 0x6353 jefe_da_un_salto
+L 0x638b jefe_da_un_salto_1
+L 0x638c jefe_tocado
+L 0x63a4 jefe_tocado_60
+L 0x63cc jefe_tocado_100
+L 0x63ef jefe_tocado_puntos
+L 0x63fa pinta_cabeza
+L 0x643c pinta_cabeza_1
+L 0x6442 pinta_fuego
+L 0x648d pinta_fuego_1
+L 0x648f pinta_cuerpo
+L 0x649b pinta_cuerpo_1
+L 0x64f3 pinta_cuerpo_2
+L 0x650d pinta_alas
+L 0x6580 pinta_alas_1
+L 0x6581 choca_decorado
+L 0x6596 choca_protagonista
+L 0x65ab choca_enemigo
+L 0x65cb explosiones_muerte
+L 0x65e4 explosiones_muerte_1
+L 0x65f0 explosiones_juntas
+L 0x65fa explosiones_repartidas
+L 0x661d explosiones_una
+L 0x6663 explosiones_una_1
+L 0x666f mueve_ascensor
+L 0x66f2 ascensor_anda
+L 0x6740 ascensor_guarda
+L 0x6788 ascensor_abajo
+L 0x67ac ascensor_espera
+L 0x67b9 ascensor_tope
+L 0x67c6 ascensor_tope_1
+L 0x67d5 ascensor_tope_2
+L 0x67e4 ascensor_tope_2_1
+L 0x67e5 ascensor_media_vuelta
+L 0x67f0 monta_en_ascensor
+L 0x6823 no_monta
+L 0x6826 pinta_con_su_color
+L 0x6831 mueve_canon
+L 0x686a mueve_canon_1
+L 0x686b pinta_premio
+L 0x68a1 dispara_apuntando
+L 0x68ba dispara_desde
+L 0x68cb dispara_apuntando_busca
+L 0x68d6 dispara_apuntando_busca_1
+L 0x68f7 dispara_apuntando_busca_2
+L 0x6906 dispara_apuntando_busca_3
+L 0x693c dispara_apuntando_busca_4
+L 0x695c dispara_apuntando_busca_5
+L 0x698b dispara_apuntando_busca_6
+L 0x69b2 dispara_apuntando_busca_7
+L 0x69f0 dispara_apuntando_busca_8
+L 0x6a0c suena_tiro
+L 0x6a28 suena_tiro_canon
+L 0x6a3d mueve_tiros
+L 0x6a4e mueve_un_tiro
+L 0x6a5f mueve_un_tiro_1
+L 0x6ad6 mueve_un_tiro_2
+L 0x6ae7 mueve_un_tiro_3
+L 0x6af8 mueve_un_tiro_4
+L 0x6b14 monta_pantalla
+L 0x6b91 monta_pieza
+L 0x6bcf monta_lados
+L 0x6c48 monta_pieza_pinta
+L 0x6cd5 monta_pieza_color
+L 0x6d07 monta_pieza_repite
+L 0x6d3a monta_pieza_sigue
+L 0x6d5c monta_pieza_sigue_1
+L 0x6d6a tabla_de_color
+L 0x6d82 colorea_pieza
+L 0x6dcb repite_pieza
+L 0x6dde repite_una
+L 0x6e36 repite_una_1
+L 0x6e76 repite_una_2
+L 0x6ea3 repite_una_3
+L 0x6ec6 repite_una_4
+L 0x6edc repite_una_5
+L 0x6f5c s_empieza
+L 0x6f5e s_toca
+L 0x6f63 suena_empieza
+L 0x6f76 suena_empieza_1
+L 0x6f8a suena_calla
+L 0x6f8f suena
+L 0x6f9e suena_1
+L 0x6fa4 suena_voz_b
+L 0x6fa8 suena_pon
+L 0x6fb2 suena_ya
+L 0x6fc6 suena_inicio
+L 0x6fcb silencio
+L 0x6fd0 voz_con_efecto
+L 0x6fd9 suena_interrupcion
+L 0x6fdf suena_una
+L 0x6ff1 suena_paso
+L 0x7019 suena_ruido
+L 0x7026 suena_sin_ruido
+L 0x7029 suena_escribe
+L 0x7054 suena_escribe_1
+L 0x7057 suena_otra
+L 0x7060 psg_volumen
+L 0x7063 psg
+L 0xaf2d colorea
+L 0xb25c busca_choque
+L 0xb2ca busca_clase
+L 0xb338 pinta
+L 0xcf19 vuelca_ventana
+L 0xd16c v_multiplica
+L 0xd16f v_multiplica_byte
+L 0xd175 v_divide_byte
+L 0xd178 v_vuelve_al_basic
+L 0xd17b v_inkey
+L 0xd17e v_azar
+L 0xd181 v_borde
+L 0xd184 v_llena
+L 0xd187 v_cls
+L 0xd18d v_input_numero
+L 0xd193 v_doke
+L 0xd196 v_pausa
+L 0xd199 v_print
+L 0xd19c v_print_numero
+L 0xd19f v_print_byte
+L 0xd24c pinta_pieza_lib
+L 0xd334 vpoke
+L 0xd358 arranca
+C 0x41a0 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x41a7 IF pY > 2 GOTO instala
+C 0x41aa GOSUB arranca   (a=2)
+C 0x41ad pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x41b1 IF pY <> 0 GOTO instala
+C 0x41be MUEVE 15968 bytes de 0x8FC0 a 0x41A0
+C 0x41c0 GOTO v_vuelve_al_basic; y el BASIC carga el segundo BIN
+C 0x41cd MUEVE 1206 bytes de 0x8B0A a 0xDFEC; los rotulos del menu, a 0xDFEC
+C 0x41d2 N = 0
+C 0x41d9 finN = 112
+C 0x41dc 0xB17C: la direccion de cada una de las 112 lineas del bufer
+C 0x41df N: la variable N
+C 0x41e4 N: la variable N
+C 0x41ea N: la variable N
+C 0x41f3 bufer: los puntos de la ventana, 30 bytes por linea
+C 0x41f7 DOKE 0xB17C + N + N, N * 30 + &bufer
+C 0x41fa N: la variable N
+C 0x41fe N = N + 1
+C 0x4201 finN: el de N
+C 0x4208 IF N < finN GOTO tabla_de_lineas
+C 0x420b hace falta la clave
+C 0x420d faltaClave = 1
+C 0x4210 0xFFFF: 65535
+C 0x4213 clave = 0xFFFF
+C 0x4216 filaMarca: la fila de la flecha del menu
+C 0x421c POKE 0x90BE (filaMarca), 10
+C 0x421d GOSUB s_empieza; el sonido, en la interrupcion
+C 0x4222 BORDER 0
+C 0x4225 pLetras: donde empieza la letra
+C 0x4232 DOKE &pLetras, 0xAA77 - 256
+C 0x4235 GOTO menu
+C 0x4238 GOSUB borra_pantalla
+C 0x423b guardada: una palabra que se salva al borrar las variables; nada mas la usa
+C 0x423e pY = guardada
+C 0x4241 faltaClave: todavia no se ha dado la clave
+C 0x4247 FILL desde &faltaClave, 340 bytes
+C 0x424a pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x424d guardada = pY
+C 0x4253 alto = 8
+C 0x4259 ancho = 1
+C 0x425c color: el color con el que se pinta
+C 0x4262 POKE 0xD1BC (color), 116
+C 0x4266 N = 0
+C 0x426d finN = 32
+C 0x4270 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x4276 POKE 0xD098 (pY), 0
+C 0x4278 N: la variable N
+C 0x427b POKE 0xD099 (pX), N
+C 0x4283 pDibujo = 0xAA7F
+C 0x4286 GOSUB pinta_pieza_lib   (a=N, hl=0xAA7F, bc=8)
+C 0x4289 N: la variable N
+C 0x428d N = N + 1
+C 0x4290 finN: el de N
+C 0x4297 IF N < finN GOTO marco_arriba
+C 0x429d N = 8
+C 0x42a4 finN = 115
+C 0x42a7 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x42ab N: la variable N
+C 0x42ae POKE 0xD098 (pY), N
+C 0x42b2 POKE 0xD099 (pX), 0
+C 0x42ba pDibujo = 0xAA7F
+C 0x42bd GOSUB pinta_pieza_lib   (a=0, hl=0xAA7F, bc=8)
+C 0x42c0 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x42c4 N: la variable N
+C 0x42c7 POKE 0xD098 (pY), N
+C 0x42cb POKE 0xD099 (pX), 31
+C 0x42d3 pDibujo = 0xAA7F
+C 0x42d6 GOSUB pinta_pieza_lib   (a=31, hl=0xAA7F, bc=8)
+C 0x42d9 N: la variable N
+C 0x42e0 N = N + 7
+C 0x42e3 N: la variable N
+C 0x42e7 N = N + 1
+C 0x42ea finN: el de N
+C 0x42f1 IF N < finN GOTO marco_lados
+C 0x42f4 color: el color con el que se pinta
+C 0x42fa POKE 0xD1BC (color), 7
+C 0x42fb GOSUB pinta_marcador
+C 0x4301 pantalla = 0
+C 0x4306 vidas = 3
+C 0x430b sinUso = 3
+C 0x4310 granadas = 25
+C 0x431d MUEVE 159 bytes de 0x7CAC a 0x7D4D; los objetos se gastan durante la partida: se copian de los originales
+C 0x431f vidas: las que quedan
+C 0x4323 IF vidas <> 0 GOTO coloca
+C 0x4326 GOTO menu
+C 0x4329 GOSUB pinta_vidas
+C 0x432c GOSUB pinta_granadas
+C 0x432f GOSUB llena_energia
+C 0x4334 traje = 0
+C 0x4339 muriendo = 0
+C 0x433e sinUso2 = 0
+C 0x4343 escudo = 0
+C 0x4348 altoArma = 4
+C 0x434d delante = 6
+C 0x4352 salto = 0
+C 0x4358 paso = 0
+C 0x435e lado = 0
+C 0x4361 pantalla: el numero de pantalla
+C 0x4364 pantalla: el numero de pantalla
+C 0x436d X = pantalla + pantalla + 0xD034
+C 0x4370 su Y y su X en esa pantalla: 0xD034, dos bytes por pantalla
+C 0x4374 Y = PEEK(X)
+C 0x4377 X: la X del protagonista
+C 0x437f X = PEEK(X + 1)
+C 0x4382 enemigosDeAntes: los enemigos de la pantalla que se deja
+C 0x4388 FILL desde &enemigosDeAntes, 100 bytes
+C 0x438b disparos: tres, de cuatro bytes
+C 0x4391 FILL desde &disparos, 90 bytes
+C 0x4397 pCanon = 0
+C 0x439d pPremio = 0
+C 0x43a2 hayAscensor = 0
+C 0x43a7 cuantosEnemigos = 0
+C 0x43ac sinUso3 = 0
+C 0x43af GOSUB monta_pantalla
+C 0x43b2 GOSUB cambia_enemigos
+C 0x43b5 pantallaAnterior: de la que se viene
+C 0x43b8 pantallaPenultima = pantallaAnterior
+C 0x43bb GOSUB lee_objetos
+C 0x43be pantalla: el numero de pantalla
+C 0x43c5 IF pantalla <> 22 GOTO bucle
+C 0x43c8 en la ultima se entra siempre por el borde izquierdo
+C 0x43ca X = 0
+C 0x43cd GOSUB repone_fondo
+C 0x43d0 hayAscensor: hay un ascensor en la pantalla
+C 0x43d4 IF hayAscensor = 0 GOTO bucle_suelo
+C 0x43d7 GOSUB mueve_ascensor
+C 0x43da trepando: esta en una escalera
+C 0x43de IF trepando <> 0 GOTO bucle_vivo
+C 0x43e1 GOSUB cae
+C 0x43e4 muriendo: cuadros desde que ha muerto; 0, vivo
+C 0x43e8 IF muriendo = 0 GOTO mira_derecha
+C 0x43eb GOTO muriendose
+C 0x43f0 dx = 0
+C 0x43f3 teclaArriba: las teclas elegidas, por numero: arriba
+C 0x43fe trepando: esta en una escalera
+C 0x4404 IF (INKEY(teclaDerecha) OR trepando) <> 0 GOTO mira_izquierda
+C 0x4409 dx = 2
+C 0x440f ladoNuevo = 0
+C 0x4412 GOSUB anda
+C 0x4415 teclaArriba: las teclas elegidas, por numero: arriba
+C 0x4420 trepando: esta en una escalera
+C 0x4426 IF (INKEY(teclaIzquierda) OR trepando) <> 0 GOTO mira_disparo
+C 0x442b dx = 254
+C 0x4431 ladoNuevo = 584
+C 0x4434 GOSUB anda
+C 0x4437 teclaArriba: las teclas elegidas, por numero: arriba
+C 0x4443 IF INKEY(teclaDisparo) <> 0 GOTO mira_salida_derecha
+C 0x4446 disparoPulsado: la tecla de disparo sigue apretada
+C 0x4449 trepando: esta en una escalera
+C 0x444f IF (disparoPulsado OR trepando) <> 0 GOTO mira_salida_derecha
+C 0x4454 dibujoGranada = 0
+C 0x4459 subeGranada = 0
+C 0x445c GOSUB dispara
+C 0x445f un resto: aqui se escribia que efecto sonaba. La direccion 0 es de la ROM, asi que no hace nada
+C 0x4465 POKE 0x0000, 4
+C 0x4466 pantalla: el numero de pantalla
+C 0x4469 pantallaAnterior = pantalla
+C 0x446c X: la X del protagonista
+C 0x4473 IF X <= 57 GOTO mira_salida_izquierda
+C 0x4476 X: la X del protagonista
+C 0x447d IF X > 128 GOTO mira_salida_izquierda
+C 0x4482 X = 254
+C 0x4485 pantalla: el numero de pantalla
+C 0x448b pantalla = pantalla + 1
+C 0x448e GOTO entra_en_pantalla
+C 0x4491 X: la X del protagonista
+C 0x4498 IF X > 253 GOTO mira_arriba
+C 0x449b X: la X del protagonista
+C 0x44a2 IF X <= 128 GOTO mira_arriba
+C 0x44a7 X = 56
+C 0x44aa pantalla: el numero de pantalla
+C 0x44b0 pantalla = pantalla - 1
+C 0x44b3 GOTO entra_en_pantalla
+C 0x44b6 teclaArriba: las teclas elegidas, por numero: arriba
+C 0x44bd salto: por donde va el salto; 0, no salta
+C 0x44c3 IF (INKEY(teclaArriba) OR salto) <> 0 GOTO mira_granada
+C 0x44c8 dyEscalera = 252
+C 0x44cd miraEscalera = 0
+C 0x44d3 alto = 16
+C 0x44d6 GOSUB sube_o_baja
+C 0x44d9 teclaArriba: las teclas elegidas, por numero: arriba
+C 0x44e5 IF INKEY(teclaGranada) <> 0 GOTO mira_abajo
+C 0x44e8 granadaPulsada: la tecla de granada sigue apretada
+C 0x44eb trepando: esta en una escalera
+C 0x44f1 IF (granadaPulsada OR trepando) <> 0 GOTO mira_abajo
+C 0x44f4 granadas: las que quedan
+C 0x44f8 IF granadas = 0 GOTO mira_abajo
+C 0x44fb GOSUB prepara_disparo
+C 0x44fe la granada sale ocho lineas mas arriba que un disparo y ocupa su sitio en la lista
+C 0x4500 subeGranada = 8
+C 0x4503 dibujoGranadaLado: su dibujo segun el lado
+C 0x4506 dibujoGranada = dibujoGranadaLado
+C 0x4509 GOSUB dispara
+C 0x450c granadas: las que quedan
+C 0x4512 granadas = granadas - 1
+C 0x4515 GOSUB pinta_granadas
+C 0x4518 otro resto: escribe en la ROM
+C 0x451e POKE 0x0000, 6
+C 0x4521 altoArma = 8
+C 0x4526 agachado = 0
+C 0x4529 paso: el dibujo del paso
+C 0x452c dibujoPaso = paso
+C 0x452f teclaArriba: las teclas elegidas, por numero: arriba
+C 0x453a salto: por donde va el salto; 0, no salta
+C 0x4540 IF (INKEY(teclaAbajo) OR salto) <> 0 GOTO mira_si_suelta
+C 0x4545 dyEscalera = 4
+C 0x454a miraEscalera = 16
+C 0x4550 alto = 8
+C 0x4553 GOSUB sube_o_baja
+C 0x4558 disparoPulsado = 0
+C 0x455b teclaArriba: las teclas elegidas, por numero: arriba
+C 0x4567 IF INKEY(teclaDisparo) <> 0 GOTO mira_si_suelta_granada
+C 0x456c disparoPulsado = 1
+C 0x4571 granadaPulsada = 0
+C 0x4574 teclaArriba: las teclas elegidas, por numero: arriba
+C 0x4580 IF INKEY(teclaGranada) <> 0 GOTO mira_foso
+C 0x4585 granadaPulsada = 1
+C 0x4588 Y: la Y del protagonista
+C 0x458f IF Y <= 84 GOTO mira_golpes
+C 0x4592 Y: la Y del protagonista
+C 0x4599 IF Y > 180 GOTO mira_golpes
+C 0x459c enAscensor: va subido en el ascensor
+C 0x45a0 IF enAscensor <> 0 GOTO mira_golpes
+C 0x45a3 GOSUB cae_al_foso; por debajo de la linea 84, y sin ascensor, se cae
+C 0x45a6 golpes: los rombos de energia por quitar
+C 0x45aa IF golpes = 0 GOTO mira_salto
+C 0x45ad GOSUB baja_energia
+C 0x45b0 salto: por donde va el salto; 0, no salta
+C 0x45b4 IF salto = 0 GOTO mira_abortar
+C 0x45b7 GOSUB salta
+C 0x45ba teclaArriba: las teclas elegidas, por numero: arriba
+C 0x45c6 IF INKEY(teclaAbortar) <> 0 GOTO mira_canon
+C 0x45c9 GOTO al_menu
+C 0x45cc pCanon: el canon de la pantalla; 0, no hay
+C 0x45d1 IF pCanon = 0 GOTO mira_premio
+C 0x45d4 GOSUB mueve_canon
+C 0x45d7 pPremio: el objeto de la pantalla; 0, no hay
+C 0x45dc IF pPremio = 0 GOTO mira_jefe
+C 0x45df GOSUB pinta_premio
+C 0x45e2 pJefe: los dibujos del ultimo enemigo; 0, no esta
+C 0x45e7 IF pJefe = 0 GOTO mira_pausa
+C 0x45ea GOSUB mueve_jefe
+C 0x45ed teclaArriba: las teclas elegidas, por numero: arriba
+C 0x45f9 IF INKEY(teclaPausa) <> 0 GOTO pinta_lo_suyo
+C 0x45fe PAUSE 0
+C 0x4603 agachado: esta agachado
+C 0x460a agachadoAlto = 8 * agachado
+C 0x460d pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x4611 Y: la Y del protagonista
+C 0x4614 POKE 0xD098 (pY), Y
+C 0x4616 X: la X del protagonista
+C 0x4619 POKE 0xD099 (pX), X
+C 0x461a su caja: 21 lineas de alto (13 agachado) y 4 medios caracteres de ancho
+C 0x4620 POKE 0xAE89 (choquesProta), 1
+C 0x4622 agachadoAlto: lo que baja al agacharse
+C 0x4625 Y: la Y del protagonista
+C 0x462d POKE 0xAE8A, agachadoAlto + Y + 1
+C 0x462f X: la X del protagonista
+C 0x4635 POKE 0xAE8B, X + 1
+C 0x4639 agachadoAlto: lo que baja al agacharse
+C 0x463e POKE 0xAE8C, 21 - agachadoAlto
+C 0x4642 POKE 0xAE8D, 4
+C 0x4646 POKE 0xAE8E, 255
+C 0x4647 escudo: el dibujo de lo que lleva alrededor; 0, nada
+C 0x464b IF escudo = 0 GOTO pinta_protagonista
+C 0x464e cuentaEscudo: cuadros desde el ultimo cambio
+C 0x4654 cuentaEscudo = cuentaEscudo + 1
+C 0x4657 cuentaEscudo: cuadros desde el ultimo cambio
+C 0x465b ritmoEscudo: cada cuantos cambia
+C 0x465f IF ritmoEscudo <> cuentaEscudo GOTO pinta_protagonista
+C 0x4662 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x4668 agachado: esta agachado
+C 0x466f Y: la Y del protagonista
+C 0x4677 POKE 0xD098 (pY), 8 * agachado + Y - 6
+C 0x4679 X: la X del protagonista
+C 0x467f POKE 0xD099 (pX), X - 1
+C 0x4680 escudo: el dibujo de lo que lleva alrededor; 0, nada
+C 0x4689 pEscudo: sus dibujos
+C 0x468e pDibujo = escudo * 130 + pEscudo
+C 0x4691 color: el color con el que se pinta
+C 0x4697 POKE 0xD1BC (color), 128
+C 0x4698 GOSUB pinta
+C 0x469d cuentaEscudo = 0
+C 0x46a0 escudo: el dibujo de lo que lleva alrededor; 0, nada
+C 0x46a6 escudo = escudo + 1
+C 0x46a9 escudo: el dibujo de lo que lleva alrededor; 0, nada
+C 0x46b0 IF escudo <> 3 GOTO pinta_protagonista
+C 0x46b5 escudo = 1
+C 0x46b8 vueltasEscudo: las que lleva
+C 0x46be vueltasEscudo = vueltasEscudo + 1
+C 0x46c1 cien giros por marcha, y a la cuarta se acaba
+C 0x46c8 IF vueltasEscudo <> 100 GOTO pinta_protagonista
+C 0x46cd vueltasEscudo = 0
+C 0x46d0 ritmoEscudo: cada cuantos cambia
+C 0x46d6 ritmoEscudo = ritmoEscudo + 1
+C 0x46d9 ritmoEscudo: cada cuantos cambia
+C 0x46e0 IF ritmoEscudo <> 4 GOTO pinta_protagonista
+C 0x46e5 escudo = 0
+C 0x46e8 GOSUB mueve_explosiones
+C 0x46eb color: el color con el que se pinta
+C 0x46f1 POKE 0xD1BC (color), 7
+C 0x46f2 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x46f6 Y: la Y del protagonista
+C 0x46f9 POKE 0xD098 (pY), Y
+C 0x46fb X: la X del protagonista
+C 0x46fe POKE 0xD099 (pX), X
+C 0x46ff 0xB5A1 + el paso + el lado
+C 0x4702 dibujoPaso: el paso que se pinta
+C 0x4707 lado: los dibujos de cada lado: 0, derecha; 584, izquierda; 1168, trepando
+C 0x470c pDibujo = 0xB5A1 + dibujoPaso + lado
+C 0x470f GOSUB pinta
+C 0x4712 GOSUB mueve_balas
+C 0x4715 GOSUB mueve_enemigos
+C 0x4718 GOSUB mueve_disparos
+C 0x471b el marcador y el dado de los enemigos, una vuelta de cada cinco
+C 0x4721 turnoMarcador = turnoMarcador + 1
+C 0x4724 turnoMarcador: los puntos se escriben una vez de cada cinco
+C 0x472b IF turnoMarcador <> 5 GOTO cierra_vuelta
+C 0x472e GOSUB saca_enemigos
+C 0x4733 turnoMarcador = 0
+C 0x4736 GOSUB vuelca
+C 0x4739 GOTO bucle
+C 0x473c ladoNuevo: hacia donde mira si anda
+C 0x473f lado = ladoNuevo
+C 0x4742 salto: por donde va el salto; 0, no salta
+C 0x4745 agachado: esta agachado
+C 0x474a cayendo: no pisa nada
+C 0x4750 IF ((salto OR agachado) OR cayendo) <> 0 GOTO anda_si_puede
+C 0x4753 paso: el dibujo del paso
+C 0x475a paso = paso + 146
+C 0x475d paso: el dibujo del paso
+C 0x4767 IF paso <= 300 GOTO anda_si_puede
+C 0x476d paso = 0
+C 0x4770 salto: por donde va el salto; 0, no salta
+C 0x4774 IF salto <> 0 GOTO anda_si_puede_1
+C 0x4777 GOSUB mira_delante
+C 0x477a cayendo: no pisa nada
+C 0x477d agachado: esta agachado
+C 0x4782 tropieza: hay algo solido delante
+C 0x4788 IF ((cayendo OR agachado) OR tropieza) <> 0 GOTO anda_si_puede_1
+C 0x478b X: la X del protagonista
+C 0x478e dx: lo que anda en este cuadro
+C 0x4793 X = X + dx
+C 0x4796 RETURN
+C 0x479a salto: por donde va el salto; 0, no salta
+C 0x47a0 alturaSalto = PEEK(0x7C4E + salto)
+C 0x47a3 saltoDesdeY: la Y de la que salta
+C 0x47a6 alturaSalto: lo que sube en este paso
+C 0x47ab Y = saltoDesdeY - alturaSalto
+C 0x47ae salto: por donde va el salto; 0, no salta
+C 0x47b4 salto = salto + 1
+C 0x47b7 salto: por donde va el salto; 0, no salta
+C 0x47be IF salto <> 10 GOTO salta_y_avanza
+C 0x47c3 salto = 0
+C 0x47c6 salto: por donde va el salto; 0, no salta
+C 0x47cd IF salto > 4 GOTO salta_y_avanza_1
+C 0x47d0 GOSUB mira_techo
+C 0x47d3 saltoDX: hacia donde salta
+C 0x47d6 dx = saltoDX
+C 0x47d9 GOSUB mira_delante
+C 0x47dc tropieza: hay algo solido delante
+C 0x47e0 IF tropieza <> 0 GOTO salta_y_avanza_2
+C 0x47e3 X: la X del protagonista
+C 0x47e6 saltoDX: hacia donde salta
+C 0x47eb X = X + saltoDX
+C 0x47ee RETURN
+C 0x47f1 enAscensor = 0
+C 0x47f6 cayendo = 1
+C 0x47f9 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x47fd Y: la Y del protagonista
+C 0x4803 POKE 0xD098 (pY), Y + 24
+C 0x4805 X: la X del protagonista
+C 0x4808 POKE 0xD099 (pX), X
+C 0x480c alto = 3
+C 0x4812 ancho = 6
+C 0x4815 choquesDecorado: cinco bytes por pieza del decorado: clase, Y, X, alto y ancho
+C 0x4818 pDibujo = &choquesDecorado
+C 0x481b que busque la clase 2
+C 0x4825 POKE 0xB2F4, 2
+C 0x4826 GOSUB busca_clase
+C 0x4829 choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x4830 IF choque = 255 GOTO cae_sin_ascensor
+C 0x4833 GOTO monta_en_ascensor
+C 0x4836 GOSUB choca_decorado
+C 0x4839 choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x4840 IF choque <> 255 GOTO cae_mira
+C 0x4843 Y: la Y del protagonista
+C 0x4849 Y = Y + 4
+C 0x484c RETURN
+C 0x484d pChoque: la ficha de lo que ha tocado
+C 0x4851 claseTocada = PEEK(pChoque)
+C 0x4854 claseTocada: la clase de lo que toca
+C 0x485b IF claseTocada > 3 GOTO cae_sobre
+C 0x485e clases 0 a 3: suelo
+C 0x4869 Y = PEEK(pChoque + 1) - 24
+C 0x486e cayendo = 0
+C 0x4873 salto = 0
+C 0x4876 RETURN
+C 0x4877 GOSUB pisa_mina
+C 0x487a Y: la Y del protagonista
+C 0x4880 Y = Y + 4
+C 0x4883 RETURN
+C 0x4886 delante = 254
+C 0x4889 dx: lo que anda en este cuadro
+C 0x4890 IF dx <> 2 GOTO mira_delante_1
+C 0x4895 delante = 6
+C 0x4898 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x489c Y: la Y del protagonista
+C 0x48a2 POKE 0xD098 (pY), Y + 4
+C 0x48a4 X: la X del protagonista
+C 0x48a7 delante: donde se mira el choque de lado
+C 0x48ac POKE 0xD099 (pX), X + delante
+C 0x48b0 alto = 16
+C 0x48b6 ancho = 2
+C 0x48b9 GOSUB choca_decorado
+C 0x48be tropieza = 0
+C 0x48c1 choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x48c8 IF choque = 255 GOTO mira_delante_2
+C 0x48cb GOSUB choca_de_lado
+C 0x48ce RETURN
+C 0x48cf pChoque: la ficha de lo que ha tocado
+C 0x48d3 claseTocada = PEEK(pChoque)
+C 0x48d6 claseTocada: la clase de lo que toca
+C 0x48dd IF claseTocada > 3 GOTO choca_con_roca
+C 0x48e0 muriendo: cuadros desde que ha muerto; 0, vivo
+C 0x48e4 IF muriendo <> 0 GOTO choca_con_roca
+C 0x48e9 tropieza = 1
+C 0x48ec RETURN
+C 0x48ed claseTocada: la clase de lo que toca
+C 0x48f4 IF claseTocada <> 10 GOTO choca_con_pinchos
+C 0x48f7 escudo: el dibujo de lo que lleva alrededor; 0, nada
+C 0x48fb IF escudo <> 0 GOTO choca_con_pinchos
+C 0x48fe la clase 10 solo deja pasar si se lleva algo alrededor
+C 0x4900 tropieza = 1
+C 0x4909 POKE 0x0000, 9
+C 0x490a RETURN
+C 0x490b claseTocada: la clase de lo que toca
+C 0x4912 IF claseTocada <> 11 GOTO pisa_mina
+C 0x4915 X: la X del protagonista
+C 0x491c IF X <= 51 GOTO pisa_mina
+C 0x491f la clase 11 lo lanza hacia atras
+C 0x4921 saltoDX = 251
+C 0x4926 salto = 1
+C 0x4929 Y: la Y del protagonista
+C 0x492c saltoDesdeY = Y
+C 0x492f RETURN
+C 0x4930 claseTocada: la clase de lo que toca
+C 0x4937 IF claseTocada <> 9 GOTO coge
+C 0x493a muriendo: cuadros desde que ha muerto; 0, vivo
+C 0x493e IF muriendo <> 0 GOTO coge
+C 0x4941 pChoque: la ficha de lo que ha tocado
+C 0x4949 minaY = PEEK(pChoque + 1)
+C 0x494c pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x4950 minaY: la Y de la mina que pisa
+C 0x4956 POKE 0xD098 (pY), minaY - 18
+C 0x4958 pChoque: la ficha de lo que ha tocado
+C 0x4963 POKE 0xD099 (pX), PEEK(pChoque + 2) - 1
+C 0x4966 claseExplosion = 0
+C 0x496b cuantasExplosiones = 8
+C 0x496e GOSUB explosiones_juntas
+C 0x4973 dx: lo que anda en este cuadro
+C 0x4978 saltoDX = 0 - dx
+C 0x497b minaY: la Y de la mina que pisa
+C 0x4981 saltoDesdeY = minaY - 24
+C 0x4986 salto = 1
+C 0x4989 GOSUB muere
+C 0x498c el efecto lleva ruido, pero en esta voz se abre el del canal C y no se oye (0xCF53 en la primera parte, aqui 0x706D)
+C 0x498f pY = 0
+C 0x4995 pDibujo = 0x7117
+C 0x499a ritmo = 1
+C 0x499d GOSUB suena_a_ritmo
+C 0x49a0 claseTocada: la clase de lo que toca
+C 0x49a7 IF claseTocada <> 4 GOTO coge_granadas
+C 0x49aa GOSUB llena_energia
+C 0x49af salto = 0
+C 0x49b5 pY = 2
+C 0x49bb pDibujo = 0x7171
+C 0x49c0 ritmo = 3
+C 0x49c3 GOSUB suena_a_ritmo
+C 0x49c6 RETURN
+C 0x49c7 claseTocada: la clase de lo que toca
+C 0x49ce IF claseTocada <> 6 GOTO coge_traje
+C 0x49d1 granadas: las que quedan
+C 0x49d7 granadas = granadas + 5
+C 0x49da GOSUB pinta_granadas
+C 0x49dd pChoques: donde sigue la tabla de choques
+C 0x49e3 POKE pChoques, 255
+C 0x49e4 pObjeto: el objeto de la pantalla
+C 0x49ea POKE pObjeto, 255
+C 0x49ee pPremio = 0
+C 0x49f1 otro resto: escribe en la ROM
+C 0x49f7 POKE 0x0000, 9
+C 0x49f8 claseTocada: la clase de lo que toca
+C 0x49ff IF claseTocada <> 7 GOTO coge_fin
+C 0x4a09 pEscudo = 0xA70D
+C 0x4a0e escudo = 1
+C 0x4a13 ritmoEscudo = 1
+C 0x4a18 vueltasEscudo = 0
+C 0x4a1d cuentaEscudo = 0
+C 0x4a20 pObjeto: el objeto de la pantalla
+C 0x4a26 POKE pObjeto, 255
+C 0x4a27 pChoques: donde sigue la tabla de choques
+C 0x4a2d POKE pChoques, 255
+C 0x4a31 pPremio = 0
+C 0x4a34 al perder una vida se pone a 0 (0x4332), y el objeto ya no esta: sin otro traje no hay manera de llegar a la 21
+C 0x4a36 traje = 1
+C 0x4a3c pY = 0
+C 0x4a42 pDibujo = 0x7081
+C 0x4a47 ritmo = 2
+C 0x4a4a GOSUB suena_a_ritmo
+C 0x4a4d RETURN
+C 0x4a4e color: el color con el que se pinta
+C 0x4a54 POKE 0xD1BC (color), 129
+C 0x4a58 pBarra = 0xB11C
+C 0x4a5d golpes = 0
+C 0x4a63 alto = 8
+C 0x4a69 ancho = 1
+C 0x4a6f N = 136
+C 0x4a76 finN = 161
+C 0x4a79 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x4a7d N: la variable N
+C 0x4a80 POKE 0xD098 (pY), N
+C 0x4a84 POKE 0xD099 (pX), 22
+C 0x4a8c pDibujo = 0xAA8F
+C 0x4a8f GOSUB pinta_pieza_lib   (a=22, hl=0xAA8F, bc=24)
+C 0x4a92 N: la variable N
+C 0x4a99 N = N + 7
+C 0x4a9c N: la variable N
+C 0x4aa0 N = N + 1
+C 0x4aa3 finN: el de N
+C 0x4aaa IF N < finN GOTO llena_energia_1
+C 0x4aad RETURN
+C 0x4aae pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x4ab2 Y: la Y del protagonista
+C 0x4ab5 POKE 0xD098 (pY), Y
+C 0x4ab7 X: la X del protagonista
+C 0x4aba POKE 0xD099 (pX), X
+C 0x4abe alto = 4
+C 0x4ac4 ancho = 6
+C 0x4ac7 GOSUB choca_decorado
+C 0x4aca choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x4ad1 IF choque = 255 GOTO mira_techo_1
+C 0x4ad4 pChoque: la ficha de lo que ha tocado
+C 0x4ad8 claseTocada = PEEK(pChoque)
+C 0x4adb GOSUB coge
+C 0x4ade RETURN
+C 0x4adf trepando: esta en una escalera
+C 0x4ae3 IF trepando = 0 GOTO sube_o_baja_1
+C 0x4ae6 GOTO trepa
+C 0x4ae9 cayendo: no pisa nada
+C 0x4aed IF cayendo = 0 GOTO sube_o_baja_2
+C 0x4af0 RETURN
+C 0x4af1 las escaleras son aqui la clase 8
+C 0x4afb POKE 0xB2F4, 8
+C 0x4afc dyEscalera: hacia donde trepa
+C 0x4b03 IF dyEscalera <> 4 GOTO sube_o_baja_3
+C 0x4b08 miraEscalera = 24
+C 0x4b0b GOSUB busca_escalera
+C 0x4b0e choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x4b15 IF choque <> 255 GOTO sube_o_baja_3
+C 0x4b18 GOTO se_agacha
+C 0x4b1d trepando = 0
+C 0x4b20 GOSUB busca_escalera
+C 0x4b23 choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x4b2a IF choque = 255 GOTO se_agacha
+C 0x4b2f trepando = 1
+C 0x4b32 lado: los dibujos de cada lado: 0, derecha; 584, izquierda; 1168, trepando
+C 0x4b35 ladoGuardado = lado
+C 0x4b3b paso = 0
+C 0x4b41 dibujoPaso = 0
+C 0x4b47 lado = 1168
+C 0x4b4a se pone a la X de la escalera
+C 0x4b52 X = PEEK(pChoque + 2)
+C 0x4b55 RETURN
+C 0x4b56 dyEscalera: hacia donde trepa
+C 0x4b5d IF dyEscalera <> 4 GOTO salta_empieza
+C 0x4b62 altoArma = 16
+C 0x4b67 agachado = 1
+C 0x4b6d dibujoPaso = 438
+C 0x4b70 RETURN
+C 0x4b71 Y: la Y del protagonista
+C 0x4b74 saltoDesdeY = Y
+C 0x4b77 dx: lo que anda en este cuadro
+C 0x4b7a saltoDX = dx
+C 0x4b7f salto = 1
+C 0x4b82 RETURN
+C 0x4b83 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x4b87 Y: la Y del protagonista
+C 0x4b8a miraEscalera: a que altura busca la escalera
+C 0x4b8f POKE 0xD098 (pY), Y + miraEscalera
+C 0x4b91 X: la X del protagonista
+C 0x4b94 POKE 0xD099 (pX), X
+C 0x4b98 ancho = 6
+C 0x4b9b choquesDecorado: cinco bytes por pieza del decorado: clase, Y, X, alto y ancho
+C 0x4b9e pDibujo = &choquesDecorado
+C 0x4ba1 GOSUB busca_clase
+C 0x4ba4 RETURN
+C 0x4ba5 Y: la Y del protagonista
+C 0x4ba8 dyEscalera: hacia donde trepa
+C 0x4bad Y = Y + dyEscalera
+C 0x4bb0 paso: el dibujo del paso
+C 0x4bb7 paso = paso + 146
+C 0x4bba paso: el dibujo del paso
+C 0x4bc4 IF paso <> 292 GOTO trepa_1
+C 0x4bca paso = 0
+C 0x4bcd dyEscalera: hacia donde trepa
+C 0x4bd4 IF dyEscalera <> 4 GOTO trepa_2
+C 0x4bd9 miraEscalera = 24
+C 0x4bdc GOSUB busca_escalera
+C 0x4bdf choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x4be6 IF choque <> 255 GOTO trepa_3
+C 0x4beb trepando = 0
+C 0x4bee ladoGuardado: hacia donde miraba antes de trepar
+C 0x4bf1 lado = ladoGuardado
+C 0x4bf4 RETURN
+C 0x4bf5 disparos: tres, de cuatro bytes
+C 0x4bf8 N = &disparos
+C 0x4bfe disparos: tres, de cuatro bytes
+C 0x4c03 finN = 0xADEB
+C 0x4c06 N: la variable N
+C 0x4c0b IF PEEK(N) <> 0 GOTO dispara_busca_1
+C 0x4c0e GOSUB prepara_disparo
+C 0x4c11 N: la variable N
+C 0x4c15 disparoDesdeDX: hacia donde sale el disparo
+C 0x4c18 POKE N, disparoDesdeDX
+C 0x4c1a Y: la Y del protagonista
+C 0x4c1d altoArma: a que altura del cuerpo sale el disparo
+C 0x4c22 subeGranada: lo que sale mas arriba que un disparo
+C 0x4c27 POKE N + 1, Y + altoArma - subeGranada
+C 0x4c29 X: la X del protagonista
+C 0x4c2c disparoDesdeX: por que lado
+C 0x4c31 POKE N + 2, X + disparoDesdeX
+C 0x4c33 dibujoGranada: 0, un disparo; si no, el dibujo de la granada
+C 0x4c36 POKE N + 3, dibujoGranada
+C 0x4c37 RETURN
+C 0x4c38 N: la variable N
+C 0x4c3f N = N + 3
+C 0x4c42 N: la variable N
+C 0x4c46 N = N + 1
+C 0x4c49 finN: el de N
+C 0x4c50 IF N < finN GOTO dispara_busca
+C 0x4c53 RETURN
+C 0x4c56 dibujoGranadaLado = 68
+C 0x4c5b disparoDesdeDX = 252
+C 0x4c60 disparoDesdeX = 254
+C 0x4c63 lado: los dibujos de cada lado: 0, derecha; 584, izquierda; 1168, trepando
+C 0x4c68 IF lado <> 0 GOTO prepara_sonido
+C 0x4c6d disparoDesdeX = 6
+C 0x4c72 dibujoGranadaLado = 18
+C 0x4c77 disparoDesdeDX = 4
+C 0x4c7d pY = 0
+C 0x4c83 pDibujo = 0x7135
+C 0x4c88 ritmo = 0
+C 0x4c8b dibujoGranada: 0, un disparo; si no, el dibujo de la granada
+C 0x4c8f IF dibujoGranada = 0 GOTO prepara_sonido_1
+C 0x4c95 pDibujo = 0x70C7
+C 0x4c98 GOSUB suena_a_ritmo
+C 0x4c9b RETURN
+C 0x4c9c color: el color con el que se pinta
+C 0x4ca2 POKE 0xD1BC (color), 6
+C 0x4ca5 claseExplosion = 0
+C 0x4ca8 disparos: tres, de cuatro bytes
+C 0x4cab N = &disparos
+C 0x4cb1 disparos: tres, de cuatro bytes
+C 0x4cb6 finN = 0xADEB
+C 0x4cb9 N: la variable N
+C 0x4cbd disparoDX = PEEK(N)
+C 0x4cc0 disparoDX: hacia donde va el que se mueve
+C 0x4cc4 IF disparoDX <> 0 GOTO mueve_un_disparo_1
+C 0x4cc7 GOTO mueve_disparo_avanza_1
+C 0x4cca N: la variable N
+C 0x4cd2 dibujoGranadaLado = PEEK(N + 3)
+C 0x4cd5 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x4cd9 N: la variable N
+C 0x4ce4 DOKE &pY, DEEK(N + 1)
+C 0x4cee dibujoGranadaLado: su dibujo segun el lado
+C 0x4cf3 pDibujo = 0xBB55 + dibujoGranadaLado
+C 0x4cf6 GOSUB pinta
+C 0x4cfc alto = 5
+C 0x4d02 ancho = 4
+C 0x4d05 la granada atraviesa el decorado: solo mira los enemigos
+C 0x4d09 IF dibujoGranadaLado = 0 GOTO mueve_un_disparo_2
+C 0x4d0f alto = 24
+C 0x4d12 GOTO mueve_disparo_enemigo
+C 0x4d15 GOSUB choca_decorado
+C 0x4d18 choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x4d1f IF choque = 255 GOTO mueve_disparo_enemigo
+C 0x4d22 GOSUB decorado_tocado
+C 0x4d25 GOSUB estatua_tocada
+C 0x4d28 GOSUB choca_enemigo
+C 0x4d2b choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x4d32 IF choque = 255 GOTO mueve_disparo_avanza
+C 0x4d37 esDisparo = 1
+C 0x4d3a GOSUB enemigo_tocado
+C 0x4d3d N: la variable N
+C 0x4d45 N: la variable N
+C 0x4d4d disparoDX: hacia donde va el que se mueve
+C 0x4d52 POKE N + 2, PEEK(N + 2) + disparoDX
+C 0x4d53 N: la variable N
+C 0x4d5f IF PEEK(N + 2) <= 60 GOTO mueve_disparo_avanza_1
+C 0x4d62 N: la variable N
+C 0x4d68 POKE N, 0
+C 0x4d69 N: la variable N
+C 0x4d70 N = N + 3
+C 0x4d73 N: la variable N
+C 0x4d77 N = N + 1
+C 0x4d7a finN: el de N
+C 0x4d81 IF N < finN GOTO mueve_un_disparo
+C 0x4d84 RETURN
+C 0x4d85 los que estan naciendo no se tocan
+C 0x4d91 IF PEEK(pChoque + 9) > 5 GOTO enemigo_tocado_1
+C 0x4d94 RETURN
+C 0x4d97 cuantasExplosiones = 4
+C 0x4d9a dibujoGranadaLado: su dibujo segun el lado
+C 0x4d9e IF dibujoGranadaLado <> 0 GOTO enemigo_tocado_granada
+C 0x4da1 N: la variable N
+C 0x4da7 POKE N, 0
+C 0x4daa claseExplosion = 0
+C 0x4dad GOSUB nueva_explosion
+C 0x4db6 POKE 0x0000, 6
+C 0x4db7 GOSUB enemigo_golpeado
+C 0x4dba RETURN
+C 0x4dbd claseExplosion = 3
+C 0x4dc0 GOSUB nueva_explosion
+C 0x4dc3 GOSUB enemigo_muere; una granada lo mata de una vez, aguante lo que aguante; y sigue adelante
+C 0x4dc6 RETURN
+C 0x4dc7 pChoque: la ficha de lo que ha tocado
+C 0x4dcf IF PEEK(pChoque) <> 3 GOTO estatua_tocada_1
+C 0x4dd2 GOSUB un_byte_al_azar; un trozo salta de un color al azar
+C 0x4dd5 azar: un byte al azar
+C 0x4de5 claseExplosion = (azar / 128 + 1) * 3
+C 0x4de8 pChoque: la ficha de lo que ha tocado
+C 0x4df0 tocadoY = PEEK(pChoque + 1)
+C 0x4df3 pChoque: la ficha de lo que ha tocado
+C 0x4dfb tocadoX = PEEK(pChoque + 2)
+C 0x4dfe pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x4e02 tocadoY: la Y de lo que toca
+C 0x4e08 POKE 0xD098 (pY), tocadoY + 7
+C 0x4e0a tocadoX: su X
+C 0x4e10 POKE 0xD099 (pX), tocadoX + 1
+C 0x4e11 GOSUB nueva_explosion
+C 0x4e14 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x4e1c tocadoX: su X
+C 0x4e22 POKE 0xD099 (pX), tocadoX + 3
+C 0x4e23 GOSUB nueva_explosion
+C 0x4e26 disparosEstatua: los que ha recibido la estatua de la pantalla 12
+C 0x4e2c disparosEstatua = disparosEstatua + 1
+C 0x4e2f GOSUB suena_coger
+C 0x4e32 igual a cuarenta, no mas de cuarenta: el contador sigue subiendo y hasta que da la vuelta (256 disparos mas) no hay otros rayos
+C 0x4e39 IF disparosEstatua <> 40 GOTO estatua_tocada_1
+C 0x4e43 pEscudo = 0x9AEB
+C 0x4e48 cuentaEscudo = 0
+C 0x4e4d escudo = 1
+C 0x4e52 ritmoEscudo = 1
+C 0x4e57 vueltasEscudo = 0
+C 0x4e5a GOSUB suena_coger_lento
+C 0x4e5d RETURN
+C 0x4e60 ritmo = 0
+C 0x4e66 pY = 0
+C 0x4e6c pDibujo = 0x7081
+C 0x4e6f GOSUB suena_a_ritmo
+C 0x4e72 RETURN
+C 0x4e75 ritmo = 3
+C 0x4e78 GOTO suena_coger_1
+C 0x4e7b pChoque: la ficha de lo que ha tocado
+C 0x4e7f claseTocada = PEEK(pChoque)
+C 0x4e82 pJefe: los dibujos del ultimo enemigo; 0, no esta
+C 0x4e86 IF pJefe = 0 GOTO enemigo_golpeado_1
+C 0x4e89 GOTO jefe_tocado
+C 0x4e8c pChoque: la ficha de lo que ha tocado
+C 0x4e94 claseEnemigo = PEEK(pChoque + 5)
+C 0x4e97 pChoque: la ficha de lo que ha tocado
+C 0x4ea2 golpesEnemigo = PEEK(pChoque + 11) + 1
+C 0x4ea5 golpesEnemigo: los que lleva
+C 0x4ea9 claseEnemigo: su clase
+C 0x4eb0 IF claseEnemigo + 1 <> golpesEnemigo GOTO enemigo_aguanta
+C 0x4eb3 GOTO enemigo_muere
+C 0x4eb6 pChoque: la ficha de lo que ha tocado
+C 0x4ebe golpesEnemigo: los que lleva
+C 0x4ec1 POKE pChoque + 11, golpesEnemigo
+C 0x4ec2 RETURN
+C 0x4ec3 pCanon: el canon de la pantalla; 0, no hay
+C 0x4ece golpesEnemigo = PEEK(pCanon + 5) + 1
+C 0x4ed1 pCanon: el canon de la pantalla; 0, no hay
+C 0x4ed9 golpesEnemigo: los que lleva
+C 0x4edc POKE pCanon + 5, golpesEnemigo
+C 0x4edd al decimo disparo
+C 0x4ee4 IF golpesEnemigo <> 10 GOTO canon_tocado_1
+C 0x4ee7 pCanon: el canon de la pantalla; 0, no hay
+C 0x4eed POKE pCanon, 255
+C 0x4eee pChoques: donde sigue la tabla de choques
+C 0x4ef4 POKE pChoques, 255
+C 0x4ef7 claseExplosion = 0
+C 0x4efc cuantasExplosiones = 8
+C 0x4eff 500, que se ven como 5000 puntos
+C 0x4f06 puntos = puntos + 500
+C 0x4f09 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x4f0d pCanon: el canon de la pantalla; 0, no hay
+C 0x4f18 POKE 0xD098 (pY), PEEK(pCanon + 1) - 8
+C 0x4f1a pCanon: el canon de la pantalla; 0, no hay
+C 0x4f25 POKE 0xD099 (pX), PEEK(pCanon + 2) - 2
+C 0x4f29 pCanon = 0
+C 0x4f2e repartoY = 18
+C 0x4f33 repartoX = 25
+C 0x4f36 GOSUB explosiones_repartidas
+C 0x4f3f POKE 0x0000, 6
+C 0x4f40 RETURN
+C 0x4f41 pChoque: la ficha de lo que ha tocado
+C 0x4f45 claseGolpeada = PEEK(pChoque)
+C 0x4f48 claseGolpeada: la clase de lo que toca el disparo
+C 0x4f4f IF claseGolpeada <> 5 GOTO decorado_tocado_otro
+C 0x4f52 GOSUB canon_tocado
+C 0x4f55 GOTO disparo_acaba
+C 0x4f58 claseGolpeada: la clase de lo que toca el disparo
+C 0x4f5f IF claseGolpeada <= 3 GOTO disparo_acaba
+C 0x4f62 RETURN
+C 0x4f63 N: la variable N
+C 0x4f69 POKE N, 0
+C 0x4f6a GOSUB nueva_explosion
+C 0x4f6d RETURN
+C 0x4f71 azar = RND
+C 0x4f74 RETURN
+C 0x4f75 pJefe: los dibujos del ultimo enemigo; 0, no esta
+C 0x4f79 IF pJefe = 0 GOTO enemigo_muere_1
+C 0x4f7c GOTO jefe_tocado; si esta el jefe, el golpe es suyo
+C 0x4f7f los puntos: la clase, mas uno. Se ven con un cero detras
+C 0x4f89 puntos: la puntuacion, sin el cero de detras
+C 0x4f92 puntos = PEEK(pChoque + 5) + puntos + 1
+C 0x4f95 pChoque: la ficha de lo que ha tocado
+C 0x4f9b POKE pChoque, 0
+C 0x4f9c cuantosEnemigos: los que hay en la pantalla
+C 0x4fa2 cuantosEnemigos = cuantosEnemigos - 1
+C 0x4fa5 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x4fa9 pChoque: la ficha de lo que ha tocado
+C 0x4fb4 DOKE &pY, DEEK(pChoque + 1)
+C 0x4fb7 GOSUB explosiones_muerte
+C 0x4fbd pY = 1
+C 0x4fc3 pDibujo = 0x718F
+C 0x4fc8 ritmo = 0
+C 0x4fcb GOSUB suena_a_ritmo
+C 0x4fce RETURN
+C 0x4fcf explosiones: diez, de cuatro bytes
+C 0x4fd2 L = &explosiones
+C 0x4fd5 explosiones: diez, de cuatro bytes
+C 0x4fdd finL = 0xAE31
+C 0x4fe0 L: la variable L
+C 0x4fe5 IF PEEK(L) = 0 GOTO nueva_explosion_busca_1
+C 0x4fe8 GOTO nueva_explosion_busca_2
+C 0x4feb L: la variable L
+C 0x4ff1 POKE L, 1
+C 0x4ff2 L: la variable L
+C 0x4ffa pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x5001 DOKE L + 1, pY
+C 0x5004 L: la variable L
+C 0x500e claseExplosion: el color de la explosion
+C 0x5015 POKE L + 3, 2 * claseExplosion
+C 0x5016 RETURN
+C 0x5017 L: la variable L
+C 0x501e L = L + 3
+C 0x5021 L: la variable L
+C 0x5025 L = L + 1
+C 0x5028 finL: el de L
+C 0x502f IF L < finL GOTO nueva_explosion_busca
+C 0x5032 RETURN
+C 0x5033 explosiones: diez, de cuatro bytes
+C 0x5036 L = &explosiones
+C 0x5039 explosiones: diez, de cuatro bytes
+C 0x5041 finL = 0xAE31
+C 0x5044 L: la variable L
+C 0x5049 IF PEEK(L) <> 0 GOTO mueve_una_explosion_1
+C 0x504c GOTO mueve_una_explosion_3
+C 0x504f L: la variable L
+C 0x5057 colorExplosion = PEEK(L + 3)
+C 0x505a L: la variable L
+C 0x505e pasoExplosion = PEEK(L)
+C 0x5061 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x5065 L: la variable L
+C 0x5070 DOKE &pY, DEEK(L + 1)
+C 0x5073 la tabla de 0x7C7A: que dibujo toca en cada paso
+C 0x5076 pasoExplosion: por donde va
+C 0x507b colorExplosion: el de la que se pinta
+C 0x5092 pDibujo = DEEK(0x7C7A + pasoExplosion + colorExplosion - 1) + 0xB5A1 + 1680
+C 0x5095 GOSUB pinta_con_su_color
+C 0x5098 pasoExplosion: por donde va
+C 0x509e pasoExplosion = pasoExplosion + 2
+C 0x50a1 pasoExplosion: por donde va
+C 0x50a8 IF pasoExplosion <> 7 GOTO mueve_una_explosion_2
+C 0x50ad pasoExplosion = 0
+C 0x50b0 L: la variable L
+C 0x50b4 pasoExplosion: por donde va
+C 0x50b7 POKE L, pasoExplosion
+C 0x50b8 L: la variable L
+C 0x50bf L = L + 3
+C 0x50c2 L: la variable L
+C 0x50c6 L = L + 1
+C 0x50c9 finL: el de L
+C 0x50d0 IF L < finL GOTO mueve_una_explosion
+C 0x50d3 RETURN
+C 0x50d4 color: el color con el que se pinta
+C 0x50da POKE 0xD1BC (color), 129
+C 0x50db cerosDelante: 0, los numeros sin ceros delante; 1, con ellos
+C 0x50e1 POKE 0xD1B1 (cerosDelante), 1
+C 0x50e8 LOCATE columna 7, fila 17
+C 0x50ec puntos: la puntuacion, sin el cero de detras
+C 0x50ef PRINT puntos
+C 0x50f2 PRINT "0"
+C 0x50fa pantalla: el numero de pantalla
+C 0x5106 pSalidas = PEEK(0x7DFB + pantalla) + 0x7E14
+C 0x5109 cuantosEnemigos: los que hay en la pantalla
+C 0x5110 IF cuantosEnemigos <> 4 GOTO saca_uno
+C 0x5113 RETURN
+C 0x5114 pSalidas: los enemigos que pueden salir en la pantalla
+C 0x511c claseEnemigo = PEEK(pSalidas + 1)
+C 0x511f pSalidas: los enemigos que pueden salir en la pantalla
+C 0x5123 prisaEnemigo = PEEK(pSalidas)
+C 0x5126 prisaEnemigo: lo facil que es que salga
+C 0x512d IF prisaEnemigo <> 255 GOTO saca_uno_1
+C 0x5130 RETURN
+C 0x5131 prisaEnemigo: lo facil que es que salga
+C 0x5137 prisaEnemigo = prisaEnemigo + 26
+C 0x513a alEntrar: se acaba de entrar en la pantalla
+C 0x513e IF alEntrar = 0 GOTO saca_uno_2
+C 0x5141 prisaEnemigo: lo facil que es que salga
+C 0x5147 prisaEnemigo = prisaEnemigo + 100
+C 0x514a GOSUB enemigos_fijos
+C 0x514d claseEnemigo: su clase
+C 0x5154 IF claseEnemigo <= 2 GOTO saca_uno_3
+C 0x5157 GOTO saca_otro
+C 0x515a GOSUB un_byte_al_azar
+C 0x515d azar: un byte al azar
+C 0x5161 prisaEnemigo: lo facil que es que salga
+C 0x5165 IF prisaEnemigo < azar GOTO saca_otro
+C 0x5168 GOTO busca_sitio_enemigo
+C 0x516b pSalidas: los enemigos que pueden salir en la pantalla
+C 0x5172 pSalidas = pSalidas + 4
+C 0x5175 GOTO saca_uno
+C 0x5178 claseEnemigo: su clase
+C 0x517f IF claseEnemigo <> 4 GOTO enemigos_fijos_1
+C 0x5184 escalaTiro = 22
+C 0x518a pJefe = 0x9CF5
+C 0x518f cuerpoJefe = 1
+C 0x5194 jefeY = 24
+C 0x5199 jefeX = 80
+C 0x519e jefeTiembla = 1
+C 0x51a3 dibujoTiro = 19
+C 0x51a8 esperaJefe = 0
+C 0x51ab y su ficha, ya en marcha
+C 0x51b5 POKE 0xADB6, 10
+C 0x51b6 GOSUB jefe_empieza
+C 0x51b9 RETURN
+C 0x51ba faseJefe: que hace
+C 0x51c1 IF faseJefe > 4 GOTO jefe_empieza_1
+C 0x51c6 faseJefe = 0
+C 0x51cb alasJefe = 1
+C 0x51d0 bajoJefe = 1
+C 0x51d3 faseJefe: que hace
+C 0x51da IF faseJefe <= 4 GOTO jefe_empieza_2
+C 0x51dd faseJefe: que hace
+C 0x51e4 IF faseJefe > 17 GOTO jefe_empieza_2
+C 0x51e9 faseJefe = 5
+C 0x51ee bajoJefe = 1
+C 0x51f1 RETURN
+C 0x51f2 GOSUB sitio_enemigo
+C 0x51f5 K: la variable K de un FOR
+C 0x51fb POKE K, 3
+C 0x51fd enemigoY: su Y
+C 0x5200 POKE K + 1, enemigoY
+C 0x5202 enemigoX: su X
+C 0x5205 POKE K + 2, enemigoX
+C 0x5209 POKE K + 3, 0
+C 0x520d POKE K + 4, 0
+C 0x520f claseEnemigo: su clase
+C 0x5212 POKE K + 5, claseEnemigo
+C 0x5214 enemigoDX: hacia donde va
+C 0x5217 POKE K + 6, enemigoDX
+C 0x521b POKE K + 7, 0
+C 0x521f POKE K + 8, 255
+C 0x5220 cuantosEnemigos: los que hay en la pantalla
+C 0x5226 cuantosEnemigos = cuantosEnemigos + 1
+C 0x5229 K: la variable K de un FOR
+C 0x5231 claseEnemigo: su clase
+C 0x5242 DOKE K + 3, DEEK(claseEnemigo * 2 + 0x7C70)
+C 0x5245 GOTO saca_otro
+C 0x524b pantalla: el numero de pantalla
+C 0x5257 pObjeto = PEEK(0x7C8E + pantalla) + 0x7D4D
+C 0x525a pObjeto: el objeto de la pantalla
+C 0x525e claseObjeto = PEEK(pObjeto)
+C 0x5261 claseObjeto: su clase
+C 0x5268 IF claseObjeto <> 255 GOTO objeto_ascensor
+C 0x526b RETURN
+C 0x526c claseObjeto: su clase
+C 0x5273 IF claseObjeto <> 2 GOTO objeto_premio
+C 0x5278 hayAscensor = 1
+C 0x527b pObjeto: el objeto de la pantalla
+C 0x527e pAscensor = pObjeto
+C 0x5281 pChoques: donde sigue la tabla de choques
+C 0x528b POKE pChoques + 5, 255
+C 0x528c enAscensor: va subido en el ascensor
+C 0x5290 IF enAscensor = 0 GOTO objeto_premio
+C 0x5293 si ha venido en el, sigue desde el extremo por el que llega
+C 0x529b pAscensor: el ascensor de la pantalla
+C 0x52a3 POKE pAscensor + 7, PEEK(pAscensor + 13)
+C 0x52a4 pAscensor: el ascensor de la pantalla
+C 0x52ac pAscensor: el ascensor de la pantalla
+C 0x52b4 POKE pAscensor + 1, PEEK(pAscensor + 14)
+C 0x52b5 pAscensor: el ascensor de la pantalla
+C 0x52bd pAscensor: el ascensor de la pantalla
+C 0x52c5 POKE pAscensor + 6, PEEK(pAscensor + 15)
+C 0x52c6 pAscensor: el ascensor de la pantalla
+C 0x52d0 POKE pAscensor + 5, 0
+C 0x52d1 claseObjeto: su clase
+C 0x52d8 IF claseObjeto <= 5 GOTO objeto_canon
+C 0x52db pChoques: donde sigue la tabla de choques
+C 0x52df pObjeto: el objeto de la pantalla
+C 0x52e5 MUEVE 5 bytes de pObjeto a pChoques
+C 0x52e7 pChoques: donde sigue la tabla de choques
+C 0x52f1 POKE pChoques + 5, 255
+C 0x52f2 pObjeto: el objeto de la pantalla
+C 0x52f5 pPremio = pObjeto
+C 0x52f8 claseObjeto: su clase
+C 0x52ff IF claseObjeto <> 5 GOTO objeto_canon_1
+C 0x5302 pChoques: donde sigue la tabla de choques
+C 0x5306 pObjeto: el objeto de la pantalla
+C 0x530c MUEVE 5 bytes de pObjeto a pChoques
+C 0x530e pChoques: donde sigue la tabla de choques
+C 0x5318 POKE pChoques + 5, 255
+C 0x5319 pObjeto: el objeto de la pantalla
+C 0x531c pCanon = pObjeto
+C 0x5321 dibujoTiro = 1
+C 0x5324 RETURN
+C 0x5328 enemigos: cuatro fichas de doce bytes
+C 0x532b K = &enemigos
+C 0x532e enemigos: cuatro fichas de doce bytes
+C 0x5336 finK = 0xADD2
+C 0x5339 K: la variable K de un FOR
+C 0x533e IF PEEK(K) <> 0 GOTO busca_sitio_enemigo_1_1
+C 0x5341 GOTO enemigo_nuevo
+C 0x5344 K: la variable K de un FOR
+C 0x534b K = K + 11
+C 0x534e K: la variable K de un FOR
+C 0x5352 K = K + 1
+C 0x5355 finK: el de K
+C 0x535c IF K < finK GOTO busca_sitio_enemigo_1
+C 0x535f GOTO saca_otro
+C 0x5364 estado = 0
+C 0x5369 enemigoDX = 2
+C 0x536c claseEnemigo: su clase
+C 0x5373 IF claseEnemigo <> 2 GOTO sitio_enemigo_1
+C 0x5378 enemigoDX = 1
+C 0x537b pSalidas: los enemigos que pueden salir en la pantalla
+C 0x5383 enemigoY = PEEK(pSalidas + 2)
+C 0x5386 pSalidas: los enemigos que pueden salir en la pantalla
+C 0x538e enemigoX = PEEK(pSalidas + 3)
+C 0x5391 enemigoX: su X
+C 0x5398 IF enemigoX <= 58 GOTO sitio_enemigo_2
+C 0x539d estado = 8
+C 0x53a0 enemigoX: su X
+C 0x53a7 IF enemigoX <= 58 GOTO sitio_enemigo_3
+C 0x53aa enemigoX: su X
+C 0x53b1 IF enemigoX > 150 GOTO sitio_enemigo_3
+C 0x53b6 enemigoDX: hacia donde va
+C 0x53bb enemigoDX = 0 - enemigoDX
+C 0x53be GOTO sitio_enemigo_4
+C 0x53c1 claseEnemigo: su clase
+C 0x53c5 IF claseEnemigo <> 0 GOTO sitio_enemigo_4
+C 0x53ca enemigoDX = 254
+C 0x53cd alEntrar: se acaba de entrar en la pantalla
+C 0x53d1 IF alEntrar = 0 GOTO sitio_enemigo_5
+C 0x53d6 estado = 8
+C 0x53d9 K: la variable K de un FOR
+C 0x53e1 estado: el estado del enemigo
+C 0x53e4 POKE K + 9, estado
+C 0x53e8 POKE K + 10, 0
+C 0x53ec POKE K + 11, 0
+C 0x53ed RETURN
+C 0x53ee pJefe: los dibujos del ultimo enemigo; 0, no esta
+C 0x53f3 IF pJefe = 0 GOTO mueve_enemigos_1
+C 0x53f6 RETURN; con el jefe en pantalla no hay otros
+C 0x53f9 suenaPaso = 1
+C 0x53fc enemigos: cuatro fichas de doce bytes
+C 0x53ff K = &enemigos
+C 0x5402 enemigos: cuatro fichas de doce bytes
+C 0x540a finK = 0xADD2
+C 0x540d K: la variable K de un FOR
+C 0x5415 IF PEEK(K) > 2 GOTO mueve_enemigo_nace
+C 0x5418 GOTO pinta_enemigo_2
+C 0x541b K: la variable K de un FOR
+C 0x5423 estado = PEEK(K + 9)
+C 0x5426 K: la variable K de un FOR
+C 0x542e caida = PEEK(K + 8)
+C 0x5431 estado: el estado del enemigo
+C 0x5438 IF estado > 5 GOTO mueve_enemigo_lee
+C 0x543d claseExplosion = 3
+C 0x5440 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x5444 K: la variable K de un FOR
+C 0x544f DOKE &pY, DEEK(K + 1)
+C 0x5454 cuantasExplosiones = 2
+C 0x5459 repartoY = 10
+C 0x545e repartoX = 40
+C 0x5461 GOSUB explosiones_repartidas
+C 0x5464 estado: el estado del enemigo
+C 0x546a estado = estado + 1
+C 0x546d GOTO pinta_enemigo_1
+C 0x5470 K: la variable K de un FOR
+C 0x5478 enemigoDX = PEEK(K + 6)
+C 0x547b K: la variable K de un FOR
+C 0x5483 pasoEnemigo = PEEK(K + 7)
+C 0x5486 K: la variable K de un FOR
+C 0x548e enemigoY = PEEK(K + 1)
+C 0x5491 K: la variable K de un FOR
+C 0x5499 enemigoDX: hacia donde va
+C 0x549e enemigoX = PEEK(K + 2) + enemigoDX
+C 0x54a1 K: la variable K de un FOR
+C 0x54a9 claseEnemigo = PEEK(K + 5)
+C 0x54ac claseEnemigo: su clase
+C 0x54b0 IF claseEnemigo <> 0 GOTO mueve_enemigo_clase
+C 0x54b3 GOTO mueve_zancudo
+C 0x54b6 GOSUB elige_dibujo
+C 0x54bb dibujoBala = 0
+C 0x54be claseEnemigo: su clase
+C 0x54c5 IF claseEnemigo <> 2 GOTO mueve_enemigo_clase_1
+C 0x54ca dibujoBala = 18
+C 0x54cd GOSUB un_byte_al_azar
+C 0x54d0 azar: un byte al azar
+C 0x54d7 IF azar > 20 GOTO mueve_enemigo_fuera
+C 0x54da GOSUB enemigo_dispara
+C 0x54dd enemigoX: su X
+C 0x54e4 IF enemigoX <= 59 GOTO pinta_enemigo
+C 0x54e7 enemigoX: su X
+C 0x54ee IF enemigoX > 250 GOTO pinta_enemigo
+C 0x54f1 K: la variable K de un FOR
+C 0x54f7 POKE K, 0
+C 0x54f8 cuantosEnemigos: los que hay en la pantalla
+C 0x54fe cuantosEnemigos = cuantosEnemigos - 1
+C 0x5501 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x5505 enemigoY: su Y
+C 0x5508 POKE 0xD098 (pY), enemigoY
+C 0x550a enemigoX: su X
+C 0x550d POKE 0xD099 (pX), enemigoX
+C 0x550e pEnemigo: su dibujo
+C 0x5511 pDibujo = pEnemigo
+C 0x5514 GOSUB pinta
+C 0x5517 pEnemigo: su dibujo
+C 0x551d alto = PEEK(pEnemigo)
+C 0x5520 pEnemigo: su dibujo
+C 0x552a ancho = PEEK(pEnemigo + 1)
+C 0x552d GOSUB choca_con_el
+C 0x5530 K: la variable K de un FOR
+C 0x5538 enemigoY: su Y
+C 0x553b POKE K + 1, enemigoY
+C 0x553d enemigoX: su X
+C 0x5540 POKE K + 2, enemigoX
+C 0x5541 K: la variable K de un FOR
+C 0x5549 enemigoDX: hacia donde va
+C 0x554c POKE K + 6, enemigoDX
+C 0x554e pasoEnemigo: su paso
+C 0x5551 POKE K + 7, pasoEnemigo
+C 0x5553 caida: por donde va la caida del zancudo
+C 0x5556 POKE K + 8, caida
+C 0x5557 K: la variable K de un FOR
+C 0x555f estado: el estado del enemigo
+C 0x5562 POKE K + 9, estado
+C 0x5563 K: la variable K de un FOR
+C 0x556a K = K + 11
+C 0x556d K: la variable K de un FOR
+C 0x5571 K = K + 1
+C 0x5574 finK: el de K
+C 0x557b IF K < finK GOTO mueve_un_enemigo
+C 0x557e RETURN
+C 0x557f GOSUB choca_protagonista
+C 0x5582 choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x5589 IF choque <> 255 GOTO choca_con_el_1
+C 0x558c RETURN
+C 0x558d estado: el estado del enemigo
+C 0x5594 IF estado <= 4 GOTO choca_con_el_1_1
+C 0x5597 K: la variable K de un FOR
+C 0x559a pChoque = K
+C 0x559f cuantasExplosiones = 5
+C 0x55a4 esDisparo = 0
+C 0x55a7 GOSUB golpe_doble; tocar a un enemigo cuesta dos rombos, y el enemigo muere
+C 0x55aa GOSUB enemigo_muere
+C 0x55ad otro resto: escribe en la ROM
+C 0x55b3 POKE 0x0000, 6
+C 0x55b4 claseEnemigo: su clase
+C 0x55bb IF claseEnemigo <> 5 GOTO choca_con_el_1_2
+C 0x55be GOSUB te_toca
+C 0x55c1 RETURN
+C 0x55c2 choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x55c9 IF choque = 255 GOTO te_toca_1
+C 0x55cc pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x55d0 Y: la Y del protagonista
+C 0x55d3 POKE 0xD098 (pY), Y
+C 0x55d5 X: la X del protagonista
+C 0x55d8 POKE 0xD099 (pX), X
+C 0x55db cuantasExplosiones = 3
+C 0x55e0 claseExplosion = 3
+C 0x55e3 GOSUB golpe_doble
+C 0x55e6 GOSUB explosiones_juntas
+C 0x55e9 RETURN
+C 0x55ea color: el color con el que se pinta
+C 0x55f0 POKE 0xD1BC (color), 4
+C 0x55f4 alto = 2
+C 0x55fa ancho = 2
+C 0x55fd pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x5601 enemigoY: su Y
+C 0x5607 POKE 0xD098 (pY), enemigoY + 40
+C 0x5609 enemigoX: su X
+C 0x560f POKE 0xD099 (pX), enemigoX + 4
+C 0x5610 GOSUB choca_decorado
+C 0x5613 choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x561a IF choque <> 255 GOTO zancudo_pisa
+C 0x561d GOSUB zancudo_cae
+C 0x5622 pasoEnemigo = 2
+C 0x5625 GOSUB zancudo_dibujo
+C 0x5628 GOTO mueve_enemigo_fuera
+C 0x562b GOSUB zancudo_dibujo
+C 0x562e pasoEnemigo: su paso
+C 0x5634 pasoEnemigo = pasoEnemigo + 1
+C 0x5637 pasoEnemigo: su paso
+C 0x563e IF pasoEnemigo <> 3 GOTO zancudo_pisa_1
+C 0x5643 pasoEnemigo = 0
+C 0x5646 suenaPaso: falta sonar el paso en este cuadro
+C 0x564a IF suenaPaso = 0 GOTO zancudo_sigue
+C 0x564d turnoPaso: uno de cada tres pasos suena
+C 0x5653 turnoPaso = turnoPaso + 1
+C 0x5658 suenaPaso = 0
+C 0x565b turnoPaso: uno de cada tres pasos suena
+C 0x5662 IF turnoPaso <> 3 GOTO zancudo_sigue
+C 0x5667 turnoPaso = 0
+C 0x566d pY = 2
+C 0x5673 pDibujo = 0x70B3
+C 0x5678 ritmo = 1
+C 0x567b GOSUB suena_a_ritmo
+C 0x567e GOTO mueve_enemigo_fuera
+C 0x5681 caida: por donde va la caida del zancudo
+C 0x5685 IF caida <> 0 GOTO zancudo_cae_2
+C 0x568a caida = 1
+C 0x5690 pY = 2
+C 0x5696 pDibujo = 0x70B3
+C 0x569b ritmo = 3
+C 0x569e GOSUB suena_a_ritmo
+C 0x56a1 RETURN
+C 0x56a2 caida: por donde va la caida del zancudo
+C 0x56a9 IF caida <> 4 GOTO zancudo_cae_1
+C 0x56ac enemigoY: su Y
+C 0x56b2 enemigoY = enemigoY + 6
+C 0x56b5 RETURN
+C 0x56b8 caida: por donde va la caida del zancudo
+C 0x56c5 bajaZancudo = (0 - caida) * 2 + 8
+C 0x56c8 enemigoY: su Y
+C 0x56cb bajaZancudo: lo que baja en este cuadro
+C 0x56d0 enemigoY = enemigoY - bajaZancudo
+C 0x56d3 caida: por donde va la caida del zancudo
+C 0x56d9 caida = caida + 1
+C 0x56dc RETURN
+C 0x56dd tres dibujos de 242 bytes
+C 0x56ea pEnemigo = pasoEnemigo * 242 + 0x90BF
+C 0x56ed RETURN
+C 0x56ee claseEnemigo: su clase
+C 0x56f9 cualDibujos = (claseEnemigo - 1) * 4
+C 0x56fc enemigoDX: hacia donde va
+C 0x5703 IF enemigoDX <= 120 GOTO elige_dibujo_2
+C 0x5706 cualDibujos: que dibujos le tocan
+C 0x570c cualDibujos = cualDibujos + 2
+C 0x570f por donde empiezan, en 0x7C68
+C 0x5712 cualDibujos: que dibujos le tocan
+C 0x571b dibujosEnemigo = DEEK(0x7C68 + cualDibujos)
+C 0x5721 pasoEnemigo: su paso
+C 0x5728 dibujosEnemigo: donde empiezan
+C 0x5731 pEnemigo = 194 * pasoEnemigo + dibujosEnemigo + 0x90BF
+C 0x5734 pasoEnemigo: su paso
+C 0x573a pasoEnemigo = pasoEnemigo + 1
+C 0x573d pasoEnemigo: su paso
+C 0x5741 claseEnemigo: su clase
+C 0x5748 IF claseEnemigo + 1 <> pasoEnemigo GOTO elige_dibujo_3
+C 0x574d pasoEnemigo = 0
+C 0x5750 color: el color con el que se pinta
+C 0x5756 POKE 0xD1BC (color), 7
+C 0x5757 claseEnemigo: su clase
+C 0x575e IF claseEnemigo <> 1 GOTO elige_dibujo_1
+C 0x5761 color: el color con el que se pinta
+C 0x5767 POKE 0xD1BC (color), 4
+C 0x5768 enemigoX: su X
+C 0x576f IF enemigoX <= 55 GOTO mira_delante_enemigo
+C 0x5772 RETURN
+C 0x5773 claseEnemigo: su clase
+C 0x577a IF claseEnemigo <> 1 GOTO mira_delante_enemigo_1
+C 0x577d GOSUB persigue
+C 0x5780 GOTO media_vuelta_al_azar
+C 0x5783 el que anda se para al borde del suelo
+C 0x5785 enemigoDX: hacia donde va
+C 0x578c delanteEnemigo = 3 * enemigoDX
+C 0x578f pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x5793 enemigoY: su Y
+C 0x5799 POKE 0xD098 (pY), enemigoY + 32
+C 0x579b enemigoX: su X
+C 0x57a1 delanteEnemigo: donde mira si puede seguir
+C 0x57a6 POKE 0xD099 (pX), enemigoX + 3 + delanteEnemigo
+C 0x57aa alto = 2
+C 0x57b0 ancho = 2
+C 0x57b3 GOSUB choca_decorado
+C 0x57b6 choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x57bd IF choque <> 255 GOTO media_vuelta_al_azar
+C 0x57c0 GOSUB un_paso_atras
+C 0x57c5 enemigoDX: hacia donde va
+C 0x57ca enemigoDX = 0 - enemigoDX
+C 0x57cd azar: un byte al azar
+C 0x57d4 IF azar <= 240 GOTO media_vuelta_al_azar_1
+C 0x57d9 enemigoDX: hacia donde va
+C 0x57de enemigoDX = 0 - enemigoDX
+C 0x57e1 RETURN
+C 0x57e2 enemigoX: su X
+C 0x57e5 enemigoDX: hacia donde va
+C 0x57ea enemigoX = enemigoX - enemigoDX
+C 0x57ed RETURN
+C 0x57ee dos lineas por vuelta, hacia la altura del protagonista
+C 0x57f4 enemigoY = enemigoY - 2
+C 0x57f7 enemigoY: su Y
+C 0x57fb Y: la Y del protagonista
+C 0x5802 IF Y - 12 < enemigoY GOTO persigue_1
+C 0x5805 enemigoY: su Y
+C 0x580b enemigoY = enemigoY + 4
+C 0x580e RETURN
+C 0x580f balas: las de los enemigos: tres, de cuatro bytes
+C 0x5812 N = &balas
+C 0x5815 balas: las de los enemigos: tres, de cuatro bytes
+C 0x581d finN = 0xAE08
+C 0x5820 N: la variable N
+C 0x5825 IF PEEK(N) <> 0 GOTO enemigo_dispara_busca_1
+C 0x5828 GOSUB un_byte_al_azar
+C 0x582b N: la variable N
+C 0x582f azar: un byte al azar
+C 0x583a enemigoDX: hacia donde va
+C 0x5841 POKE N, (azar / 128 + 2) * enemigoDX
+C 0x5843 enemigoY: su Y
+C 0x5849 POKE N + 1, enemigoY + 8
+C 0x584b claseEnemigo: su clase
+C 0x585d enemigoX: su X
+C 0x5862 POKE N + 2, PEEK(claseEnemigo * 2 + 0x7C70 + 1) + enemigoX
+C 0x5864 dibujoBala: el de su bala
+C 0x5867 POKE N + 3, dibujoBala
+C 0x5868 GOSUB enemigo_dispara_lado
+C 0x586e pY = 2
+C 0x5874 pDibujo = 0x7171
+C 0x5879 ritmo = 1
+C 0x587c GOSUB suena_a_ritmo
+C 0x587f RETURN
+C 0x5880 N: la variable N
+C 0x5887 N = N + 3
+C 0x588a N: la variable N
+C 0x588e N = N + 1
+C 0x5891 finN: el de N
+C 0x5898 IF N < finN GOTO enemigo_dispara_busca
+C 0x589b RETURN
+C 0x589c enemigoDX: hacia donde va
+C 0x58a3 IF enemigoDX <= 240 GOTO enemigo_dispara_lado_1
+C 0x58a6 N: la variable N
+C 0x58ae enemigoX: su X
+C 0x58b1 POKE N + 2, enemigoX
+C 0x58b2 RETURN
+C 0x58b3 color: el color con el que se pinta
+C 0x58b9 POKE 0xD1BC (color), 2
+C 0x58bc claseExplosion = 3
+C 0x58bf balas: las de los enemigos: tres, de cuatro bytes
+C 0x58c2 N = &balas
+C 0x58c5 balas: las de los enemigos: tres, de cuatro bytes
+C 0x58cd finN = 0xAE08
+C 0x58d0 N: la variable N
+C 0x58d4 balaDX = PEEK(N)
+C 0x58d7 balaDX: hacia donde va la bala
+C 0x58db IF balaDX <> 0 GOTO mueve_una_bala_1
+C 0x58de GOTO mueve_una_bala_2
+C 0x58e1 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x58e5 N: la variable N
+C 0x58f0 DOKE &pY, DEEK(N + 1)
+C 0x58f3 N: la variable N
+C 0x5905 pDibujo = PEEK(N + 3) + 0xB5A1 + 1578
+C 0x5908 GOSUB pinta
+C 0x590b GOSUB bala_te_da
+C 0x590e N: la variable N
+C 0x5916 balaX = PEEK(N + 2)
+C 0x5919 balaX: su X
+C 0x591c balaDX: hacia donde va la bala
+C 0x5921 balaX = balaX + balaDX
+C 0x5924 N: la variable N
+C 0x592c balaX: su X
+C 0x592f POKE N + 2, balaX
+C 0x5930 balaX: su X
+C 0x5937 IF balaX <= 60 GOTO mueve_una_bala_2
+C 0x593a N: la variable N
+C 0x5940 POKE N, 0
+C 0x5941 N: la variable N
+C 0x5948 N = N + 3
+C 0x594b N: la variable N
+C 0x594f N = N + 1
+C 0x5952 finN: el de N
+C 0x5959 IF N < finN GOTO mueve_una_bala
+C 0x595c RETURN
+C 0x5960 alto = 8
+C 0x5966 ancho = 3
+C 0x5969 GOSUB choca_protagonista
+C 0x596c choque: 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+C 0x5973 IF choque = 255 GOTO bala_te_da_1
+C 0x5976 GOSUB nueva_explosion
+C 0x5979 N: la variable N
+C 0x597f POKE N, 0
+C 0x5980 GOSUB golpe; un rombo
+C 0x5986 pY = 1
+C 0x598c pDibujo = 0x718F
+C 0x5991 ritmo = 0
+C 0x5994 GOSUB suena_a_ritmo
+C 0x5997 pJefe: los dibujos del ultimo enemigo; 0, no esta
+C 0x599c IF pJefe = 0 GOTO bala_te_da_1
+C 0x599f GOSUB golpe; y otro si es del jefe
+C 0x59a2 RETURN
+C 0x59a3 3360 bytes: los puntos de la ventana sin nada encima
+C 0x59a7 fondo: la copia de los puntos sin nada que se mueva
+C 0x59ad MUEVE 3360 bytes de &fondo a &bufer
+C 0x59af RETURN
+C 0x59b3 pY = 0xB09C
+C 0x59b6 bufer: los puntos de la ventana, 30 bytes por linea
+C 0x59b9 pDibujo = &bufer
+C 0x59bf choque = 1
+C 0x59c5 pChoque = 1
+C 0x59cb alto = 14
+C 0x59d1 ancho = 30
+C 0x59d4 atributos: los atributos de la ventana, 32 por fila
+C 0x59db pAtributos = 0xF1C1
+C 0x59de fondoAtributos: la copia de sus atributos
+C 0x59e5 pAtributosFondo = 0x8D21
+C 0x59e8 GOSUB vuelca_ventana
+C 0x59eb RETURN
+C 0x59ec ritmoSonido: cuadros que dura cada paso de un efecto
+C 0x59f0 ritmo: el ritmo del efecto que se pide
+C 0x59f3 POKE 0x6F61 (ritmoSonido), ritmo
+C 0x59f4 GOSUB s_toca
+C 0x59f7 RETURN
+C 0x59f8 GOSUB borra_pantalla
+C 0x59fb color: el color con el que se pinta
+C 0x5a01 POKE 0xD1BC (color), 113
+C 0x5a08 LOCATE columna 11, fila 10
+C 0x5a0c PRINT "1 TECLADO"
+C 0x5a1f LOCATE columna 11, fila 12
+C 0x5a23 PRINT "2 JOYSTICK"
+C 0x5a37 LOCATE columna 11, fila 14
+C 0x5a3b PRINT "3 JUGAR"
+C 0x5a46 faltaClave: todavia no se ha dado la clave
+C 0x5a4a IF faltaClave = 0 GOTO menu_rotulos
+C 0x5a53 LOCATE columna 11, fila 16
+C 0x5a57 PRINT "4 CLAVE DE ACCESO"
+C 0x5a6c color: el color con el que se pinta
+C 0x5a72 POKE 0xD1BC (color), 32
+C 0x5a79 LOCATE columna 2, fila 23
+C 0x5a7d PRINT "COPYRIGHT DINAMIC SOFT 1988"
+C 0x5a9c un salto de linea, que con el cursor abajo vuelve arriba
+C 0x5a9e PRINT CHR$(13)
+C 0x5a9f color: el color con el que se pinta
+C 0x5aa5 POKE 0xD1BC (color), 161
+C 0x5aa6 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x5aac POKE 0xD098 (pY), 0
+C 0x5ab0 POKE 0xD099 (pX), 12
+C 0x5ab8 pDibujo = 0xDFEE
+C 0x5abe alto = 16
+C 0x5ac4 ancho = 7
+C 0x5ac7 GOSUB pinta_pieza_lib   (a=12, hl=7, bc=2)
+C 0x5aca color: el color con el que se pinta
+C 0x5ad0 POKE 0xD1BC (color), 240
+C 0x5ad1 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x5ad7 POKE 0xD098 (pY), 16
+C 0x5adb POKE 0xD099 (pX), 2
+C 0x5ae3 pDibujo = 0xE060
+C 0x5ae9 alto = 16
+C 0x5aef ancho = 28
+C 0x5af2 GOSUB pinta_pieza_lib   (a=2, hl=28, bc=116)
+C 0x5af5 color: el color con el que se pinta
+C 0x5afb POKE 0xD1BC (color), 113
+C 0x5afc pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x5b02 POKE 0xD098 (pY), 32
+C 0x5b06 POKE 0xD099 (pX), 2
+C 0x5b0e pDibujo = 0xE220
+C 0x5b14 alto = 16
+C 0x5b1a ancho = 28
+C 0x5b1d GOSUB pinta_pieza_lib   (a=2, hl=28, bc=564)
+C 0x5b20 color: el color con el que se pinta
+C 0x5b26 POKE 0xD1BC (color), 129
+C 0x5b27 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x5b2d POKE 0xD098 (pY), 56
+C 0x5b31 POKE 0xD099 (pX), 10
+C 0x5b39 pDibujo = 0xE3E2
+C 0x5b3f alto = 16
+C 0x5b45 ancho = 12
+C 0x5b48 GOSUB pinta_pieza_lib   (a=10, hl=12, bc=1014)
+C 0x5b4b color: el color con el que se pinta
+C 0x5b51 POKE 0xD1BC (color), 129
+C 0x5b52 filaMarca: la fila de la flecha del menu
+C 0x5b5a LOCATE columna 12, fila filaMarca
+C 0x5b5e PRINT "$"
+C 0x5b69 IF INKEY(1) <> 0 GOTO menu_joystick
+C 0x5b6c GOSUB borra_flecha
+C 0x5b72 N = 0
+C 0x5b75 GOSUB elige_teclas
+C 0x5b78 filaMarca: la fila de la flecha del menu
+C 0x5b7e POKE 0x90BE (filaMarca), 10
+C 0x5b85 IF INKEY(2) <> 0 GOTO menu_jugar
+C 0x5b88 los numeros de la palanca y el boton del mando 1
+C 0x5b8e POKE 0xAECF (teclaArriba), 77
+C 0x5b92 POKE 0xAED0 (teclaAbajo), 78
+C 0x5b96 POKE 0xAED1 (teclaIzquierda), 76
+C 0x5b9a POKE 0xAED2 (teclaDerecha), 79
+C 0x5b9e POKE 0xAED3 (teclaDisparo), 72
+C 0x5b9f GOSUB borra_flecha
+C 0x5ba5 N = 5
+C 0x5ba8 GOSUB elige_teclas
+C 0x5bab filaMarca: la fila de la flecha del menu
+C 0x5bb1 POKE 0x90BE (filaMarca), 12
+C 0x5bb2 faltaClave: todavia no se ha dado la clave
+C 0x5bb6 IF faltaClave <> 0 GOTO menu_clave
+C 0x5bbf IF INKEY(3) <> 0 GOTO menu_clave
+C 0x5bc2 GOTO partida_nueva
+C 0x5bc5 faltaClave: todavia no se ha dado la clave
+C 0x5bc9 IF faltaClave = 0 GOTO menu_otra
+C 0x5bd2 IF INKEY(4) <> 0 GOTO menu_otra
+C 0x5bd5 GOSUB pide_clave
+C 0x5bd8 GOTO menu_tecla
+C 0x5bdb filaMarca: la fila de la flecha del menu
+C 0x5be3 LOCATE columna 12, fila filaMarca
+C 0x5be7 PRINT " "
+C 0x5bec RETURN
+C 0x5bed color: el color con el que se pinta
+C 0x5bf3 POKE 0xD1BC (color), 161
+C 0x5bfa LOCATE columna 2, fila 18
+C 0x5bfe PRINT "INTRODUCE LA CLAVE "
+C 0x5c15 GOSUB v_input_numero
+C 0x5c18 tecleada = ?
+C 0x5c1b son iguales?
+C 0x5c1f clave: la clave buena: 65535
+C 0x5c25 IF clave <> tecleada GOTO clave_mala
+C 0x5c28 ya se puede jugar
+C 0x5c2a faltaClave = 0
+C 0x5c2d GOSUB borra_clave
+C 0x5c36 LOCATE columna 8, fila 20
+C 0x5c3a PRINT " ACCESO PERMITIDO "
+C 0x5c52 PAUSE 0
+C 0x5c5b LOCATE columna 10, fila 16
+C 0x5c5f PRINT "                           "
+C 0x5c7e GOTO borra_clave
+C 0x5c81 GOSUB borra_clave
+C 0x5c8a LOCATE columna 8, fila 20
+C 0x5c8e PRINT "ACCESO  DENEGADO"
+C 0x5ca4 PAUSE 0
+C 0x5ca7 GOTO borra_clave
+C 0x5cb0 LOCATE columna 2, fila 18
+C 0x5cb4 PRINT "                                     "
+C 0x5cdd RETURN
+C 0x5cde color: el color con el que se pinta
+C 0x5ce4 POKE 0xD1BC (color), 161
+C 0x5ce5 N: la variable N
+C 0x5ce8 N = N
+C 0x5cef finN = 8
+C 0x5cf5 M = 0
+C 0x5cfc finM = 7
+C 0x5cff N: la variable N
+C 0x5d0c M: la variable M
+C 0x5d12 pY = PEEK(N * 7 + 0x7BD0 + M)
+C 0x5d1a M: la variable M
+C 0x5d20 LOCATE columna 13 + M, fila 18
+C 0x5d24 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x5d27 PRINT CHR$(pY)
+C 0x5d28 IZQUIERDA tiene nueve letras: las dos ultimas van aparte
+C 0x5d32 IF N <> 2 GOTO elige_letra_1
+C 0x5d35 PRINT "DA"
+C 0x5d3b PRINT "  "
+C 0x5d41 M: la variable M
+C 0x5d45 M = M + 1
+C 0x5d48 finM: el de M
+C 0x5d4f IF M < finM GOTO elige_letra
+C 0x5d54 PAUSE 0
+C 0x5d57 teclaArriba: las teclas elegidas, por numero: arriba
+C 0x5d5a N: la variable N
+C 0x5d60 teclaPulsada: el numero de la ultima tecla
+C 0x5d64 POKE &teclaArriba + N, teclaPulsada
+C 0x5d68 pY = 0
+C 0x5d6e pDibujo = 0x70C7
+C 0x5d73 ritmo = 1
+C 0x5d76 GOSUB suena_a_ritmo
+C 0x5d79 N: la variable N
+C 0x5d7d N = N + 1
+C 0x5d80 finN: el de N
+C 0x5d87 IF N < finN GOTO elige_una_tecla
+C 0x5d90 LOCATE columna 13, fila 18
+C 0x5d94 PRINT "             "
+C 0x5da5 RETURN
+C 0x5da6 color: el color con el que se pinta
+C 0x5dac POKE 0xD1BC (color), 129
+C 0x5dad cerosDelante: 0, los numeros sin ceros delante; 1, con ellos
+C 0x5db3 POKE 0xD1B1 (cerosDelante), 0
+C 0x5db4 granadas: las que quedan
+C 0x5dbb IF granadas > 9 GOTO pinta_granadas_1
+C 0x5dc4 LOCATE columna 16, fila 19
+C 0x5dc8 PRINT "0"
+C 0x5dcd granadas: las que quedan
+C 0x5dd0 PRINT granadas
+C 0x5dd3 RETURN
+C 0x5dda LOCATE columna 16, fila 19
+C 0x5dde granadas: las que quedan
+C 0x5de1 PRINT granadas
+C 0x5de4 RETURN
+C 0x5de5 color: el color con el que se pinta
+C 0x5deb POKE 0xD1BC (color), 129
+C 0x5dec cerosDelante: 0, los numeros sin ceros delante; 1, con ellos
+C 0x5df2 POKE 0xD1B1 (cerosDelante), 0
+C 0x5df9 LOCATE columna 2, fila 19
+C 0x5dfd PRINT "00"
+C 0x5e03 vidas: las que quedan
+C 0x5e09 PRINT vidas - 1
+C 0x5e0c RETURN
+C 0x5e10 pMarcador = 0x7A0E
+C 0x5e19 LOCATE columna 0, fila 15
+C 0x5e1f pChoque = 0
+C 0x5e24 finD = 223
+C 0x5e27 pMarcador: por donde va el marcador
+C 0x5e31 N = PEEK(pMarcador + 224)
+C 0x5e34 color: el color con el que se pinta
+C 0x5e3b N: la variable N
+C 0x5e41 POKE 0xD1BC (color), PEEK(0xB09C + N)
+C 0x5e42 pMarcador: por donde va el marcador
+C 0x5e46 PRINT CHR$(PEEK(pMarcador))
+C 0x5e47 pMarcador: por donde va el marcador
+C 0x5e4e pMarcador = pMarcador + 1
+C 0x5e51 pChoque: la ficha de lo que ha tocado
+C 0x5e54 pChoque = pChoque + 1
+C 0x5e55 finD: hasta donde llega el FOR de D
+C 0x5e59 IF finD >= pChoque GOTO pinta_marcador_uno
+C 0x5e5c RETURN
+C 0x5e5d GOSUB borra_pantalla
+C 0x5e60 color: el color con el que se pinta
+C 0x5e66 POKE 0xD1BC (color), 65
+C 0x5e6d LOCATE columna 11, fila 10
+C 0x5e71 PRINT "GAME  OVER"
+C 0x5e81 PAUSE 0
+C 0x5e84 GOTO al_menu
+C 0x5e87 pantallaPenultima: la de hace dos
+C 0x5e8b pantalla: el numero de pantalla
+C 0x5e8f IF pantalla <> pantallaPenultima GOTO cambia_enemigos_limpia
+C 0x5e92 enemigos: cuatro fichas de doce bytes
+C 0x5e95 N = &enemigos
+C 0x5e98 enemigos: cuatro fichas de doce bytes
+C 0x5ea0 finN = &finEnemigos
+C 0x5ea3 escribe una palabra, no un byte: pisa tambien la X, que se vuelve a poner despues
+C 0x5ea9 pY = PEEK(N)
+C 0x5eac N: la variable N
+C 0x5eb0 N: la variable N
+C 0x5eba POKE N, PEEK(N - 50)
+C 0x5ebb N: la variable N
+C 0x5ec5 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x5ec8 POKE N - 50, pY
+C 0x5ec9 N: la variable N
+C 0x5ecd N = N + 1
+C 0x5ed0 finN: el de N
+C 0x5ed7 IF N < finN GOTO cambia_enemigos_uno
+C 0x5eda RETURN
+C 0x5edb enemigosDeAntes: los enemigos de la pantalla que se deja
+C 0x5edf enemigos: cuatro fichas de doce bytes
+C 0x5ee5 MUEVE 50 bytes de &enemigos a &enemigosDeAntes
+C 0x5ee7 enemigos: cuatro fichas de doce bytes
+C 0x5eed FILL desde &enemigos, 50 bytes
+C 0x5ef2 alEntrar = 1
+C 0x5ef5 GOSUB saca_enemigos
+C 0x5efa alEntrar = 0
+C 0x5efd RETURN
+C 0x5efe pBarra: por donde va la barra de energia
+C 0x5f05 pDibujo = DEEK(pBarra)
+C 0x5f0b pY = 0
+C 0x5f0e GOSUB vpoke   (a=PEEK(pBarra), hl=0)
+C 0x5f11 pBarra: por donde va la barra de energia
+C 0x5f18 pBarra = pBarra + 2
+C 0x5f1b golpes: los rombos de energia por quitar
+C 0x5f21 golpes = golpes - 1
+C 0x5f24 pBarra: por donde va la barra de energia
+C 0x5f32 IF pBarra <> 0xB15C GOTO baja_energia_1
+C 0x5f35 GOSUB muere
+C 0x5f38 RETURN
+C 0x5f3b muriendo = 1
+C 0x5f3e vidas: las que quedan
+C 0x5f44 vidas = vidas - 1
+C 0x5f4a pY = 1
+C 0x5f50 pDibujo = 0x718F
+C 0x5f55 ritmo = 6
+C 0x5f58 GOSUB suena_a_ritmo
+C 0x5f5b RETURN
+C 0x5f5c traje: lleva el que deja bajar al agua
+C 0x5f60 IF traje <> 0 GOTO cae_al_agua
+C 0x5f63 GOTO muere; sin el traje, muere
+C 0x5f66 Y: la Y del protagonista
+C 0x5f6c Y = Y + 2
+C 0x5f6f mientras se hunde, dos rombos por vuelta
+C 0x5f76 IF Y <= 110 GOTO golpe_doble
+C 0x5f79 y de la linea 110 para abajo, a la pantalla 21, arriba a la izquierda; se queda sin lo que lleva alrededor
+C 0x5f7b pantalla = 21
+C 0x5f80 Y = 8
+C 0x5f85 X = 10
+C 0x5f8a escudo = 0
+C 0x5f8d GOTO entra_en_pantalla
+C 0x5f90 golpes: los rombos de energia por quitar
+C 0x5f96 golpes = golpes + 1
+C 0x5f99 golpes: los rombos de energia por quitar
+C 0x5f9f golpes = golpes + 1
+C 0x5fa2 RETURN
+C 0x5fa5 claseExplosion = 3
+C 0x5fa8 muriendo: cuadros desde que ha muerto; 0, vivo
+C 0x5fae muriendo = muriendo + 1
+C 0x5fb1 muriendo: cuadros desde que ha muerto; 0, vivo
+C 0x5fb8 IF muriendo <> 30 GOTO muriendose_1
+C 0x5fbb GOTO nueva_vida
+C 0x5fc0 repartoY = 15
+C 0x5fc5 repartoX = 40
+C 0x5fc8 muriendo: cuadros desde que ha muerto; 0, vivo
+C 0x5fd0 cuantasExplosiones = muriendo / 3
+C 0x5fd3 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x5fd7 Y: la Y del protagonista
+C 0x5fda POKE 0xD098 (pY), Y
+C 0x5fdc X: la X del protagonista
+C 0x5fdf POKE 0xD099 (pX), X
+C 0x5fe0 GOSUB explosiones_repartidas
+C 0x5fe3 GOTO mira_salto
+C 0x5fe6 color: el color con el que se pinta
+C 0x5fec POKE 0xD1BC (color), 225
+C 0x5fed GOSUB v_cls   (a=225)
+C 0x5ff0 RETURN
+C 0x5ff1 color: el color con el que se pinta
+C 0x5ff7 POKE 0xD1BC (color), 7
+C 0x5ffa claseExplosion = 3
+C 0x5ffd jefeY: la Y del ultimo enemigo
+C 0x6003 jefeY = jefeY + 1
+C 0x6008 jefeTiembla: 1 o -1: sube y baja una linea
+C 0x600d jefeTiembla = 0 - jefeTiembla
+C 0x6010 jefeTiembla: 1 o -1: sube y baja una linea
+C 0x6017 IF jefeTiembla <> 1 GOTO jefe_pinta
+C 0x601a jefeY: la Y del ultimo enemigo
+C 0x6020 jefeY = jefeY - 2
+C 0x6023 alasJefe: el dibujo de lo que lleva a los lados; 0, ya no las tiene
+C 0x6027 IF alasJefe = 0 GOTO jefe_pinta_bajo
+C 0x602a GOSUB pinta_alas
+C 0x602d bajoJefe: el dibujo de la parte de abajo; 0, ya no la tiene
+C 0x6031 IF bajoJefe = 0 GOTO jefe_pinta_cuerpo
+C 0x6034 GOSUB pinta_cuerpo
+C 0x6037 GOSUB mueve_tiros; sus tiros
+C 0x603a abreBoca: cuadros que le quedan con la boca abierta
+C 0x603e IF abreBoca = 0 GOTO jefe_pinta_cabeza
+C 0x6041 con la boca abierta mientras dispara
+C 0x6043 cuerpoJefe = 67
+C 0x6046 abreBoca: cuadros que le quedan con la boca abierta
+C 0x604c abreBoca = abreBoca - 1
+C 0x604f cuerpoJefe: el dibujo del cuerpo
+C 0x6053 IF cuerpoJefe = 0 GOTO jefe_fases
+C 0x6056 GOSUB pinta_cabeza
+C 0x6059 bajoJefe: el dibujo de la parte de abajo; 0, ya no la tiene
+C 0x605d IF bajoJefe <> 0 GOTO jefe_fase_alas
+C 0x6060 GOSUB pinta_fuego
+C 0x6063 GOTO jefe_fase_18
+C 0x6066 alasJefe: el dibujo de lo que lleva a los lados; 0, ya no las tiene
+C 0x606a IF alasJefe <> 0 GOTO jefe_fase_0
+C 0x606d GOSUB jefe_baja
+C 0x6070 GOTO jefe_fase_5
+C 0x6073 faseJefe: que hace
+C 0x6077 IF faseJefe <> 0 GOTO jefe_fase_1
+C 0x607a jefeX: su X
+C 0x6080 jefeX = jefeX - 1
+C 0x6083 jefeX: su X
+C 0x608a IF jefeX <> 42 GOTO jefe_fase_1
+C 0x608f faseJefe = 1
+C 0x6092 faseJefe: que hace
+C 0x6099 IF faseJefe <> 1 GOTO jefe_fase_2
+C 0x609c esperaJefe: cuadros que lleva quieto
+C 0x60a2 esperaJefe = esperaJefe + 1
+C 0x60a5 esperaJefe: cuadros que lleva quieto
+C 0x60ac IF esperaJefe <> 30 GOTO jefe_fase_2
+C 0x60b1 faseJefe = 2
+C 0x60b4 faseJefe: que hace
+C 0x60bb IF faseJefe <> 2 GOTO jefe_fase_3
+C 0x60be GOSUB jefe_se_acerca
+C 0x60c1 faseJefe: que hace
+C 0x60c8 IF faseJefe <> 3 GOTO jefe_fase_4
+C 0x60cb jefeX: su X
+C 0x60d1 jefeX = jefeX + 2
+C 0x60d4 jefeX: su X
+C 0x60db IF jefeX <= 40 GOTO jefe_fase_4
+C 0x60e0 faseJefe = 4
+C 0x60e3 faseJefe: que hace
+C 0x60ea IF faseJefe <> 4 GOTO jefe_fase_5
+C 0x60ed jefeY: la Y del ultimo enemigo
+C 0x60f3 jefeY = jefeY - 2
+C 0x60f6 arriba del todo: otra vez
+C 0x60fd IF jefeY > 24 GOTO jefe_fase_5
+C 0x6102 faseJefe = 2
+C 0x6105 tras los treinta golpes, se le van las alas entre explosiones
+C 0x6109 IF sinAlas = 0 GOTO jefe_fase_5
+C 0x610e alasJefe = 0
+C 0x6113 faseJefe = 5
+C 0x6118 jefeRepartoY = 10
+C 0x611d jefeRepartoX = 20
+C 0x6122 jefeBaja = 240
+C 0x6127 revienta = 1
+C 0x612a faseJefe: que hace
+C 0x6131 IF faseJefe <> 5 GOTO jefe_fase_6
+C 0x6134 GOSUB jefe_se_acerca
+C 0x6137 faseJefe: que hace
+C 0x613e IF faseJefe <= 5 GOTO jefe_fase_18
+C 0x6141 GOSUB jefe_salta
+C 0x6144 faseJefe: que hace
+C 0x614b IF faseJefe <> 18 GOTO jefe_fase_19
+C 0x614e GOSUB jefe_a_tu_altura
+C 0x6151 GOSUB jefe_a_tu_lado
+C 0x6154 GOSUB jefe_cambia
+C 0x6157 faseJefe: que hace
+C 0x615e IF faseJefe <> 19 GOTO jefe_fase_20
+C 0x6161 GOSUB jefe_se_va
+C 0x6164 GOSUB jefe_cambia
+C 0x6167 faseJefe: que hace
+C 0x616e IF faseJefe <= 19 GOTO jefe_revienta
+C 0x6171 GOSUB jefe_da_un_salto
+C 0x6174 revienta: por donde van; 0, no hay
+C 0x6178 IF revienta = 0 GOTO jefe_dispara
+C 0x617b pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x617f jefeY: la Y del ultimo enemigo
+C 0x6182 jefeBaja: a que altura salen
+C 0x6187 POKE 0xD098 (pY), jefeY + jefeBaja
+C 0x6189 jefeX: su X
+C 0x618f POKE 0xD099 (pX), jefeX + 1
+C 0x6190 jefeRepartoY: el de sus explosiones
+C 0x6193 repartoY = jefeRepartoY
+C 0x6196 jefeRepartoX: el de sus explosiones
+C 0x6199 repartoX = jefeRepartoX
+C 0x619e cuantasExplosiones = 8
+C 0x61a3 claseExplosion = 3
+C 0x61a6 GOSUB explosiones_repartidas
+C 0x61a9 revienta: por donde van; 0, no hay
+C 0x61af revienta = revienta + 1
+C 0x61b2 revienta: por donde van; 0, no hay
+C 0x61b9 IF revienta <> 7 GOTO jefe_dispara
+C 0x61bc seis vueltas por tanda
+C 0x61be revienta = 0
+C 0x61c1 jefeMuerto: ha recibido cien golpes
+C 0x61c5 IF jefeMuerto = 0 GOTO jefe_dispara
+C 0x61c8 vecesRevienta: las tandas de explosiones del final
+C 0x61ce vecesRevienta = vecesRevienta + 1
+C 0x61d3 revienta = 1
+C 0x61d6 y siete tandas al morir
+C 0x61dd IF vecesRevienta <> 7 GOTO jefe_dispara
+C 0x61e3 pY = 2
+C 0x61e9 pDibujo = 0x7081
+C 0x61ee ritmo = 3
+C 0x61f1 GOSUB suena_a_ritmo
+C 0x61f4 GOTO game_over
+C 0x61f7 jefeMuerto: ha recibido cien golpes
+C 0x61fb IF jefeMuerto <> 0 GOTO jefe_fin
+C 0x61fe GOSUB un_byte_al_azar
+C 0x6201 azar: un byte al azar
+C 0x6208 IF azar > 40 GOTO jefe_fin
+C 0x620d cuerpoJefe = 67
+C 0x6212 abreBoca = 3
+C 0x6215 jefeY: la Y del ultimo enemigo
+C 0x621b tiroY = jefeY + 10
+C 0x621e jefeX: su X
+C 0x6221 tiroX = jefeX
+C 0x6224 GOSUB dispara_desde
+C 0x6227 RETURN
+C 0x6228 jefeX: su X
+C 0x622e jefeX = jefeX - 1
+C 0x6231 azar: un byte al azar
+C 0x6239 X: la X del protagonista
+C 0x6242 jefeX: su X
+C 0x6246 IF jefeX >= azar / 35 + X + 2 GOTO jefe_se_acerca_1
+C 0x6249 faseJefe: que hace
+C 0x624f faseJefe = faseJefe + 1
+C 0x6252 jefeY: la Y del ultimo enemigo
+C 0x6259 IF jefeY > 36 GOTO jefe_se_acerca_1_1
+C 0x625c jefeY: la Y del ultimo enemigo
+C 0x6262 jefeY = jefeY + 3
+C 0x6265 RETURN
+C 0x6266 jefeY: la Y del ultimo enemigo
+C 0x626d IF jefeY > 38 GOTO jefe_en_el_suelo
+C 0x6270 jefeY: la Y del ultimo enemigo
+C 0x6276 jefeY = jefeY + 2
+C 0x627b bajoJefe = 3
+C 0x627e RETURN
+C 0x627f faseJefe: que hace
+C 0x6286 IF faseJefe > 4 GOTO jefe_en_el_suelo_1
+C 0x628b faseJefe = 5
+C 0x628e RETURN
+C 0x628f la curva de 0x7C5A
+C 0x6292 faseJefe: que hace
+C 0x629e jefeY: la Y del ultimo enemigo
+C 0x62a6 jefeY = PEEK(0x7C5A + faseJefe - 6) + jefeY - 4
+C 0x62a9 jefeX: su X
+C 0x62af jefeX = jefeX + 3
+C 0x62b4 bajoJefe = 2
+C 0x62b7 faseJefe: que hace
+C 0x62bd faseJefe = faseJefe + 1
+C 0x62c0 faseJefe: que hace
+C 0x62c7 IF faseJefe <> 16 GOTO jefe_salta_1
+C 0x62cc jefeY = 40
+C 0x62d1 faseJefe = 5
+C 0x62d4 RETURN
+C 0x62d5 jefeY: la Y del ultimo enemigo
+C 0x62d9 Y: la Y del protagonista
+C 0x62dd IF Y < jefeY GOTO jefe_a_tu_altura_1
+C 0x62e0 jefeY: la Y del ultimo enemigo
+C 0x62e6 jefeY = jefeY + 3
+C 0x62e9 RETURN
+C 0x62ea Y: la Y del protagonista
+C 0x62f0 jefeY = Y + 2
+C 0x62f3 RETURN
+C 0x62f4 jefeX: su X
+C 0x62f8 X: la X del protagonista
+C 0x62ff IF X + 10 >= jefeX GOTO jefe_a_tu_lado_1
+C 0x6302 jefeX: su X
+C 0x6308 jefeX = jefeX - 2
+C 0x630b RETURN
+C 0x630c X: la X del protagonista
+C 0x6312 jefeX = X + 10
+C 0x6315 RETURN
+C 0x6316 jefeX: su X
+C 0x631d IF jefeX <= 50 GOTO jefe_se_va_1
+C 0x6320 RETURN
+C 0x6321 jefeX: su X
+C 0x6327 jefeX = jefeX + 2
+C 0x632a jefeY: la Y del ultimo enemigo
+C 0x6330 jefeY = jefeY - 2
+C 0x6333 RETURN
+C 0x6334 GOSUB un_byte_al_azar
+C 0x6337 azar: un byte al azar
+C 0x633e IF azar > 20 GOTO jefe_cambia_1
+C 0x6341 GOSUB un_byte_al_azar
+C 0x6344 azar: un byte al azar
+C 0x634f faseJefe = azar / 86 + 18
+C 0x6352 RETURN
+C 0x6356 faseJefe: que hace
+C 0x6362 jefeY: la Y del ultimo enemigo
+C 0x6367 jefeY = PEEK(0x7C5A + faseJefe - 20) + jefeY
+C 0x636a jefeX: su X
+C 0x6370 jefeX = jefeX + 1
+C 0x6373 faseJefe: que hace
+C 0x6379 faseJefe = faseJefe + 1
+C 0x637c faseJefe: que hace
+C 0x6383 IF faseJefe <> 31 GOTO jefe_da_un_salto_1
+C 0x6388 faseJefe = 18
+C 0x638b RETURN
+C 0x638c golpesJefe: los que lleva
+C 0x6392 golpesJefe = golpesJefe + 1
+C 0x6395 golpesJefe: los que lleva
+C 0x639c IF golpesJefe <> 30 GOTO jefe_tocado_60
+C 0x639f treinta: pierde las alas
+C 0x63a1 sinAlas = 1
+C 0x63a4 golpesJefe: los que lleva
+C 0x63ab IF golpesJefe <> 60 GOTO jefe_tocado_100
+C 0x63ae sesenta: pierde el cuerpo
+C 0x63b0 bajoJefe = 0
+C 0x63b5 faseJefe = 18
+C 0x63ba jefeRepartoY = 3
+C 0x63bf jefeRepartoX = 35
+C 0x63c4 jefeBaja = 8
+C 0x63c9 revienta = 1
+C 0x63cc golpesJefe: los que lleva
+C 0x63d3 IF golpesJefe <> 100 GOTO jefe_tocado_puntos
+C 0x63d6 cien: se acabo
+C 0x63d8 jefeMuerto = 1
+C 0x63dd jefeRepartoY = 20
+C 0x63e2 jefeRepartoX = 40
+C 0x63e7 jefeBaja = 0
+C 0x63ec revienta = 1
+C 0x63ef cien puntos por golpe, pero en una variable que no se escribe en ningun sitio: el marcador no los suma
+C 0x63f6 puntosPerdidos = puntosPerdidos + 100
+C 0x63f9 RETURN
+C 0x63fa pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x63fe jefeY: la Y del ultimo enemigo
+C 0x6404 POKE 0xD098 (pY), jefeY + 1
+C 0x6406 jefeX: su X
+C 0x6409 POKE 0xD099 (pX), jefeX
+C 0x640a 1, la boca cerrada (0xA17D); 67, abierta (0xA1BF)
+C 0x640d pJefe: los dibujos del ultimo enemigo; 0, no esta
+C 0x6416 pDibujo = cuerpoJefe + pJefe + 1159
+C 0x6419 GOSUB pinta
+C 0x641c bajoJefe: el dibujo de la parte de abajo; 0, ya no la tiene
+C 0x6420 IF bajoJefe <> 0 GOTO pinta_cabeza_1
+C 0x6423 y la caja con la que se choca
+C 0x6429 POKE 0xADAD (enemigos), 8
+C 0x642b jefeY: la Y del ultimo enemigo
+C 0x642e POKE 0xADAE, jefeY
+C 0x6430 jefeX: su X
+C 0x6433 POKE 0xADAF, jefeX
+C 0x6437 POKE 0xADB0, 16
+C 0x643b POKE 0xADB1, 5
+C 0x643e cuerpoJefe = 1
+C 0x6441 RETURN
+C 0x6442 color: el color con el que se pinta
+C 0x6448 POKE 0xD1BC (color), 6
+C 0x6449 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x644d jefeY: la Y del ultimo enemigo
+C 0x6453 POKE 0xD098 (pY), jefeY + 18
+C 0x6455 jefeX: su X
+C 0x645b POKE 0xD099 (pX), jefeX + 2
+C 0x645f pasoCola: el paso de lo que cuelga cuando no hay parte de abajo
+C 0x6466 pJefe: los dibujos del ultimo enemigo; 0, no esta
+C 0x646f pDibujo = 34 * pasoCola + pJefe + 1324
+C 0x6472 GOSUB pinta
+C 0x6475 pasoCola: el paso de lo que cuelga cuando no hay parte de abajo
+C 0x647b pasoCola = pasoCola + 1
+C 0x647e pasoCola: el paso de lo que cuelga cuando no hay parte de abajo
+C 0x6485 IF pasoCola <> 2 GOTO pinta_fuego_1
+C 0x648a pasoCola = 0
+C 0x648d RETURN
+C 0x648f alasJefe: el dibujo de lo que lleva a los lados; 0, ya no las tiene
+C 0x6493 IF alasJefe = 0 GOTO pinta_cuerpo_1
+C 0x6498 bajoJefe = 2
+C 0x649b pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x649f jefeY: la Y del ultimo enemigo
+C 0x64a5 POKE 0xD098 (pY), jefeY + 15
+C 0x64a7 jefeX: su X
+C 0x64aa POKE 0xD099 (pX), jefeX
+C 0x64ab tres dibujos de 386 bytes
+C 0x64b4 pJefe: los dibujos del ultimo enemigo; 0, no esta
+C 0x64bd pDibujo = bajoJefe * 386 + pJefe + 1006
+C 0x64c0 GOSUB pinta
+C 0x64c3 pasoBajo: su paso
+C 0x64c9 pasoBajo = pasoBajo + 1
+C 0x64cc pasoBajo: su paso
+C 0x64d3 IF pasoBajo <> 2 GOTO pinta_cuerpo_2
+C 0x64d8 pasoBajo = 0
+C 0x64db bajoJefe: el dibujo de la parte de abajo; 0, ya no la tiene
+C 0x64e1 bajoJefe = bajoJefe + 1
+C 0x64e4 bajoJefe: el dibujo de la parte de abajo; 0, ya no la tiene
+C 0x64eb IF bajoJefe <> 4 GOTO pinta_cuerpo_2
+C 0x64f0 bajoJefe = 1
+C 0x64f3 enemigos: cuatro fichas de doce bytes
+C 0x64f9 POKE 0xADAD (enemigos), 8
+C 0x64fb jefeY: la Y del ultimo enemigo
+C 0x64fe POKE 0xADAE, jefeY
+C 0x6500 jefeX: su X
+C 0x6503 POKE 0xADAF, jefeX
+C 0x6507 POKE 0xADB0, 63
+C 0x650b POKE 0xADB1, 8
+C 0x650c RETURN
+C 0x650d pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6511 jefeY: la Y del ultimo enemigo
+C 0x6517 POKE 0xD098 (pY), jefeY - 11
+C 0x6519 jefeX: su X
+C 0x651f POKE 0xD099 (pX), jefeX - 4
+C 0x6520 el ala de detras, 194 bytes
+C 0x6529 pJefe: los dibujos del ultimo enemigo; 0, no esta
+C 0x6534 pDibujo = alasJefe * 194 + pJefe - 194
+C 0x6537 GOSUB pinta
+C 0x653a pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x653e jefeY: la Y del ultimo enemigo
+C 0x6544 POKE 0xD098 (pY), jefeY - 13
+C 0x6546 jefeX: su X
+C 0x654c POKE 0xD099 (pX), jefeX + 4
+C 0x654d y la de delante: 450 en el primer dibujo
+C 0x6550 alasJefe: el dibujo de lo que lleva a los lados; 0, ya no las tiene
+C 0x6557 pJefe: los dibujos del ultimo enemigo; 0, no esta
+C 0x6562 pDibujo = 450 * alasJefe + pJefe - 62
+C 0x6565 GOSUB pinta
+C 0x6568 alasJefe: el dibujo de lo que lleva a los lados; 0, ya no las tiene
+C 0x656e alasJefe = alasJefe + 1
+C 0x6571 alasJefe: el dibujo de lo que lleva a los lados; 0, ya no las tiene
+C 0x6578 IF alasJefe <> 3 GOTO pinta_alas_1
+C 0x657d alasJefe = 1
+C 0x6580 RETURN
+C 0x658b POKE 0xB27A, 5
+C 0x658c choquesDecorado: cinco bytes por pieza del decorado: clase, Y, X, alto y ancho
+C 0x658f pDibujo = &choquesDecorado
+C 0x6592 GOSUB busca_choque
+C 0x6595 RETURN
+C 0x65a0 POKE 0xB27A, 5
+C 0x65a1 choquesProta: la ficha del protagonista
+C 0x65a4 pDibujo = &choquesProta
+C 0x65a7 GOSUB busca_choque
+C 0x65aa RETURN
+C 0x65ab enemigos: cuatro fichas de doce bytes
+C 0x65b5 POKE 0xADDD (finEnemigos), 255
+C 0x65c0 POKE 0xB27A, 12
+C 0x65c1 enemigos: cuatro fichas de doce bytes
+C 0x65c4 pDibujo = &enemigos
+C 0x65c7 GOSUB busca_choque
+C 0x65ca RETURN
+C 0x65cd claseExplosion = 6
+C 0x65d0 pChoque: la ficha de lo que ha tocado
+C 0x65dc IF PEEK(pChoque + 5) <> 2 GOTO explosiones_muerte_1
+C 0x65e1 claseExplosion = 0
+C 0x65e4 esDisparo: el golpe viene de un disparo
+C 0x65e8 IF esDisparo <> 0 GOTO explosiones_juntas
+C 0x65ed claseExplosion = 3
+C 0x65f2 repartoY = 10
+C 0x65f7 repartoX = 40
+C 0x65fa pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6601 baseY = pY - 4
+C 0x6604 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x660f baseX = pX - 2
+C 0x6614 pAtributosFondo = 1
+C 0x6617 cuantasExplosiones: las que se sueltan
+C 0x661a finH = cuantasExplosiones
+C 0x661d GOSUB un_byte_al_azar
+C 0x6620 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6624 azar: un byte al azar
+C 0x6627 repartoY: entre cuanto se divide el azar de la Y
+C 0x662e baseY: desde donde se reparten las explosiones
+C 0x6633 POKE 0xD098 (pY), azar / repartoY + baseY
+C 0x6634 GOSUB un_byte_al_azar
+C 0x6637 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x663f azar: un byte al azar
+C 0x6642 repartoX: el de la X
+C 0x6649 baseX: lo mismo, la X
+C 0x664e POKE 0xD099 (pX), azar / repartoX + baseX
+C 0x664f GOSUB nueva_explosion
+C 0x6652 azar: un byte al azar
+C 0x6659 IF azar > 50 GOTO explosiones_una_1
+C 0x665c L: la variable L
+C 0x6662 POKE L, 3
+C 0x6663 pAtributosFondo: los del fondo; tambien hace de contador de un FOR
+C 0x6666 pAtributosFondo = pAtributosFondo + 1
+C 0x6667 finH: el de H
+C 0x666b IF finH >= pAtributosFondo GOTO explosiones_una
+C 0x666e RETURN
+C 0x666f pAscensor: el ascensor de la pantalla
+C 0x6677 esperaAscensor = PEEK(pAscensor + 5)
+C 0x667a pAscensor: el ascensor de la pantalla
+C 0x6682 ascensorY = PEEK(pAscensor + 1)
+C 0x6685 su ficha de choque
+C 0x6689 pAscensor: el ascensor de la pantalla
+C 0x668f MUEVE 5 bytes de pAscensor a pChoques
+C 0x6691 la plataforma, 0x9C71
+C 0x6698 pDibujo = 0x9C71
+C 0x669b pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x669f pAscensor: el ascensor de la pantalla
+C 0x66aa DOKE &pY, DEEK(pAscensor + 1)
+C 0x66ad GOSUB pinta_con_su_color
+C 0x66b0 y su techo, 32 lineas mas arriba (0xC871)
+C 0x66b7 pDibujo = 0xC871
+C 0x66ba pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x66be ascensorY: su Y
+C 0x66c4 POKE 0xD098 (pY), ascensorY - 32
+C 0x66c6 pAscensor: el ascensor de la pantalla
+C 0x66d1 POKE 0xD099 (pX), PEEK(pAscensor + 2) + 1
+C 0x66d2 GOSUB pinta_con_su_color
+C 0x66d5 esperaAscensor: cuadros que lleva parado
+C 0x66d9 IF esperaAscensor = 0 GOTO ascensor_anda
+C 0x66dc esperaAscensor: cuadros que lleva parado
+C 0x66e2 esperaAscensor = esperaAscensor + 1
+C 0x66e5 esperaAscensor: cuadros que lleva parado
+C 0x66ec IF esperaAscensor > 40 GOTO ascensor_anda
+C 0x66ef GOTO ascensor_espera
+C 0x66f4 esperaAscensor = 0
+C 0x66f7 pAscensor: el ascensor de la pantalla
+C 0x66ff ascensorDY = PEEK(pAscensor + 6)
+C 0x6702 ascensorY: su Y
+C 0x6705 ascensorDY: hacia donde va
+C 0x670a ascensorY = ascensorY + ascensorDY
+C 0x670d pAscensor: el ascensor de la pantalla
+C 0x6715 ascensorTope = PEEK(pAscensor + 7)
+C 0x6718 pAscensor: el ascensor de la pantalla
+C 0x671b ascensorTope: cual es su proximo tope
+C 0x6721 topeY = PEEK(pAscensor + ascensorTope)
+C 0x6724 topeY: la Y de ese tope
+C 0x6728 ascensorY: su Y
+C 0x672c IF ascensorY <> topeY GOTO ascensor_guarda
+C 0x6731 esperaAscensor = 1
+C 0x6734 ascensorTope: cual es su proximo tope
+C 0x673a ascensorTope = ascensorTope + 1
+C 0x673d GOSUB ascensor_tope
+C 0x6740 pAscensor: el ascensor de la pantalla
+C 0x6748 ascensorTope: cual es su proximo tope
+C 0x674b POKE pAscensor + 7, ascensorTope
+C 0x674c pAscensor: el ascensor de la pantalla
+C 0x6754 ascensorDY: hacia donde va
+C 0x6757 POKE pAscensor + 6, ascensorDY
+C 0x6758 pAscensor: el ascensor de la pantalla
+C 0x6760 ascensorY: su Y
+C 0x6763 POKE pAscensor + 1, ascensorY
+C 0x6764 con la plataforma en la linea 8 pasa a la pantalla de arriba
+C 0x676b IF ascensorY <> 8 GOTO ascensor_abajo
+C 0x676e enAscensor: va subido en el ascensor
+C 0x6772 IF enAscensor = 0 GOTO ascensor_abajo
+C 0x6777 Y = 88
+C 0x677a pAscensor: el ascensor de la pantalla
+C 0x6782 pantalla = PEEK(pAscensor + 12)
+C 0x6785 GOTO entra_en_pantalla
+C 0x6788 y en la 124, a la de abajo
+C 0x678f IF ascensorY <> 124 GOTO ascensor_espera
+C 0x6792 enAscensor: va subido en el ascensor
+C 0x6796 IF enAscensor = 0 GOTO ascensor_espera
+C 0x679b Y = 244
+C 0x679e pAscensor: el ascensor de la pantalla
+C 0x67a6 pantalla = PEEK(pAscensor + 12)
+C 0x67a9 GOTO entra_en_pantalla
+C 0x67ac pAscensor: el ascensor de la pantalla
+C 0x67b4 esperaAscensor: cuadros que lleva parado
+C 0x67b7 POKE pAscensor + 5, esperaAscensor
+C 0x67b8 RETURN
+C 0x67b9 ascensorTope: cual es su proximo tope
+C 0x67c0 IF ascensorTope <> 11 GOTO ascensor_tope_1
+C 0x67c3 GOTO ascensor_media_vuelta
+C 0x67c6 ascensorTope: cual es su proximo tope
+C 0x67cd IF ascensorTope <> 9 GOTO ascensor_tope_2
+C 0x67d2 ascensorDY = 254
+C 0x67d5 ascensorTope: cual es su proximo tope
+C 0x67dc IF ascensorTope <> 12 GOTO ascensor_tope_2_1
+C 0x67e1 ascensorTope = 8
+C 0x67e4 RETURN
+C 0x67e7 ascensorDY: hacia donde va
+C 0x67ec ascensorDY = 0 - ascensorDY
+C 0x67ef RETURN
+C 0x67f0 mientras anda lo lleva en medio; parado es un suelo como otro cualquiera
+C 0x67f9 IF PEEK(pAscensor + 5) <> 0 GOTO no_monta
+C 0x67fc pChoques: donde sigue la tabla de choques
+C 0x6807 Y = PEEK(pChoques + 1) - 24
+C 0x680a pChoques: donde sigue la tabla de choques
+C 0x6815 X = PEEK(pChoques + 2) + 2
+C 0x681a salto = 0
+C 0x681f enAscensor = 1
+C 0x6822 RETURN
+C 0x6823 GOTO cae_sin_ascensor
+C 0x6826 color: el color con el que se pinta
+C 0x682c POKE 0xD1BC (color), 128
+C 0x682d GOSUB pinta
+C 0x6830 RETURN
+C 0x6831 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6835 pCanon: el canon de la pantalla; 0, no hay
+C 0x6840 DOKE &pY, DEEK(pCanon + 1)
+C 0x684a pDibujo = 0x9CC3
+C 0x684d color: el color con el que se pinta
+C 0x6853 POKE 0xD1BC (color), 128
+C 0x6854 GOSUB pinta
+C 0x6857 GOSUB mueve_tiros
+C 0x685a GOSUB un_byte_al_azar
+C 0x685d azar: un byte al azar
+C 0x6864 IF azar > 70 GOTO mueve_canon_1
+C 0x6867 GOSUB dispara_apuntando
+C 0x686a RETURN
+C 0x686b color: el color con el que se pinta
+C 0x6871 POKE 0xD1BC (color), 7
+C 0x6872 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6876 pPremio: el objeto de la pantalla; 0, no hay
+C 0x6881 DOKE &pY, DEEK(pPremio + 1)
+C 0x6884 98 bytes: el de granadas (0xA6EB) y el del traje (0xA74D)
+C 0x689a pDibujo = (PEEK(pPremio) - 6) * 98 + 0xA6EB
+C 0x689d GOSUB pinta
+C 0x68a0 RETURN
+C 0x68a1 pCanon: el canon de la pantalla; 0, no hay
+C 0x68ac tiroX = PEEK(pCanon + 2) + 2
+C 0x68af pCanon: el canon de la pantalla; 0, no hay
+C 0x68b7 tiroY = PEEK(pCanon + 1)
+C 0x68ba tiros: los que van apuntados: tres, de cinco bytes
+C 0x68bd ancho = &tiros
+C 0x68c0 tiros: los que van apuntados: tres, de cinco bytes
+C 0x68c8 finF = 0xADFC
+C 0x68cb ancho: lo ancho, en medios caracteres
+C 0x68d0 IF PEEK(ancho) = 0 GOTO dispara_apuntando_busca_1
+C 0x68d3 GOTO dispara_apuntando_busca_8
+C 0x68d6 X: la X del protagonista
+C 0x68dc blancoX = X + 3
+C 0x68df Y: la Y del protagonista
+C 0x68e5 blancoY = Y + 16
+C 0x68e8 Y: la Y del protagonista
+C 0x68ef IF Y <= 112 GOTO dispara_apuntando_busca_2
+C 0x68f4 blancoY = 0
+C 0x68f7 X: la X del protagonista
+C 0x68fe IF X <= 100 GOTO dispara_apuntando_busca_3
+C 0x6903 blancoX = 0
+C 0x6906 blancoX: a donde apunta
+C 0x6909 tiroX: su X
+C 0x690e distanciaX = blancoX - tiroX
+C 0x6911 blancoY: a donde apunta
+C 0x6914 tiroY: la Y del tiro
+C 0x6919 distanciaY = blancoY - tiroY
+C 0x691e signoX = 1
+C 0x6921 tiroX: su X
+C 0x6925 blancoX: a donde apunta
+C 0x6929 IF blancoX >= tiroX GOTO dispara_apuntando_busca_4
+C 0x692c tiroX: su X
+C 0x692f blancoX: a donde apunta
+C 0x6934 distanciaX = tiroX - blancoX
+C 0x6939 signoX = 254
+C 0x693e signoY = 1
+C 0x6941 tiroY: la Y del tiro
+C 0x6945 blancoY: a donde apunta
+C 0x6949 IF blancoY >= tiroY GOTO dispara_apuntando_busca_5
+C 0x694c tiroY: la Y del tiro
+C 0x694f blancoY: a donde apunta
+C 0x6954 distanciaY = tiroY - blancoY
+C 0x6959 signoY = 254
+C 0x695c GOSUB un_byte_al_azar
+C 0x695f distanciaY: hasta el blanco
+C 0x6962 distanciaX: hasta el blanco
+C 0x6969 tiroDY = distanciaY / distanciaX
+C 0x696e tiroDX = 1
+C 0x6971 tiroDY: lo que avanza por cuadro
+C 0x6978 IF tiroDY > 3 GOTO dispara_apuntando_busca_6
+C 0x697b tiroDY: lo que avanza por cuadro
+C 0x6983 tiroDY = tiroDY * 2
+C 0x6988 tiroDX = 2
+C 0x698b tiroDY: lo que avanza por cuadro
+C 0x6992 IF tiroDY <= 5 GOTO dispara_apuntando_busca_7
+C 0x6997 tiroDY = 5
+C 0x699c tiroDX = 1
+C 0x699f pJefe: los dibujos del ultimo enemigo; 0, no esta
+C 0x69a4 IF pJefe <> 0 GOTO dispara_apuntando_busca_7
+C 0x69a7 azar: un byte al azar
+C 0x69af tiroDX = azar / 128
+C 0x69b2 azar: un byte al azar
+C 0x69ba tiroDY: lo que avanza por cuadro
+C 0x69bf tiroDY = azar / 100 + tiroDY
+C 0x69c2 ancho: lo ancho, en medios caracteres
+C 0x69c6 dibujoTiro: el del tiro apuntado, y a la vez que esta en marcha
+C 0x69c9 POKE ancho, dibujoTiro
+C 0x69cb tiroY: la Y del tiro
+C 0x69ce POKE ancho + 1, tiroY
+C 0x69d0 tiroX: su X
+C 0x69d3 POKE ancho + 2, tiroX
+C 0x69d5 tiroDY: lo que avanza por cuadro
+C 0x69d8 signoY: hacia arriba o hacia abajo
+C 0x69df POKE ancho + 3, tiroDY * signoY
+C 0x69e1 tiroDX: lo que avanza por cuadro
+C 0x69e4 signoX: hacia que lado
+C 0x69eb POKE ancho + 4, tiroDX * signoX
+C 0x69ec GOSUB suena_tiro
+C 0x69ef RETURN
+C 0x69f0 ancho: lo ancho, en medios caracteres
+C 0x69f7 ancho = ancho + 4
+C 0x69fa ancho: lo ancho, en medios caracteres
+C 0x69fe ancho = ancho + 1
+C 0x6a01 finF: el de F
+C 0x6a08 IF ancho < finF GOTO dispara_apuntando_busca
+C 0x6a0b RETURN
+C 0x6a0c pJefe: los dibujos del ultimo enemigo; 0, no esta
+C 0x6a10 IF pJefe = 0 GOTO suena_tiro_canon
+C 0x6a16 pY = 1
+C 0x6a1c pDibujo = 0x715D
+C 0x6a21 ritmo = 0
+C 0x6a24 GOSUB suena_a_ritmo
+C 0x6a27 RETURN
+C 0x6a2b pY = 2
+C 0x6a31 pDibujo = 0x7171
+C 0x6a36 ritmo = 0
+C 0x6a39 GOSUB suena_a_ritmo
+C 0x6a3c RETURN
+C 0x6a3d tiros: los que van apuntados: tres, de cinco bytes
+C 0x6a40 N = &tiros
+C 0x6a43 tiros: los que van apuntados: tres, de cinco bytes
+C 0x6a4b finN = 0xADFC
+C 0x6a4e N: la variable N
+C 0x6a52 dibujoDelTiro = PEEK(N)
+C 0x6a55 dibujoDelTiro: el que se pinta
+C 0x6a59 IF dibujoDelTiro <> 0 GOTO mueve_un_tiro_1
+C 0x6a5c GOTO mueve_un_tiro_4
+C 0x6a5f N: la variable N
+C 0x6a67 tiroY = PEEK(N + 1)
+C 0x6a6a N: la variable N
+C 0x6a72 tiroX = PEEK(N + 2)
+C 0x6a75 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6a79 tiroY: la Y del tiro
+C 0x6a7c POKE 0xD098 (pY), tiroY
+C 0x6a7e tiroX: su X
+C 0x6a81 POKE 0xD099 (pX), tiroX
+C 0x6a85 dibujoDelTiro: el que se pinta
+C 0x6a8e pDibujo = 0xB5A1 + dibujoDelTiro + 1595
+C 0x6a91 color: el color con el que se pinta
+C 0x6a97 POKE 0xD1BC (color), 5
+C 0x6a98 GOSUB pinta
+C 0x6a9b color: el color con el que se pinta
+C 0x6aa1 POKE 0xD1BC (color), 7
+C 0x6aa2 GOSUB bala_te_da
+C 0x6aa5 N: la variable N
+C 0x6aad tiroY: la Y del tiro
+C 0x6ab2 tiroY = PEEK(N + 3) + tiroY
+C 0x6ab5 N: la variable N
+C 0x6abd tiroX: su X
+C 0x6ac2 tiroX = PEEK(N + 4) + tiroX
+C 0x6ac5 tiroX: su X
+C 0x6acc IF tiroX <= 60 GOTO mueve_un_tiro_2
+C 0x6acf N: la variable N
+C 0x6ad5 POKE N, 0
+C 0x6ad6 tiroY: la Y del tiro
+C 0x6add IF tiroY <= 112 GOTO mueve_un_tiro_3
+C 0x6ae0 N: la variable N
+C 0x6ae6 POKE N, 0
+C 0x6ae7 N: la variable N
+C 0x6aef tiroY: la Y del tiro
+C 0x6af2 POKE N + 1, tiroY
+C 0x6af4 tiroX: su X
+C 0x6af7 POKE N + 2, tiroX
+C 0x6af8 N: la variable N
+C 0x6aff N = N + 4
+C 0x6b02 N: la variable N
+C 0x6b06 N = N + 1
+C 0x6b09 finN: el de N
+C 0x6b10 IF N < finN GOTO mueve_un_tiro
+C 0x6b13 RETURN
+C 0x6b16 nada = 0
+C 0x6b19 pantalla: el numero de pantalla
+C 0x6b21 pantallaPor3 = pantalla * 3
+C 0x6b27 pantallaPor3: tres bytes por pantalla
+C 0x6b34 pPieza = DEEK(0x7C08 + pantallaPor3) + 0x71C6
+C 0x6b37 pPieza: la pieza que se pone
+C 0x6b3a pPiezas = pPieza
+C 0x6b40 pantallaPor3: tres bytes por pantalla
+C 0x6b4a largoPiezas = PEEK(0x7C08 + pantallaPor3 + 2)
+C 0x6b4d choquesDecorado: cinco bytes por pieza del decorado: clase, Y, X, alto y ancho
+C 0x6b50 pChoques = &choquesDecorado
+C 0x6b53 pantalla: el numero de pantalla
+C 0x6b5b pantallaPor2 = pantalla * 2
+C 0x6b61 pantallaPor2: dos bytes por pantalla
+C 0x6b6e pColores = DEEK(0xA8A2 + pantallaPor2) + 0xA8D4
+C 0x6b71 bufer: los puntos de la ventana, 30 bytes por linea
+C 0x6b77 FILL desde &bufer, 3360 bytes
+C 0x6b7a conQueLlena: el byte con el que llena la rutina de llenar
+C 0x6b80 POKE 0xD53D (conQueLlena), 7
+C 0x6b81 atributos: los atributos de la ventana, 32 por fila
+C 0x6b87 FILL desde &atributos, 448 bytes
+C 0x6b8a conQueLlena: el byte con el que llena la rutina de llenar
+C 0x6b90 POKE 0xD53D (conQueLlena), 0
+C 0x6b93 largoPieza = 4
+C 0x6b96 pPieza: la pieza que se pone
+C 0x6b9e clasePieza = PEEK(pPieza + 3)
+C 0x6ba1 pPieza: la pieza que se pone
+C 0x6ba9 cualPieza = PEEK(pPieza + 2)
+C 0x6bac pPieza: la pieza que se pone
+C 0x6bb0 pPiezas: la primera de la pantalla
+C 0x6bb3 largoPiezas: los bytes que ocupan
+C 0x6bbb IF pPiezas + largoPiezas <> pPieza GOTO monta_pieza_pinta
+C 0x6bbe las columnas de los lados del marco, en magenta
+C 0x6bc1 N = &atributos
+C 0x6bc4 atributos: los atributos de la ventana, 32 por fila
+C 0x6bcc finN = 0xF380
+C 0x6bcf N: la variable N
+C 0x6bd5 POKE N, 13
+C 0x6bd6 N: la variable N
+C 0x6be0 POKE N + 31, 13
+C 0x6be1 N: la variable N
+C 0x6be8 N = N + 31
+C 0x6beb N: la variable N
+C 0x6bef N = N + 1
+C 0x6bf2 finN: el de N
+C 0x6bf9 IF N < finN GOTO monta_lados
+C 0x6bfc copia los puntos y los atributos al fondo
+C 0x6c00 bufer: los puntos de la ventana, 30 bytes por linea
+C 0x6c06 MUEVE 3808 bytes de &bufer a &fondo
+C 0x6c08 conQueLlena: el byte con el que llena la rutina de llenar
+C 0x6c0e POKE 0xD53D (conQueLlena), 129
+C 0x6c0f atributos: los atributos de la ventana, 32 por fila
+C 0x6c15 FILL desde &atributos, 448 bytes
+C 0x6c18 conQueLlena: el byte con el que llena la rutina de llenar
+C 0x6c1e POKE 0xD53D (conQueLlena), 0
+C 0x6c1f y una pared de 8 lineas en la 104, por fuera del borde izquierdo
+C 0x6c25 POKE pChoques, 1
+C 0x6c29 POKE pChoques + 1, 104
+C 0x6c2d POKE pChoques + 2, 248
+C 0x6c31 POKE pChoques + 3, 8
+C 0x6c35 POKE pChoques + 4, 8
+C 0x6c36 pChoques: donde sigue la tabla de choques
+C 0x6c3d pChoques = pChoques + 5
+C 0x6c40 pChoques: donde sigue la tabla de choques
+C 0x6c46 POKE pChoques, 255
+C 0x6c47 RETURN
+C 0x6c48 cualPieza: dos veces el numero del dibujo
+C 0x6c4b cualPiezaByte = cualPieza
+C 0x6c4e pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6c52 pPieza: la pieza que se pone
+C 0x6c59 DOKE &pY, DEEK(pPieza)
+C 0x6c5c cualPieza: dos veces el numero del dibujo
+C 0x6c6b pDibujoPieza = DEEK(cualPieza + 0x7F9C) + 0xBDBD
+C 0x6c6e a la tabla de choques: clase, Y, X, alto y ancho
+C 0x6c72 clasePieza: su clase, o como se repite
+C 0x6c75 POKE pChoques, clasePieza
+C 0x6c76 pChoques: donde sigue la tabla de choques
+C 0x6c7e pPieza: la pieza que se pone
+C 0x6c85 DOKE pChoques + 1, DEEK(pPieza)
+C 0x6c88 pChoques: donde sigue la tabla de choques
+C 0x6c90 pDibujoPieza: su dibujo
+C 0x6c97 DOKE pChoques + 3, DEEK(pDibujoPieza)
+C 0x6c9a pChoques: donde sigue la tabla de choques
+C 0x6ca1 pChoques = pChoques + 5
+C 0x6ca4 clasePieza: su clase, o como se repite
+C 0x6cab IF clasePieza <> 9 GOTO monta_pieza_color
+C 0x6cae la mina: una caja mas pequena que su dibujo
+C 0x6cb8 pPieza: la pieza que se pone
+C 0x6cbf POKE pChoques - 4, PEEK(pPieza) + 3
+C 0x6cc1 pPieza: la pieza que se pone
+C 0x6ccc POKE pChoques - 4 + 1, PEEK(pPieza + 1) + 1
+C 0x6cd0 POKE pChoques - 4 + 2, 5
+C 0x6cd4 POKE pChoques - 4 + 3, 2
+C 0x6cd5 pColores: los colores de las piezas
+C 0x6cd9 azar = PEEK(pColores)
+C 0x6cdc color: el color con el que se pinta
+C 0x6ce0 azar: un byte al azar
+C 0x6ce3 POKE 0xD1BC (color), azar
+C 0x6ce4 pDibujoPieza: su dibujo
+C 0x6ce7 pDibujo = pDibujoPieza
+C 0x6cea GOSUB pinta
+C 0x6ced pColores: los colores de las piezas
+C 0x6cf4 pColores = pColores + 1
+C 0x6cf7 azar: un byte al azar
+C 0x6cfe IF azar <= 120 GOTO monta_pieza_repite
+C 0x6d01 GOSUB tabla_de_color; un color de mas de 120 es el numero de una tabla: un atributo por caracter
+C 0x6d04 GOSUB colorea_pieza
+C 0x6d07 clasePieza: su clase, o como se repite
+C 0x6d11 IF clasePieza <= 251 GOTO monta_pieza_sigue
+C 0x6d14 pPieza: la pieza que se pone
+C 0x6d1c veces = PEEK(pPieza + 4)
+C 0x6d21 largoPieza = 6
+C 0x6d24 pChoques: donde sigue la tabla de choques
+C 0x6d2e pPieza: la pieza que se pone
+C 0x6d36 POKE pChoques - 5, PEEK(pPieza + 5)
+C 0x6d37 GOSUB repite_pieza
+C 0x6d3a pPieza: la pieza que se pone
+C 0x6d3d largoPieza: los bytes de esta pieza
+C 0x6d4d IF PEEK(pPieza + largoPieza - 1) <> 0 GOTO monta_pieza_sigue_1
+C 0x6d50 pChoques: donde sigue la tabla de choques
+C 0x6d59 pChoques = pChoques - 5
+C 0x6d5c pPieza: la pieza que se pone
+C 0x6d5f largoPieza: los bytes de esta pieza
+C 0x6d64 pPieza = pPieza + largoPieza
+C 0x6d67 GOTO monta_pieza
+C 0x6d6a azar: un byte al azar
+C 0x6d7e pColorPieza = PEEK(azar - 128 + 0xA893) + 0x7F04
+C 0x6d81 RETURN
+C 0x6d82 pDibujo: el puntero: dibujo, tabla de choques o sonido
+C 0x6d85 guardaPuntero = pDibujo
+C 0x6d88 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6d8b guardaSitio = pY
+C 0x6d8e pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6d92 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6d9b POKE 0xD098 (pY), pY / 8
+C 0x6d9c pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6da4 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6db4 POKE 0xD099 (pX), pX / 2 + 1
+C 0x6db5 pColorPieza: su tabla de colores
+C 0x6db8 pDibujo = pColorPieza
+C 0x6dbb GOSUB colorea
+C 0x6dbe guardaSitio: mientras se pintan los colores
+C 0x6dc1 pY = guardaSitio
+C 0x6dc4 guardaPuntero: mientras se pintan los colores
+C 0x6dc7 pDibujo = guardaPuntero
+C 0x6dca RETURN
+C 0x6dce L = 1
+C 0x6dd1 veces: cuantas veces se repite
+C 0x6ddb finL = veces - 1 + 1
+C 0x6dde pDibujoPieza: su dibujo
+C 0x6de6 piezaAncho = PEEK(pDibujoPieza + 1)
+C 0x6de9 pDibujoPieza: su dibujo
+C 0x6ded piezaAlto = PEEK(pDibujoPieza)
+C 0x6df0 piezaAncho: su ancho
+C 0x6df3 piezaAlto: su alto
+C 0x6dfe piezaBytes = piezaAncho * piezaAlto + 2
+C 0x6e01 clasePieza: su clase, o como se repite
+C 0x6e08 IF clasePieza <> 252 GOTO repite_una_1
+C 0x6e0b pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6e13 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6e1b piezaAncho: su ancho
+C 0x6e20 POKE 0xD099 (pX), pX + piezaAncho
+C 0x6e21 pChoques: donde sigue la tabla de choques
+C 0x6e2b veces: cuantas veces se repite
+C 0x6e2e piezaAncho: su ancho
+C 0x6e35 POKE pChoques - 1, veces * piezaAncho
+C 0x6e36 clasePieza: su clase, o como se repite
+C 0x6e3d IF clasePieza <> 253 GOTO repite_una_2
+C 0x6e40 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6e48 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6e50 piezaAncho: su ancho
+C 0x6e55 POKE 0xD099 (pX), pX + piezaAncho
+C 0x6e56 pDibujoPieza: su dibujo
+C 0x6e59 piezaBytes: lo que ocupa su dibujo
+C 0x6e5e pDibujoPieza = pDibujoPieza + piezaBytes
+C 0x6e61 pChoques: donde sigue la tabla de choques
+C 0x6e6b veces: cuantas veces se repite
+C 0x6e6e piezaAncho: su ancho
+C 0x6e75 POKE pChoques - 1, veces * piezaAncho
+C 0x6e76 clasePieza: su clase, o como se repite
+C 0x6e7d IF clasePieza <> 254 GOTO repite_una_3
+C 0x6e80 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6e84 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6e88 piezaAlto: su alto
+C 0x6e8d POKE 0xD098 (pY), pY + piezaAlto
+C 0x6e8e pChoques: donde sigue la tabla de choques
+C 0x6e98 veces: cuantas veces se repite
+C 0x6e9b piezaAlto: su alto
+C 0x6ea2 POKE pChoques - 2, veces * piezaAlto
+C 0x6ea3 clasePieza: su clase, o como se repite
+C 0x6eaa IF clasePieza <> 255 GOTO repite_una_4
+C 0x6ead pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6eb1 pY: la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+C 0x6eb5 piezaAlto: su alto
+C 0x6eba POKE 0xD098 (pY), pY + piezaAlto
+C 0x6ebb pDibujoPieza: su dibujo
+C 0x6ebe piezaBytes: lo que ocupa su dibujo
+C 0x6ec3 pDibujoPieza = pDibujoPieza + piezaBytes
+C 0x6ec6 pDibujoPieza: su dibujo
+C 0x6ec9 pDibujo = pDibujoPieza
+C 0x6ecc GOSUB pinta
+C 0x6ecf azar: un byte al azar
+C 0x6ed6 IF azar <= 120 GOTO repite_una_5
+C 0x6ed9 GOSUB colorea_pieza
+C 0x6edc L: la variable L
+C 0x6ee0 L = L + 1
+C 0x6ee3 finL: el de L
+C 0x6eea IF L < finL GOTO repite_una
+C 0x6eed RETURN
+C 0x6f65 ninguna voz en marcha
+C 0x6f6e los tonos abiertos y los ruidos cerrados
+C 0x6f73 la interrupcion llamara a 0x6FD9
+C 0x6f77 a rutinaSonido: lo que llama la interrupcion
+C 0x6f7a registro 7, el mezclador
+C 0x6f7c tonos abiertos y ruidos cerrados
+C 0x6f81 el registro 6, lo grave del ruido
+C 0x6f83 al maximo
+C 0x6f8a pondria en la interrupcion el ret de 0xD4AC; aqui no llega nadie
+C 0x6f8f la Y, o el valor
+C 0x6f94 es la 1
+C 0x6f96 es la 0
+C 0x6f98 la tercera voz
+C 0x6f9e la primera
+C 0x6fa4 la segunda
+C 0x6fa8 que no se corte?
+C 0x6fb1 y se vuelve sin tocar nada
+C 0x6fb2 el puntero
+C 0x6fb6 en marcha
+C 0x6fba sin espera
+C 0x6fbe por donde va
+C 0x6fc1 a por donde va el efecto
+C 0x6fc6 GICINI
+C 0x6fcb no llega nadie
+C 0x6fd0 por donde va el efecto
+C 0x6fd3 por donde va el efecto
+C 0x6fdd tres voces
+C 0x6fe0 en marcha?
+C 0x6fe4 nada: la voz siguiente
+C 0x6fe6 cuadros que faltan
+C 0x6fec la espera
+C 0x6fef todavia no le toca
+C 0x6ff1 el ritmo
+C 0x6ff4 a la espera
+C 0x6ff7 por donde va
+C 0x6ffa por donde va el efecto
+C 0x6ffd el primer byte del paso
+C 0x6ffe fin del efecto?
+C 0x7000 no
+C 0x7002 a en marcha
+C 0x7009 cierra su ruido en el mezclador
+C 0x7015 y volumen 0
+C 0x701d bit 2: con ruido?
+C 0x701f no
+C 0x7021 si: lo abre
+C 0x7026 lo cierra
+C 0x702f al registro 7
+C 0x7033 el byte bajo del periodo
+C 0x7035 a por donde va el efecto
+C 0x7038 a por donde va el efecto
+C 0x703b el registro de esa voz
+C 0x703f lo grave, los ocho bits bajos
+C 0x7043 los dos bits altos
+C 0x7048 y los dos altos, en el registro siguiente
+C 0x704e el volumen
+C 0x7052 el volumen, en los cuatro bits de arriba
+C 0x7057 la voz siguiente
+C 0x705d las tres voces
+C 0x7060 el registro del volumen de esa voz
+C 0x7064 WRTPSG
+D 0x50f5 0x50f7 textoCeroPuntos El cero de detras de los puntos: no lo lleva la variable
+D 0x5325 0x5328 salto_5325 Un GOTO detras de un RETURN: el objeto que no era de ninguna clase volvia a leerse. No se llega nunca
+D 0x5a0f 0x5a19 texto_5a0f El texto, hasta el 0: "1 TECLADO"
+D 0x5a26 0x5a31 texto_5a26 El texto, hasta el 0: "2 JOYSTICK"
+D 0x5a3e 0x5a46 texto_5a3e El texto, hasta el 0: "3 JUGAR"
+D 0x5a5a 0x5a6c texto_5a5a El texto, hasta el 0: "4 CLAVE DE ACCESO"
+D 0x5a80 0x5a9c texto_5a80 El texto, hasta el 0: "COPYRIGHT DINAMIC SOFT 1988"
+D 0x5b61 0x5b63 texto_5b61 El texto, hasta el 0: "$"
+D 0x5bea 0x5bec texto_5bea El texto, hasta el 0: 1 espacios
+D 0x5c01 0x5c15 texto_5c01 El texto, hasta el 0: "INTRODUCE LA CLAVE "
+D 0x5c3d 0x5c50 texto_5c3d El texto, hasta el 0: " ACCESO PERMITIDO "
+D 0x5c62 0x5c7e texto_5c62 El texto, hasta el 0: 27 espacios
+D 0x5c91 0x5ca2 texto_5c91 El texto, hasta el 0: "ACCESO  DENEGADO"
+D 0x5cb7 0x5cdd texto_5cb7 El texto, hasta el 0: 37 espacios
+D 0x5d38 0x5d3b texto_5d38 El texto, hasta el 0: "DA"
+D 0x5d3e 0x5d41 texto_5d3e El texto, hasta el 0: 2 espacios
+D 0x5d97 0x5da5 texto_5d97 El texto, hasta el 0: 13 espacios
+D 0x5dcb 0x5dcd texto_5dcb El texto, hasta el 0: "0"
+D 0x5e00 0x5e03 texto_5e00 El texto, hasta el 0: "00"
+D 0x5e74 0x5e7f texto_5e74 El texto, hasta el 0: "GAME  OVER"
+D 0x648e 0x648f ret_648e Un ret de mas que deja el compilador
+D 0x6eee 0x6f5c resto_6eee El final de otra version del programa (el jp 0xD178 de volver al BASIC) y un trozo de dibujo
+D 0x6f60 0x6f63 sonidoVars Con un 1, el efecto que suena no se corta; cuadros por paso; y la copia del registro 7
+D 0x6f60 0x6f63 sonidoVars Con un 1, el efecto que suena no se corta; cuadros por paso; y la copia del registro 7
+D 0x7069 0x7081 voces Las tres voces, de ocho bytes: en marcha, espera, por donde va, mascaras del ruido, registro del periodo y del volumen
+D 0x7081 0x70b3 efectoCoger Efecto: coger el traje, la estatua de la pantalla 12 y el final
+D 0x70b3 0x70c7 efectoPasos Efecto: los pasos del zancudo
+D 0x70c7 0x70f9 efectoGranada Efecto: lanzar una granada y elegir tecla
+D 0x70f9 0x7117 efectoSinUso Un efecto que esta igual en las dos partes; ninguna de las dos pide su direccion
+D 0x7117 0x7135 efectoMina Efecto: la mina
+D 0x7135 0x715d efectoDisparo Efecto: el disparo
+D 0x715d 0x7171 efectoTiroJefe Efecto: dispara el ultimo enemigo
+D 0x7171 0x718f efectoTiro Efecto: dispara un enemigo, y coger energia
+D 0x718f 0x71c6 efectoExplosion Efecto: un enemigo que muere, una bala que da y morir
+D 0x71c6 0x7a08 piezasPantallas Las piezas de las veintitres pantallas, seguidas. Cuatro bytes (Y, X, dos veces el numero del dibujo, clase) o seis si se repite
+D 0x7a08 0x7a0e relleno_7a08 Relleno
+D 0x7a0e 0x7aee marcador El marcador: siete filas de 32 caracteres. Lo que no son letras son trozos del dibujo
+D 0x7aee 0x7bd0 marcadorColores El atributo de cada uno
+D 0x7bd0 0x7c08 nombresTeclas Los nombres de las ocho teclas, de siete letras: SUBIR, BAJAR, IZQUIER(DA), DERECHA, DISPARO, GRANADA, PARAR y ABORTAR
+D 0x7c08 0x7c4e dondePiezasPantalla Por pantalla: donde empiezan sus piezas, desde 0x71C6, y cuantos bytes ocupan
+D 0x7c4e 0x7c5a curvaSalto Lo que sube el salto en cada vuelta: 1, 7, 13, 18, 20, 20, 18, 13, 7 y 0
+D 0x7c5a 0x7c68 curvaJefe Lo que sube o baja en cada vuelta el salto del ultimo enemigo
+D 0x7c68 0x7c70 dondeDibujosEnemigo Donde empiezan los dibujos de las clases 1 y 2, por lado, desde 0x90BF
+D 0x7c70 0x7c7a medidasEnemigo Alto y ancho de la caja de cada clase; el segundo byte tambien dice por donde sale su bala
+D 0x7c7a 0x7c8e pasosExplosion Que dibujo toca en cada paso de una explosion, por color
+D 0x7c8e 0x7cac dondeObjetos Donde empieza el objeto de cada pantalla, desde 0x7D4D, y relleno
+D 0x7cac 0x7d4d objetosOriginales Los objetos de las pantallas: 2, ascensor, dieciseis bytes; 5, canon; 6, granadas; 7, traje; 0xFF, nada
+D 0x7d4d 0x7dfb objetos Los que se gastan en la partida. Al empezar se les copia encima 0x7CAC
+D 0x7dfb 0x7e14 dondeEnemigos Donde empiezan los enemigos de cada pantalla, desde 0x7E14, y relleno
+D 0x7e14 0x7ecb enemigosPantallas Los enemigos de cada pantalla: lo facil que es que salgan (de 256, sin contar 26 que se le suman), su clase, Y y X
+D 0x7ecb 0x7f04 resto_7ecb Relleno y restos
+D 0x7f04 0x7f9c tablasColor Las tablas de color: alto, ancho y un atributo por caracter
+D 0x7f9c 0x7fea dondePiezas Donde esta el dibujo de cada una de las 39 piezas, desde 0xBDBD
+D 0x7fea 0x8000 resto_7fea Un trozo de letra
+F 0x7069 8
+F 0x7a0e 32
+F 0x7aee 32
+F 0x7bd0 7
+F 0x7c08 3
+F 0x7c68 w2
+F 0x7c70 2
+F 0x7c7a w2
+F 0x7f9c w8
+B 0x41a0 ===== EL PROGRAMA DE LA SEGUNDA PARTE =====
+B 0x41a0 Escrito en BASIC y pasado por un compilador, como el de la primera, del que sale: muchas rutinas son las mismas con otras direcciones. Los
+B 0x41a0 comentarios con una sentencia (`vidas = vidas - 1`, `IF ... GOTO ...`) son la traduccion de vuelta, hecha por tools/basic.py; los nombres son de
+B 0x41a0 este desensamblado. Las variables de A a Z estan en orden desde 0xD098: la X es 0xD0C6 y la Y, 0xD0C8, y son las del protagonista.
+B 0x41a0 .
+B 0x41a0 Arranca dos veces, las dos en 0x8FC0: con el primer BIN se copia a la RAM de la pagina 1 y vuelve al BASIC; con el segundo, salta a la copia.
+B 0x41a0 Aqui, ademas, si 0xD098 pasa de 2 ni siquiera prepara la biblioteca
+B 0x4238 ===== EMPIEZA UNA PARTIDA ===== Variables a cero (tambien `faltaClave`), el marco, el marcador y los objetos como venian
+B 0x438b ===== ENTRA EN UNA PANTALLA =====
+B 0x43cd ===== EL BUCLE DE LA PARTIDA =====
+B 0x43cd Una vuelta: repone el fondo en el bufer, mueve y pinta todo encima y lo vuelca. No espera a la pantalla
+B 0x4466 Como en la primera parte, por la derecha se pasa a la pantalla siguiente y por la izquierda a la anterior. Ademas hay ascensores y un salto
+B 0x4466 al agua
+B 0x473c Tres dibujos de 146 bytes por lado; los otros dos lados van a 584 (izquierda) y 1168 (trepando)
+B 0x4797 El salto dura diez vueltas y sube lo que diga la tabla de 0x7C4E: hasta 20 lineas
+B 0x47ef Mira si pisa algo, en las tres lineas de debajo de los pies. Primero, el ascensor (clase 2); luego, lo solido
+B 0x4930 Clase 9: la mina. Explota, lo lanza de un salto y le cuesta una vida
+B 0x49a0 Clase 4, energia; 6, cinco granadas; 7, el traje
+B 0x49f8 El traje le da vueltas alrededor y, mientras se tiene, caer al agua no mata: lleva a la pantalla 21
+B 0x4a4e La barra de energia: cuatro caracteres pintados de arriba abajo en la columna 22, con color 0x81
+B 0x4bf5 Tres sitios, para disparos y granadas: con las granadas en el aire se dispara menos
+B 0x4dc7 ===== EL SECRETO DE LA PANTALLA 12 ===== La estatua con cuernos del piso de arriba (clase 3) cuenta los disparos que recibe. Al llegar a cuarenta, el
+B 0x4dc7 protagonista se queda con unos rayos alrededor (0x9AEB)
+B 0x4e7b Cada enemigo aguanta tantos disparos como su clase mas uno
+B 0x50d4 ===== ENEMIGOS ===== Escribe los puntos y tira un dado por cada enemigo de la lista de la pantalla (0x7E14). Nunca hay mas de cuatro
+B 0x5178 El ultimo enemigo, en la pantalla 22
+B 0x51ba Si se vuelve a entrar despues de morir, el jefe sigue por donde iba: con alas, o ya sin ellas
+B 0x5248 ===== EL OBJETO DE LA PANTALLA ===== Uno como mucho: 2, ascensor; 5, canon; 6, granadas; 7, traje; 0xFF, ninguno
+B 0x5362 Siempre del mismo sitio, desde un borde. Los que salen por el derecho van hacia la izquierda; si salen por el medio, nacen entre explosiones
+B 0x55ea Clase 0, el zancudo: anda con dos patas. Si no pisa nada cae, y sus pasos suenan
+B 0x56ee Clases 1 (vuela, dos dibujos por lado) y 2 (anda, tres por lado): 194 bytes cada uno
+B 0x59f8 ===== EL MENU ===== Hasta que no se da la clave, "3 JUGAR" no hace nada y sale una cuarta linea
+B 0x5bed ===== LA CLAVE ===== Lee un numero con el INPUT de la biblioteca y lo compara, entero, con 65535. El INPUT guarda dieciseis bits: -1 y,
+B 0x5bed con el & delante, FFFF, dan lo mismo y tambien valen
+B 0x5cde Pide las ocho teclas (desde la N) con sus nombres, de siete letras
+B 0x5e0d 224 caracteres del marcador (0x7A0E) y, detras, el atributo de cada uno, que se pasa a color del MSX con la tabla de 0xB09C
+B 0x5e5d ===== EL FINAL ===== Al caer el ultimo enemigo sale GAME  OVER y, con una tecla, el menu. No hay mas
+B 0x5e87 Los enemigos de la pantalla que se deja se guardan. Si se vuelve a ella nada mas salir, siguen donde estaban
+B 0x5efe Borra una linea de la barra por cada golpe: 32 lineas en total. En la ultima, muere
+B 0x5ff1 ===== EL ULTIMO ENEMIGO ===== Va de derecha a izquierda, baja a buscarte y dispara apuntando. A los treinta golpes se queda sin alas, a los
+B 0x5ff1 sesenta sin cuerpo (queda la cabeza con un fuego debajo) y a los cien se acaba el juego
+B 0x666f ===== LOS ASCENSORES ===== Dieciseis bytes: clase, Y, X, alto, ancho, cuadros parado, hacia donde va, su proximo tope (8 a 11), cuatro topes,
+B 0x666f la pantalla a la que lleva y por donde sigue al llegar. Van y vienen entre los topes y se paran cuarenta vueltas en cada uno
+B 0x68ba Un tiro que va hacia el protagonista, como en la primera parte
+B 0x6b14 ===== MONTA UNA PANTALLA ===== Una lista de piezas: Y, X, dibujo y clase. Si la clase pasa de 251 la pieza se repite y lleva dos bytes mas,
+B 0x6b14 cuantas veces y la clase de verdad. Los colores van en otra lista, uno por pieza
+B 0x6dcb 0xFC, hacia la derecha; 0xFD, hacia la derecha y cambiando al dibujo siguiente; 0xFE, hacia abajo; 0xFF, hacia abajo y cambiando
+B 0x6f5c ===== EL SONIDO ===== Tres voces, cada una con su ficha de ocho bytes y su efecto. La interrupcion las lleva; no hay ninguna musica
+B 0x6f8f Toca el efecto de 0xD09A en la voz de 0xD098: 0, 1 o 2
+B 0x6fd9 Una vez por cuadro. Cada paso del efecto son dos bytes: el volumen (bits 4-7), 1 si ademas del tono lleva ruido (bit 2), los dos bits
+B 0x6fd9 altos del periodo (0-1) y los ocho bajos; 0xFF acaba. Las mascaras del ruido (0x706D) estan cruzadas: la primera voz abre el ruido del
+B 0x6fd9 canal C y la tercera el del A; solo la segunda abre el suyo. La mina de la segunda parte pide un efecto con ruido en la primera voz, y ese ruido no se oye

@@ -1,0 +1,4 @@
+0x41A0  # el arranque de los dos BIN (0x8FC0), ya en su sitio
+0x6FD9  # 0x6F77 la escribe en el call de la interrupcion (0xD49A)
+0x6F8A  # detras de un jr y sin nadie que salte aqui: quitaria el sonido de la interrupcion
+0x6FCB  # detras de un ret y sin nadie que salte aqui

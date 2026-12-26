@@ -1,0 +1,36 @@
+# Lo que las dos partes usan en el mismo sitio: direccion, nombre y para que sirve.
+0xD098 pY la Y del dibujo o del choque (en lineas), el valor de VPOKE o el canal de sonido
+0xD099 pX la X, en medios caracteres
+0xD09A pDibujo el puntero: dibujo, tabla de choques o sonido
+0xD09C choque 0xFFFF: no toca nada; si no, el numero de orden de lo que toca
+0xD09E pChoque la ficha de lo que ha tocado
+0xD0A0 alto lo alto, en lineas
+0xD0A2 ancho lo ancho, en medios caracteres
+0xD0A4 pAtributos los atributos de la ventana, para el volcado
+0xD0A6 pAtributosFondo los del fondo; tambien hace de contador de un FOR
+0xD0AC K la variable K de un FOR
+0xD0AE L la variable L
+0xD0B0 M la variable M
+0xD0B2 N la variable N
+0xD0B6 P la variable P
+0xD0C6 X la X del protagonista
+0xD0C8 Y la Y del protagonista
+0xD0D2 finD hasta donde llega el FOR de D
+0xD0D6 finF el de F
+0xD0DA finH el de H
+0xD0E0 finK el de K
+0xD0E2 finL el de L
+0xD0E4 finM el de M
+0xD0E6 finN el de N
+0xD0EA finP el de P
+0xD1B1 cerosDelante 0, los numeros sin ceros delante; 1, con ellos
+0xD1BC color el color con el que se pinta
+0xD1CC pLetras donde empieza la letra
+0xD49B rutinaSonido lo que llama la interrupcion
+0xD53D conQueLlena el byte con el que llena la rutina de llenar
+0x4102 cursor la fila y la columna del cursor
+0x410F teclaPulsada el numero de la ultima tecla
+0xF1C0 atributos los atributos de la ventana, 32 por fila
+0xE4A0 bufer los puntos de la ventana, 30 bytes por linea
+0x8000 fondo la copia de los puntos sin nada que se mueva
+0x8D20 fondoAtributos la copia de sus atributos

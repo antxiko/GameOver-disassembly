@@ -1,0 +1,8 @@
+B 0xdfea ===== LOS ROTULOS DEL MENU ===== Los mismos en las dos caras. Vienen al principio del primer BIN y el arranque los pone aqui (en la segunda
+B 0xdfea parte, dos bytes mas arriba). Cada uno lleva delante su alto en lineas y su ancho en caracteres; los puntos van linea a linea, sin mascara
+D 0xdfea 0xe05c rotuloSnatcho SNATCHO'S, a mano: 16 lineas x 7 caracteres
+F 0xdfea 2,7
+D 0xe05c 0xe3de rotuloGameOver GAME OVER: 32 lineas x 28 caracteres. El menu lo pinta en dos mitades, cada una de un color
+F 0xe05c 2,28
+D 0xe3de 0xe4a0 rotuloSudon MSX by P.Sudon: 16 lineas x 12 caracteres
+F 0xe3de 2,12

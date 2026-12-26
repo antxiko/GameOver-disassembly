@@ -1,0 +1,99 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Game Over - desensamblado comentado</title>
+<style>
+:root{--tinta:#cfd0d4;--suave:#83868f;--fondo:#000;--panel:#0c0e13;--linea:#23262e;
+  --rojo:#ff897d;--cyan:#65dbef;--verde:#3eb849;--oro:#ded087}
+@media (prefers-color-scheme:light){:root{--tinta:#191a1e;--suave:#5a5d66;--fondo:#e9e7e1;
+  --panel:#f7f6f2;--linea:#d0cdc5;--rojo:#b23f34;--cyan:#1c6b7c;--verde:#2b7734;--oro:#8a7420}}
+:root[data-theme="dark"]{--tinta:#cfd0d4;--suave:#83868f;--fondo:#000;--panel:#0c0e13;
+  --linea:#23262e;--rojo:#ff897d;--cyan:#65dbef;--verde:#3eb849;--oro:#ded087}
+:root[data-theme="light"]{--tinta:#191a1e;--suave:#5a5d66;--fondo:#e9e7e1;--panel:#f7f6f2;
+  --linea:#d0cdc5;--rojo:#b23f34;--cyan:#1c6b7c;--verde:#2b7734;--oro:#8a7420}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--tinta);padding:0 1.25rem 6rem;
+  font:15px/1.7 ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.w{max-width:1120px;margin:0 auto}
+.n{max-width:68ch}
+h1,h2,h3,h4{font-weight:400;text-wrap:balance}
+a{color:var(--cyan)}
+img{image-rendering:pixelated;max-width:100%;height:auto;display:block}
+header.top{display:flex;flex-direction:column;align-items:center;gap:1.5rem;
+  padding:4rem 0 2rem;text-align:center}
+header.top img{width:min(100%,642px)}
+.claim{max-width:60ch;color:var(--suave);font-size:1.05rem}
+.claim b{color:var(--tinta);font-weight:400}
+.ficha{display:flex;flex-wrap:wrap;justify-content:center;gap:0 1.5rem;width:100%;
+  font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--suave);
+  border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);padding:.85rem 0}
+.ficha b{color:var(--rojo);font-weight:400}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:center;padding:1.25rem 0;
+  font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+nav a{color:var(--suave);text-decoration:none;border-bottom:1px solid transparent}
+nav a:hover,nav a:focus{color:var(--tinta);border-bottom-color:var(--rojo)}
+nav.docs{border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);
+  margin-bottom:1rem}
+section{margin-top:4.5rem;scroll-margin-top:1rem}
+section>h2{font-size:1rem;letter-spacing:.1em;text-transform:uppercase;
+  border-left:3px solid var(--rojo);padding-left:.9rem;margin:0 0 1.5rem}
+.cifras{display:grid;gap:1px;background:var(--linea);border:1px solid var(--linea);
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.cifra{background:var(--panel);padding:1.1rem}
+.cifra b{display:block;font-size:1.7rem;color:var(--oro);font-weight:400;
+  font-variant-numeric:tabular-nums;line-height:1.2}
+.cifra span{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--suave)}
+.hall{border-top:1px solid var(--linea);padding-top:1.75rem;margin-top:2.5rem}
+.hall:first-of-type{border-top:0;padding-top:0;margin-top:0}
+.hall h3{margin:0 0 .75rem;font-size:1.15rem;color:var(--rojo)}
+.hall h4{color:var(--oro);margin:1.5rem 0 .5rem;font-size:.95rem}
+.hall p{margin:0 0 1rem}
+pre.asm{background:var(--panel);border-left:2px solid var(--verde);margin:1.25rem 0;
+  padding:1rem 1.1rem;overflow-x:auto;font-size:13px;line-height:1.6;color:var(--tinta)}
+.par{display:grid;gap:1.25rem;grid-template-columns:1fr}
+@media(min-width:820px){.par{grid-template-columns:1fr 1fr}}
+.par figure{margin:0}
+table{border-collapse:collapse;width:100%;margin:1.25rem 0;font-size:13px;display:block;
+  overflow-x:auto}
+th,td{text-align:left;padding:.5rem .75rem;border-bottom:1px solid var(--linea)}
+th{color:var(--suave);font-weight:400;font-size:11px;letter-spacing:.07em;text-transform:uppercase}
+td.num{font-variant-numeric:tabular-nums;color:var(--oro)}
+.nivel{margin-top:2rem}
+.nivel h3{margin:0 0 .9rem;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase}
+.nivel em{color:var(--cyan);font-style:normal}
+.sep{color:var(--suave);margin:0 .6rem}
+.rejilla{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.rejilla figure{margin:0;background:var(--panel);box-shadow:0 0 0 1px var(--linea)}
+.rejilla figcaption{display:flex;justify-content:space-between;padding:.45rem .65rem;
+  font-size:11px;color:var(--suave);border-top:1px solid var(--linea)}
+.dir{font-variant-numeric:tabular-nums;color:var(--verde)}
+footer{margin-top:5rem;padding-top:1.5rem;border-top:1px solid var(--linea);
+  color:var(--suave);font-size:12px}
+
+/* Aviso de trabajo en curso: tiene que verse antes que las cifras, porque un
+   100% mal leido hace mas dano que no ponerlo. */
+.aviso{background:#3a2a10;border-left:3px solid var(--oro);margin:1.5rem auto;
+  padding:1rem 1.2rem;max-width:900px;border-radius:4px}
+.aviso p{margin:0;color:var(--tinta);font-size:15px;line-height:1.65}
+.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:1.5rem;margin:1.5rem 0}
+.galeria figure{margin:0}
+.galeria img{width:100%;height:auto;image-rendering:pixelated;
+  border:1px solid var(--linea);border-radius:3px}
+.galeria figcaption{color:var(--suave);font-size:13px;margin-top:.5rem}
+td audio{min-width:270px}
+audio{display:block;width:100%;max-width:640px;margin:.75rem 0 1.5rem}
+</style>
+<header class="top">
+  <img src="data:image/png;base64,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" alt="Game Over">
+  <p class="claim">Un soldado y dos planetas. Aqu&iacute; est&aacute;n <b>las 43 pantallas</b>, los dos mapas y las dos partes jugadas enteras, con <b>el camino que el juego no explica</b>: la estatua, la roca, el traje y el agua. Y sus secretos: la clave es 65535, <b>pero con -1 tambi&eacute;n se entra</b>, y hay una manera de morir que deja la partida sin final.</p>
+  <p class="ficha">Dinamic Soft - <b>(c) 1988</b> - <b>Snatcho's Game Over</b> - MSX by <b>P.Sudon</b> - cinta de <b>dos caras</b> - <b>MSX</b>, 64 KB - Volcado <b>4fa33863...</b></p>
+</header>
+<p class="ficha" style="border:1px solid var(--oro);padding:.8em 1em;margin:1.5em 0">
+<b>Aqu&iacute; no hay capturas de otro emulador.</b> Cada imagen sale de <b>los datos de la cinta</b> o de <b>ejecutarla</b> en un emulador nuestro, y las partidas est&aacute;n jugadas con las teclas.</p>
+<nav><a href="EL-JUEGO.html">El juego</a><a href="HYPSIS.html">Hypsis</a><a href="SCKUNN.html">Sckunn</a><a href="LOS-DIBUJOS.html">Los dibujos</a><a href="EL-SONIDO.html">El sonido</a><a href="LOS-TEXTOS.html">Los textos</a><span style="opacity:.35">|</span><a href="SECRETOS-Y-FALLOS.html">Secretos y fallos</a><span style="opacity:.35">|</span><a href="POR-DENTRO.html">Por dentro</a><a href="../" style="margin-left:auto;color:var(--oro)">In English</a></nav>
+<section id="numbers">
+  <h2>La cinta en cifras</h2>
+  <div class="cifras"><div class="cifra"><b>100 %</b><span>del binario explicado</span></div><div class="cifra"><b>1.295</b><span>rutinas y etiquetas</span></div><div class="cifra"><b>48,2 %</b><span>del listado comentado</span></div><div class="cifra"><b>30.125</b><span>bytes de código</span></div><div class="cifra"><b>49.089</b><span>bytes de datos</span></div><div class="cifra"><b>0</b><span>bytes sin identificar</span></div></div>
+</section>
+<section id="pages"><h2>Lo que hay dentro</h2><div class="hall"><h3>El juego</h3><ul><li><a href="EL-JUEGO.html">El juego</a>: las teclas, la energ&iacute;a y los bidones.</li><li><a href="HYPSIS.html">Hypsis</a>: la primera parte: mapa, enemigos y la partida entera.</li><li><a href="SCKUNN.html">Sckunn</a>: la segunda parte, y el camino que nadie explica.</li><li><a href="LOS-DIBUJOS.html">Los dibujos</a>: el protagonista, los enemigos y las piezas del decorado.</li><li><a href="EL-SONIDO.html">El sonido</a>: veintis&eacute;is grabaciones, en MP3.</li><li><a href="LOS-TEXTOS.html">Los textos</a>: todo lo que escribe, traducido, y qui&eacute;n lo firma.</li></ul></div><div class="hall"><h3>Curiosidades</h3><ul><li><a href="SECRETOS-Y-FALLOS.html">Secretos y fallos</a>: la clave -1, el traje y los puntos que no llegan.</li></ul></div><div class="hall"><h3>Por dentro</h3><ul><li><a href="POR-DENTRO.html">Por dentro</a>: el cargador que da vueltas, el programa y c&oacute;mo se pinta.</li></ul></div></section>
+<footer><p>Esto es trabajo de documentación y preservación: el código y los gráficos siguen siendo de sus autores y de Dinamic, y la imagen de la cinta no se distribuye.</p></footer>

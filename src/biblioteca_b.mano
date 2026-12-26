@@ -1,0 +1,2 @@
+D 0xce20 0xd163 resto_ce20 Lo que habia en la memoria del ordenador en el que se grabo: un trozo del COMMAND.COM del MSX-DOS, con sus ordenes (COPY, TYPE...). El segundo BIN pisa hasta 0xD099. El byte de 0xD098 es un 0: por el sabe el arranque que falta el segundo
+D 0xd9b6 0xd9b8 resto_d9b6 Dos bytes de mas; con la partida en marcha, aqui empiezan las variables
