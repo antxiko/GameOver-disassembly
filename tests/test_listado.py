@@ -189,7 +189,7 @@ class Material(unittest.TestCase):
             return
         a, b = (os.listdir(os.path.join(w, d)) for d in ("imagenes", "gif"))
         self.assertEqual({x.rsplit(".", 1)[0] for x in a} & {x.rsplit(".", 1)[0] for x in b}, set())
-        self.assertFalse([x for x in a + b if "carga" in x.lower() or "portada" in x.lower()])
+        self.assertIn("pantalla_de_carga.png", a + b)
 
     def test_todo_esta_en_el_informe(self):
         if not os.path.isdir(os.path.join(RAIZ, "work", "web")):

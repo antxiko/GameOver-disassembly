@@ -8,7 +8,9 @@
 
 The menu reads SNATCHO'S GAME OVER, MSX by P.Sudon and COPYRIGHT DINAMIC SOFT 1988. The tape does not say who they are. "Snatcho" and "Sudon" also sign [Dustin](https://antxiko.github.io/Dustin-disassembly/).
 
-We do not show the whole loading screen: it contains a nude, and anybody can see this site.
+![the loading screen](imagenes/pantalla_de_carga.png)
+
+*The loading screen (0xA000 in `pantalla.asm`).*
 
 ## All of them
 

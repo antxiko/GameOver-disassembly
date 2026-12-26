@@ -2,8 +2,6 @@
 """Las imagenes fijas, dibujadas desde la cinta con tools/pintor.py y tools/formatos.py: el menu, el marcador, las pantallas de las dos partes
 con lo que hay en ellas, y cada personaje, arma, premio y explosion con sus colores del juego.
 
-La pantalla de carga se descifra (carga()), pero no se publica: enseña un pecho desnudo. De ella solo sale la firma.
-
 Uso: imagenes.py carpeta
 """
 import os
@@ -246,6 +244,7 @@ def main(c):
         guarda(L, os.path.join(c, q + "_letra.png"), 3)
     for n, f in DIBUJOS.items():
         guarda(f(), os.path.join(c, n + ".png"), 3)
+    guarda(carga(), os.path.join(c, "pantalla_de_carga.png"), 2)
     guarda(carga()[174:184, 4:56], os.path.join(c, "firma_snatcho.png"), 6)
     print(len(os.listdir(c)), "imagenes en", c)
 

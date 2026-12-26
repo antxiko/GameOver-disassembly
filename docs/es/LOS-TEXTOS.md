@@ -8,7 +8,9 @@
 
 El menú dice SNATCHO'S GAME OVER, MSX by P.Sudon y COPYRIGHT DINAMIC SOFT 1988. Quiénes son, la cinta no lo cuenta. "Snatcho" y "Sudon" firman también en [Dustin](https://antxiko.github.io/Dustin-disassembly/es/).
 
-La pantalla de carga entera no la enseñamos: lleva un desnudo, y esta web la puede ver cualquiera.
+![la pantalla de carga](../imagenes/pantalla_de_carga.png)
+
+*La pantalla de carga (0xA000 de `pantalla.asm`).*
 
 ## Todos
 
